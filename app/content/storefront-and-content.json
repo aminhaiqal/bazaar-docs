@@ -1,0 +1,431 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-22-3719", "style": "layout0", "height": 1901, "children": [
+    {"width": 1440, "id": "desktop-22-3720", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout210", "height": 1743, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 1074, "children": [
+        {"width": 245, "style": "layout211", "height": 1074, "children": [
+          {"width": 224, "href": "/all-guides", "style": "layout4", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 73, "style": "type212", "text": "All guides", "compact": true}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 101, "style": "type124", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 224, "href": "/what-bazaar-does", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 67, "style": "type86", "text": "Use cases", "compact": true}
+            ]},
+            {"width": 224, "href": "/accounts-and-team-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Accounts & roles", "compact": true}
+            ]},
+            {"width": 224, "href": "/launch-a-store", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Launch checklist", "compact": true}
+            ]},
+            {"width": 224, "href": "/storefront-and-content", "style": "layout214", "height": 36, "fill": true, "children": [
+              {"width": 134, "style": "type88", "text": "Storefront & content", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Selling products", "compact": true}
+            ]},
+            {"width": 224, "href": "/products-and-variants", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 51, "style": "type86", "text": "Catalog", "compact": true}
+            ]},
+            {"width": 224, "href": "/inventory-and-malaysian-shipping", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Stock & shipping", "compact": true}
+            ]},
+            {"width": 224, "href": "/customers-and-member-pricing", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 102, "style": "type86", "text": "Member pricing", "compact": true}
+            ]},
+            {"width": 224, "href": "/promotions-and-checkout", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 117, "style": "type86", "text": "Offers & checkout", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Daily operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/duitnow-qr-payments", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 79, "style": "type86", "text": "DuitNow QR", "compact": true}
+            ]},
+            {"width": 224, "href": "/orders-delivery-and-returns", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 110, "style": "type86", "text": "Order operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/sales-and-profitability", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 96, "style": "type86", "text": "Sales analytics", "compact": true}
+            ]},
+            {"width": 224, "href": "/email-and-customer-messages", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 121, "style": "type86", "text": "Email & campaigns", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 80, "style": "type124", "text": "Integrations", "compact": true}
+            ]},
+            {"width": 224, "href": "/connected-services-and-media", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 130, "style": "type86", "text": "Connected services", "compact": true}
+            ]},
+            {"width": 224, "href": "/channels-keys-and-api-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 106, "style": "type86", "text": "Keys & channels", "compact": true}
+            ]},
+            {"width": 224, "href": "/build-a-custom-storefront", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 61, "style": "type86", "text": "Store API", "compact": true}
+            ]},
+            {"width": 224, "href": "/retail-pos-integration", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 68, "style": "type86", "text": "Retail POS", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 145, "style": "type124", "text": "Automation & support", "compact": true}
+            ]},
+            {"width": 224, "href": "/send-and-receive-webhooks", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 69, "style": "type86", "text": "Webhooks", "compact": true}
+            ]},
+            {"width": 224, "href": "/connect-an-ai-assistant", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 113, "style": "type86", "text": "MCP & assistants", "compact": true}
+            ]},
+            {"width": 224, "href": "/operating-a-bazaar-deployment", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 78, "style": "type86", "text": "Deployment", "compact": true}
+            ]},
+            {"width": 224, "href": "/troubleshooting-by-symptom", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 105, "style": "type86", "text": "Troubleshooting", "compact": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 692, "style": "layout89", "height": 1643, "children": [
+        {"width": 692, "style": "layout216", "height": 160, "fill": true, "children": [
+          {"width": 692, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 99, "style": "type217", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 692, "style": "type218", "text": "Storefront and content", "tag": "h1", "fill": true},
+          {"width": 692, "style": "type219", "text": "Apply your brand, organise the menus and publish pages or journal entries without changing the catalog.", "fill": true}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "id": "desktop-22-3834", "style": "layout67", "height": 195, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Set the public identity", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Set the business logo under Settings → Store using a PNG or JPEG up to 512 KB. In Settings → Storefront → Storefront header, choose Logo, Wordmark or Logo with wordmark. Save each artwork you need and select the one to display.", "fill": true},
+          {"width": 692, "style": "type221", "text": "The public store name can differ from the business record. Check it beside the artwork on a phone, especially if the wordmark is wide.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-3838", "style": "layout67", "height": 392, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Style the homepage", "tag": "h2", "fill": true},
+          {"width": 692, "style": "layout138", "height": 251, "fill": true, "children": [
+            {"width": 692, "style": "layout223", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type224", "text": "Control"},
+              {"width": 416, "style": "type225", "text": "Appears on"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Primary colour"},
+              {"width": 416, "style": "type228", "text": "Main buttons and collection links"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Secondary colour"},
+              {"width": 416, "style": "type228", "text": "Navigation, collection gallery and footer"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Accent colour"},
+              {"width": 416, "style": "type228", "text": "Highlights and selection controls"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Homepage media"},
+              {"width": 416, "style": "type228", "text": "One JPG, PNG, WebP, MP4 or WebM up to 20 MB"}
+            ]}
+          ]},
+          {"width": 692, "style": "type221", "text": "Upload the media, choose the order of Categories and Collections in Navigation, then save. Check contrast and the crop on a narrow screen. A custom storefront must implement these settings to display them.", "runs": [{"style": "type221", "text": "Upload the media, choose the order of "}, {"style": "type222", "text": "Categories"}, {"style": "type221", "text": " and "}, {"style": "type222", "text": "Collections"}, {"style": "type221", "text": " in Navigation, then save. Check contrast and the crop on a narrow screen. A custom storefront must implement these settings to display them."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-3861", "style": "layout67", "height": 127, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Add an announcement", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Write up to 160 characters in the announcement bar. Select a phrase to add bold, italic or a link. For a sale, link the relevant collection and test it from the public shop. Clear the message and save to hide the bar.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-3864", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Publish a page or journal entry", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Choose Content → Pages → New page for permanent information or Journal → New article for a dated story. Enter a title. Under Settings, check the slug. Use up to 100 lowercase letters, digits and single hyphens, such as bag-care.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Type / on an empty line to add a block. Select text to format it or use Style for headings, lists and quotes. Add media from the library and describe meaningful images. In Journal, choose Add cover photo and check the thumbnail in the article list.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-3868", "style": "layout67", "height": 247, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Control what visitors see", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Save a draft and preview it. Publish makes the entry available to the storefront. Unpublished changes means the public version and your edits differ. Publish the revision when ready or use Unpublish to withdraw the entry. Test the public URL after each change.", "runs": [{"style": "type221", "text": "Save a draft and preview it. "}, {"style": "type222", "text": "Publish"}, {"style": "type221", "text": " makes the entry available to the storefront. "}, {"style": "type222", "text": "Unpublished changes"}, {"style": "type221", "text": " means the public version and your edits differ. Publish the revision when ready or use "}, {"style": "type222", "text": "Unpublish"}, {"style": "type221", "text": " to withdraw the entry. Test the public URL after each change."}], "fill": true},
+          {"width": 692, "style": "layout229", "height": 106, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 628, "style": "type230", "text": "Keep each entry within 80 blocks. Remove empty media blocks before saving. Change cover and Remove cover affect the article artwork. Publish again when you want readers to see the revision."}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 294, "href": "/launch-a-store", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 270, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 270, "style": "type232", "text": "Launch checklist", "fill": true}
+            ]}
+          ]},
+          {"width": 294, "href": "/products-and-variants", "style": "layout91", "height": 42, "children": [
+            {"width": 270, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 270, "style": "type232", "text": "Catalog", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 225, "children": [
+        {"width": 236, "style": "layout4", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type234", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 185, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-22-3834", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type235", "text": "Set the public identity"}
+          ]},
+          {"width": 236, "href": "#desktop-22-3838", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Style the homepage"}
+          ]},
+          {"width": 236, "href": "#desktop-22-3861", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Add an announcement"}
+          ]},
+          {"width": 236, "href": "#desktop-22-3864", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Publish a page or journal entry"}
+          ]},
+          {"width": 236, "href": "#desktop-22-3868", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Control what visitors see"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-22-3720", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-22-3926", "style": "layout0", "height": 2365, "children": [
+    {"width": 390, "id": "mobile-22-3927", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout237", "height": 2225, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 2161, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 170, "fill": true, "children": [
+          {"width": 350, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 99, "style": "type217", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 350, "style": "type238", "text": "Storefront and content", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type239", "text": "Apply your brand, organise the menus and publish pages or journal entries without changing the catalog.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout67", "height": 299, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Set the public identity", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Set the business logo under Settings → Store using a PNG or JPEG up to 512 KB. In Settings → Storefront → Storefront header, choose Logo, Wordmark or Logo with wordmark. Save each artwork you need and select the one to display.", "fill": true},
+          {"width": 350, "style": "type221", "text": "The public store name can differ from the business record. Check it beside the artwork on a phone, especially if the wordmark is wide.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 487, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Style the homepage", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout138", "height": 296, "fill": true, "children": [
+            {"width": 350, "style": "layout241", "height": 42, "fill": true, "children": [
+              {"width": 112, "style": "type242", "text": "Control"},
+              {"width": 202, "style": "type243", "text": "Appears on"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Primary colour"},
+              {"width": 202, "style": "type246", "text": "Main buttons and collection links"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Secondary colour"},
+              {"width": 202, "style": "type246", "text": "Navigation, collection gallery and footer"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Accent colour"},
+              {"width": 202, "style": "type246", "text": "Highlights and selection controls"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Homepage media"},
+              {"width": 202, "style": "type246", "text": "One JPG, PNG, WebP, MP4 or WebM up to 20 MB"}
+            ]}
+          ]},
+          {"width": 350, "style": "type221", "text": "Upload the media, choose the order of Categories and Collections in Navigation, then save. Check contrast and the crop on a narrow screen. A custom storefront must implement these settings to display them.", "runs": [{"style": "type221", "text": "Upload the media, choose the order of "}, {"style": "type222", "text": "Categories"}, {"style": "type221", "text": " and "}, {"style": "type222", "text": "Collections"}, {"style": "type221", "text": " in Navigation, then save. Check contrast and the crop on a narrow screen. A custom storefront must implement these settings to display them."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 177, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Add an announcement", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Write up to 160 characters in the announcement bar. Select a phrase to add bold, italic or a link. For a sale, link the relevant collection and test it from the public shop. Clear the message and save to hide the bar.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 380, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Publish a page or journal entry", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Choose Content → Pages → New page for permanent information or Journal → New article for a dated story. Enter a title. Under Settings, check the slug. Use up to 100 lowercase letters, digits and single hyphens, such as bag-care.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Type / on an empty line to add a block. Select text to format it or use Style for headings, lists and quotes. Add media from the library and describe meaningful images. In Journal, choose Add cover photo and check the thumbnail in the article list.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 396, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Control what visitors see", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Save a draft and preview it. Publish makes the entry available to the storefront. Unpublished changes means the public version and your edits differ. Publish the revision when ready or use Unpublish to withdraw the entry. Test the public URL after each change.", "runs": [{"style": "type221", "text": "Save a draft and preview it. "}, {"style": "type222", "text": "Publish"}, {"style": "type221", "text": " makes the entry available to the storefront. "}, {"style": "type222", "text": "Unpublished changes"}, {"style": "type221", "text": " means the public version and your edits differ. Publish the revision when ready or use "}, {"style": "type222", "text": "Unpublish"}, {"style": "type221", "text": " to withdraw the entry. Test the public URL after each change."}], "fill": true},
+          {"width": 350, "style": "layout229", "height": 178, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 286, "style": "type230", "text": "Keep each entry within 80 blocks. Remove empty media blocks before saving. Change cover and Remove cover affect the article artwork. Publish again when you want readers to see the revision."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 161, "href": "/launch-a-store", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 137, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 137, "style": "type247", "text": "Launch checklist", "fill": true}
+            ]}
+          ]},
+          {"width": 161, "href": "/products-and-variants", "style": "layout91", "height": 42, "children": [
+            {"width": 137, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 137, "style": "type247", "text": "Catalog", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-22-3927", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

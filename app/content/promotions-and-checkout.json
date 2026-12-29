@@ -1,0 +1,439 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-22-5013", "style": "layout0", "height": 1936, "children": [
+    {"width": 1440, "id": "desktop-22-5014", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout210", "height": 1778, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 1074, "children": [
+        {"width": 245, "style": "layout211", "height": 1074, "children": [
+          {"width": 224, "href": "/all-guides", "style": "layout4", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 73, "style": "type212", "text": "All guides", "compact": true}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 101, "style": "type124", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 224, "href": "/what-bazaar-does", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 67, "style": "type86", "text": "Use cases", "compact": true}
+            ]},
+            {"width": 224, "href": "/accounts-and-team-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Accounts & roles", "compact": true}
+            ]},
+            {"width": 224, "href": "/launch-a-store", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Launch checklist", "compact": true}
+            ]},
+            {"width": 224, "href": "/storefront-and-content", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 132, "style": "type86", "text": "Storefront & content", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Selling products", "compact": true}
+            ]},
+            {"width": 224, "href": "/products-and-variants", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 51, "style": "type86", "text": "Catalog", "compact": true}
+            ]},
+            {"width": 224, "href": "/inventory-and-malaysian-shipping", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Stock & shipping", "compact": true}
+            ]},
+            {"width": 224, "href": "/customers-and-member-pricing", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 102, "style": "type86", "text": "Member pricing", "compact": true}
+            ]},
+            {"width": 224, "href": "/promotions-and-checkout", "style": "layout214", "height": 36, "fill": true, "children": [
+              {"width": 118, "style": "type88", "text": "Offers & checkout", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Daily operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/duitnow-qr-payments", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 79, "style": "type86", "text": "DuitNow QR", "compact": true}
+            ]},
+            {"width": 224, "href": "/orders-delivery-and-returns", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 110, "style": "type86", "text": "Order operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/sales-and-profitability", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 96, "style": "type86", "text": "Sales analytics", "compact": true}
+            ]},
+            {"width": 224, "href": "/email-and-customer-messages", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 121, "style": "type86", "text": "Email & campaigns", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 80, "style": "type124", "text": "Integrations", "compact": true}
+            ]},
+            {"width": 224, "href": "/connected-services-and-media", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 130, "style": "type86", "text": "Connected services", "compact": true}
+            ]},
+            {"width": 224, "href": "/channels-keys-and-api-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 106, "style": "type86", "text": "Keys & channels", "compact": true}
+            ]},
+            {"width": 224, "href": "/build-a-custom-storefront", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 61, "style": "type86", "text": "Store API", "compact": true}
+            ]},
+            {"width": 224, "href": "/retail-pos-integration", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 68, "style": "type86", "text": "Retail POS", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 145, "style": "type124", "text": "Automation & support", "compact": true}
+            ]},
+            {"width": 224, "href": "/send-and-receive-webhooks", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 69, "style": "type86", "text": "Webhooks", "compact": true}
+            ]},
+            {"width": 224, "href": "/connect-an-ai-assistant", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 113, "style": "type86", "text": "MCP & assistants", "compact": true}
+            ]},
+            {"width": 224, "href": "/operating-a-bazaar-deployment", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 78, "style": "type86", "text": "Deployment", "compact": true}
+            ]},
+            {"width": 224, "href": "/troubleshooting-by-symptom", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 105, "style": "type86", "text": "Troubleshooting", "compact": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 692, "style": "layout89", "height": 1678, "children": [
+        {"width": 692, "style": "layout216", "height": 160, "fill": true, "children": [
+          {"width": 692, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 105, "style": "type217", "text": "Selling products", "compact": true}
+          ]},
+          {"width": 692, "style": "type218", "text": "Promotions and checkout", "tag": "h1", "fill": true},
+          {"width": 692, "style": "type219", "text": "Set the terms of an offer, test it against a cart and follow checkout through to an order.", "fill": true}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "id": "desktop-22-5128", "style": "layout67", "height": 370, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Choose the discount mechanism", "tag": "h2", "fill": true},
+          {"width": 692, "style": "layout138", "height": 324, "fill": true, "children": [
+            {"width": 692, "style": "layout223", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type224", "text": "What you want"},
+              {"width": 416, "style": "type225", "text": "Use"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "A lower base price for members"},
+              {"width": 416, "style": "type228", "text": "An override price list"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "A timed catalog price"},
+              {"width": 416, "style": "type228", "text": "A sale price list"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "A discount with conditions"},
+              {"width": 416, "style": "type228", "text": "A promotion"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 72, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Several offers under one budget"},
+              {"width": 416, "style": "type228", "text": "A promotion campaign"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Send a message to subscribers"},
+              {"width": 416, "style": "type228", "text": "An email campaign"}
+            ]}
+          ]}
+        ]},
+        {"width": 692, "id": "desktop-22-5154", "style": "layout67", "height": 249, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Create a promotion", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Open Promotions and choose the template that matches the target, such as a percentage off selected products or the order. Choose automatic application or a code. Set the amount, applicable currency, eligible items and conditions. Review whether the product is discountable.", "runs": [{"style": "type221", "text": "Open "}, {"style": "type222", "text": "Promotions"}, {"style": "type221", "text": " and choose the template that matches the target, such as a percentage off selected products or the order. Choose automatic application or a code. Set the amount, applicable currency, eligible items and conditions. Review whether the product is discountable."}], "fill": true},
+          {"width": 692, "style": "type221", "text": "For a quantity limit, distinguish Each from Once. Each can apply a limit per item. Once applies the limit across the cart. Review the allocation and discounted item selection before activating the offer.", "runs": [{"style": "type221", "text": "For a quantity limit, distinguish "}, {"style": "type222", "text": "Each"}, {"style": "type221", "text": " from "}, {"style": "type222", "text": "Once"}, {"style": "type221", "text": ". Each can apply a limit per item. Once applies the limit across the cart. Review the allocation and discounted item selection before activating the offer."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-5158", "style": "layout67", "height": 154, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Control usage and campaign spend", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Set a usage limit if the offer must stop after a certain number of uses. Use Promotions → Campaigns to group offers and set the dates and budget. For a spend budget, check the currency. Where a per-customer or email limit is used, test with the identity the rule actually checks.", "runs": [{"style": "type221", "text": "Set a usage limit if the offer must stop after a certain number of uses. Use "}, {"style": "type222", "text": "Promotions → Campaigns"}, {"style": "type221", "text": " to group offers and set the dates and budget. For a spend budget, check the currency. Where a per-customer or email limit is used, test with the identity the rule actually checks."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-5161", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Rehearse the checkout", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Add the exact variant to the bag. Apply the code, change the quantity and remove it again. Test below and above a threshold, an excluded product and a customer without membership. Confirm which line, order or shipping amount changed.", "fill": true},
+          {"width": 692, "style": "type221", "text": "At checkout, enter the contact email and delivery address, choose an available delivery method and check the new total. The bundled shop validates a Malaysian state or federal territory for Malaysian addresses. It supports quantities from 1 to 99 in its bag forms.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-5165", "style": "layout67", "height": 223, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Resolve a discount mismatch", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Check the active dates, code spelling, spend or usage limit, currency, cart contents, customer group and discountable flag. Re-fetch the cart after any change. If a payment session started with the old total, return to the updated checkout before proceeding.", "fill": true},
+          {"width": 692, "style": "layout248", "height": 82, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 628, "style": "type230", "text": "An order confirmation can still require a payment receipt. Verify payment status before dispatch."}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 294, "href": "/customers-and-member-pricing", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 270, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 270, "style": "type232", "text": "Member pricing", "fill": true}
+            ]}
+          ]},
+          {"width": 294, "href": "/duitnow-qr-payments", "style": "layout91", "height": 42, "children": [
+            {"width": 270, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 270, "style": "type232", "text": "DuitNow QR", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 246, "children": [
+        {"width": 236, "style": "layout4", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type234", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 206, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-22-5128", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type235", "text": "Choose the discount mechanism"}
+          ]},
+          {"width": 236, "href": "#desktop-22-5154", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Create a promotion"}
+          ]},
+          {"width": 236, "href": "#desktop-22-5158", "style": "layout125", "height": 58, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Control usage and campaign spend"}
+          ]},
+          {"width": 236, "href": "#desktop-22-5161", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Rehearse the checkout"}
+          ]},
+          {"width": 236, "href": "#desktop-22-5165", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Resolve a discount mismatch"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-22-5014", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-22-5228", "style": "layout0", "height": 2420, "children": [
+    {"width": 390, "id": "mobile-22-5229", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout237", "height": 2280, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 2216, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 208, "fill": true, "children": [
+          {"width": 350, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 105, "style": "type217", "text": "Selling products", "compact": true}
+          ]},
+          {"width": 350, "style": "type238", "text": "Promotions and checkout", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type239", "text": "Set the terms of an offer, test it against a cart and follow checkout through to an order.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout67", "height": 441, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Choose the discount mechanism", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout138", "height": 399, "fill": true, "children": [
+            {"width": 350, "style": "layout241", "height": 42, "fill": true, "children": [
+              {"width": 112, "style": "type242", "text": "What you want"},
+              {"width": 202, "style": "type243", "text": "Use"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 82, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "A lower base price for members"},
+              {"width": 202, "style": "type246", "text": "An override price list"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "A timed catalog price"},
+              {"width": 202, "style": "type246", "text": "A sale price list"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "A discount with conditions"},
+              {"width": 202, "style": "type246", "text": "A promotion"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 82, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Several offers under one budget"},
+              {"width": 202, "style": "type246", "text": "A promotion campaign"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Send a message to subscribers"},
+              {"width": 202, "style": "type246", "text": "An email campaign"}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout67", "height": 380, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Create a promotion", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Open Promotions and choose the template that matches the target, such as a percentage off selected products or the order. Choose automatic application or a code. Set the amount, applicable currency, eligible items and conditions. Review whether the product is discountable.", "runs": [{"style": "type221", "text": "Open "}, {"style": "type222", "text": "Promotions"}, {"style": "type221", "text": " and choose the template that matches the target, such as a percentage off selected products or the order. Choose automatic application or a code. Set the amount, applicable currency, eligible items and conditions. Review whether the product is discountable."}], "fill": true},
+          {"width": 350, "style": "type221", "text": "For a quantity limit, distinguish Each from Once. Each can apply a limit per item. Once applies the limit across the cart. Review the allocation and discounted item selection before activating the offer.", "runs": [{"style": "type221", "text": "For a quantity limit, distinguish "}, {"style": "type222", "text": "Each"}, {"style": "type221", "text": " from "}, {"style": "type222", "text": "Once"}, {"style": "type221", "text": ". Each can apply a limit per item. Once applies the limit across the cart. Review the allocation and discounted item selection before activating the offer."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 231, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Control usage and campaign spend", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Set a usage limit if the offer must stop after a certain number of uses. Use Promotions → Campaigns to group offers and set the dates and budget. For a spend budget, check the currency. Where a per-customer or email limit is used, test with the identity the rule actually checks.", "runs": [{"style": "type221", "text": "Set a usage limit if the offer must stop after a certain number of uses. Use "}, {"style": "type222", "text": "Promotions → Campaigns"}, {"style": "type221", "text": " to group offers and set the dates and budget. For a spend budget, check the currency. Where a per-customer or email limit is used, test with the identity the rule actually checks."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 380, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Rehearse the checkout", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Add the exact variant to the bag. Apply the code, change the quantity and remove it again. Test below and above a threshold, an excluded product and a customer without membership. Confirm which line, order or shipping amount changed.", "fill": true},
+          {"width": 350, "style": "type221", "text": "At checkout, enter the contact email and delivery address, choose an available delivery method and check the new total. The bundled shop validates a Malaysian state or federal territory for Malaysian addresses. It supports quantities from 1 to 99 in its bag forms.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 324, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Resolve a discount mismatch", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Check the active dates, code spelling, spend or usage limit, currency, cart contents, customer group and discountable flag. Re-fetch the cart after any change. If a payment session started with the old total, return to the updated checkout before proceeding.", "fill": true},
+          {"width": 350, "style": "layout248", "height": 106, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 286, "style": "type230", "text": "An order confirmation can still require a payment receipt. Verify payment status before dispatch."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 161, "href": "/customers-and-member-pricing", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 137, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 137, "style": "type247", "text": "Member pricing", "fill": true}
+            ]}
+          ]},
+          {"width": 161, "href": "/duitnow-qr-payments", "style": "layout91", "height": 42, "children": [
+            {"width": 137, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 137, "style": "type247", "text": "DuitNow QR", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-22-5229", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

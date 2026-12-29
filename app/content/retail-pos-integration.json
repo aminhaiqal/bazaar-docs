@@ -1,0 +1,427 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-22-7661", "style": "layout0", "height": 2036, "children": [
+    {"width": 1440, "id": "desktop-22-7662", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout210", "height": 1878, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 1074, "children": [
+        {"width": 245, "style": "layout211", "height": 1074, "children": [
+          {"width": 224, "href": "/all-guides", "style": "layout4", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 73, "style": "type212", "text": "All guides", "compact": true}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 101, "style": "type124", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 224, "href": "/what-bazaar-does", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 67, "style": "type86", "text": "Use cases", "compact": true}
+            ]},
+            {"width": 224, "href": "/accounts-and-team-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Accounts & roles", "compact": true}
+            ]},
+            {"width": 224, "href": "/launch-a-store", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Launch checklist", "compact": true}
+            ]},
+            {"width": 224, "href": "/storefront-and-content", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 132, "style": "type86", "text": "Storefront & content", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Selling products", "compact": true}
+            ]},
+            {"width": 224, "href": "/products-and-variants", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 51, "style": "type86", "text": "Catalog", "compact": true}
+            ]},
+            {"width": 224, "href": "/inventory-and-malaysian-shipping", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Stock & shipping", "compact": true}
+            ]},
+            {"width": 224, "href": "/customers-and-member-pricing", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 102, "style": "type86", "text": "Member pricing", "compact": true}
+            ]},
+            {"width": 224, "href": "/promotions-and-checkout", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 117, "style": "type86", "text": "Offers & checkout", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Daily operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/duitnow-qr-payments", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 79, "style": "type86", "text": "DuitNow QR", "compact": true}
+            ]},
+            {"width": 224, "href": "/orders-delivery-and-returns", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 110, "style": "type86", "text": "Order operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/sales-and-profitability", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 96, "style": "type86", "text": "Sales analytics", "compact": true}
+            ]},
+            {"width": 224, "href": "/email-and-customer-messages", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 121, "style": "type86", "text": "Email & campaigns", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 80, "style": "type124", "text": "Integrations", "compact": true}
+            ]},
+            {"width": 224, "href": "/connected-services-and-media", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 130, "style": "type86", "text": "Connected services", "compact": true}
+            ]},
+            {"width": 224, "href": "/channels-keys-and-api-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 106, "style": "type86", "text": "Keys & channels", "compact": true}
+            ]},
+            {"width": 224, "href": "/build-a-custom-storefront", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 61, "style": "type86", "text": "Store API", "compact": true}
+            ]},
+            {"width": 224, "href": "/retail-pos-integration", "style": "layout214", "height": 36, "fill": true, "children": [
+              {"width": 69, "style": "type88", "text": "Retail POS", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 145, "style": "type124", "text": "Automation & support", "compact": true}
+            ]},
+            {"width": 224, "href": "/send-and-receive-webhooks", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 69, "style": "type86", "text": "Webhooks", "compact": true}
+            ]},
+            {"width": 224, "href": "/connect-an-ai-assistant", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 113, "style": "type86", "text": "MCP & assistants", "compact": true}
+            ]},
+            {"width": 224, "href": "/operating-a-bazaar-deployment", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 78, "style": "type86", "text": "Deployment", "compact": true}
+            ]},
+            {"width": 224, "href": "/troubleshooting-by-symptom", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 105, "style": "type86", "text": "Troubleshooting", "compact": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 692, "style": "layout89", "height": 1778, "children": [
+        {"width": 692, "style": "layout216", "height": 160, "fill": true, "children": [
+          {"width": 692, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 78, "style": "type217", "text": "Integrations", "compact": true}
+          ]},
+          {"width": 692, "style": "type218", "text": "Retail POS integration", "tag": "h1", "fill": true},
+          {"width": 692, "style": "type219", "text": "Build a staff-operated cash sale. The POS API covers quoting, recording cash and handing over stock. A terminal supplies the cashier interface.", "fill": true}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "id": "desktop-22-7776", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Prepare the till", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Create a Retail POS channel, link a location and its products and issue a dedicated publishable key. Sign the cashier in through POST /auth/user/emailpass. Send both the POS key and staff bearer token. Use the same channel ID throughout.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Look up a barcode through GET /store/products?variants[barcode]={barcode}&region_id={id} or a SKU through GET /store/product-variants?sku={sku}. Use GET /admin/pos/{channel_id}/price with variant_id, region_id and optionally quantity and customer_id.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-7780", "style": "layout67", "height": 411, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Open a quote", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Use POST /admin/pos/{channel_id}/orders with a new Idempotency-Key for the action. Send a verified customer_id or a guest email, never both. A guest email keeps retail pricing. The request accepts 1–100 lines, with integer quantities from 1 to 1,000 and up to 20 promotion codes.", "fill": true},
+          {"width": 692, "style": "layout149", "height": 243, "fill": true, "children": [
+            {"width": 692, "style": "layout249", "height": 42, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 94, "style": "type250", "text": "Example quote", "compact": true}
+            ]},
+            {"width": 692, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout251", "height": 200, "fill": true, "children": [
+              {"width": 660, "style": "type156", "text": "{\n  \"region_id\": \"reg_my\",\n  \"customer_id\": \"cus_example\",\n  \"items\": [\n    {\"variant_id\": \"variant_bag\", \"quantity\": 2}\n  ]\n}", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 692, "id": "desktop-22-7793", "style": "layout67", "height": 335, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Record cash", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Review the returned quote with the customer. For an RM 178 total and RM 200 tendered, POST the following body to /admin/pos/{channel_id}/orders/{id}/cash. Confirm the recorded payment and RM 22 change in the response.", "fill": true},
+          {"width": 692, "style": "layout149", "height": 99, "fill": true, "children": [
+            {"width": 692, "style": "layout249", "height": 42, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 145, "style": "type250", "text": "Example cash receipt", "compact": true}
+            ]},
+            {"width": 692, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout251", "height": 56, "fill": true, "children": [
+              {"width": 660, "style": "type156", "text": "{\"expected_total\": 178, \"cash_received\": 200}", "fill": true}
+            ]}
+          ]},
+          {"width": 692, "style": "type221", "text": "A price-change 409 requires a fresh quote and buyer confirmation. If cash recording times out, read the same order before retrying. Do not create a second sale to fix an unknown payment outcome.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-7807", "style": "layout67", "height": 127, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Record the handoff", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "POST /admin/pos/{channel_id}/orders/{id}/handoff with a new Idempotency-Key, a pickup shipping_option_id and items containing each order item id and quantity. Use order item IDs here, even though quote creation used variant IDs. List each item once.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-7810", "style": "layout67", "height": 223, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Resume or discard", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "GET the order by ID to check payment collection statuses and fulfilment IDs. Filter the list with is_draft_order, limit and offset. DELETE the open draft to discard an abandoned quote. Use normal Admin return, cancellation or refund workflows for completed sales.", "fill": true},
+          {"width": 692, "style": "layout229", "height": 82, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 628, "style": "type230", "text": "Quote and handoff retries reuse the original key and body for the same action. The workflow retains those keys for seven days. A new handoff needs its own key."}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 294, "href": "/build-a-custom-storefront", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 270, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 270, "style": "type232", "text": "Store API", "fill": true}
+            ]}
+          ]},
+          {"width": 294, "href": "/send-and-receive-webhooks", "style": "layout91", "height": 42, "children": [
+            {"width": 270, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 270, "style": "type232", "text": "Webhooks", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 225, "children": [
+        {"width": 236, "style": "layout4", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type234", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 185, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-22-7776", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type235", "text": "Prepare the till"}
+          ]},
+          {"width": 236, "href": "#desktop-22-7780", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Open a quote"}
+          ]},
+          {"width": 236, "href": "#desktop-22-7793", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Record cash"}
+          ]},
+          {"width": 236, "href": "#desktop-22-7807", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Record the handoff"}
+          ]},
+          {"width": 236, "href": "#desktop-22-7810", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Resume or discard"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-22-7662", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-22-7868", "style": "layout0", "height": 2577, "children": [
+    {"width": 390, "id": "mobile-22-7869", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout237", "height": 2437, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 2373, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 196, "fill": true, "children": [
+          {"width": 350, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 78, "style": "type217", "text": "Integrations", "compact": true}
+          ]},
+          {"width": 350, "style": "type238", "text": "Retail POS integration", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type239", "text": "Build a staff-operated cash sale. The POS API covers quoting, recording cash and handing over stock. A terminal supplies the cashier interface.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout67", "height": 407, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Prepare the till", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Create a Retail POS channel, link a location and its products and issue a dedicated publishable key. Sign the cashier in through POST /auth/user/emailpass. Send both the POS key and staff bearer token. Use the same channel ID throughout.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Look up a barcode through GET /store/products?variants[barcode]={barcode}&region_id={id} or a SKU through GET /store/product-variants?sku={sku}. Use GET /admin/pos/{channel_id}/price with variant_id, region_id and optionally quantity and customer_id.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 480, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Open a quote", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Use POST /admin/pos/{channel_id}/orders with a new Idempotency-Key for the action. Send a verified customer_id or a guest email, never both. A guest email keeps retail pricing. The request accepts 1–100 lines, with integer quantities from 1 to 1,000 and up to 20 promotion codes.", "fill": true},
+          {"width": 350, "style": "layout149", "height": 235, "fill": true, "children": [
+            {"width": 350, "style": "layout249", "height": 42, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 94, "style": "type250", "text": "Example quote", "compact": true}
+            ]},
+            {"width": 350, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout251", "height": 192, "fill": true, "children": [
+              {"width": 318, "style": "type252", "text": "{\n  \"region_id\": \"reg_my\",\n  \"customer_id\": \"cus_example\",\n  \"items\": [\n    {\"variant_id\": \"variant_bag\", \"quantity\": 2}\n  ]\n}", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout67", "height": 462, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Record cash", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Review the returned quote with the customer. For an RM 178 total and RM 200 tendered, POST the following body to /admin/pos/{channel_id}/orders/{id}/cash. Confirm the recorded payment and RM 22 change in the response.", "fill": true},
+          {"width": 350, "style": "layout149", "height": 95, "fill": true, "children": [
+            {"width": 350, "style": "layout249", "height": 42, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 145, "style": "type250", "text": "Example cash receipt", "compact": true}
+            ]},
+            {"width": 350, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout251", "height": 52, "fill": true, "children": [
+              {"width": 318, "style": "type252", "text": "{\"expected_total\": 178, \"cash_received\": 200}", "fill": true}
+            ]}
+          ]},
+          {"width": 350, "style": "type221", "text": "A price-change 409 requires a fresh quote and buyer confirmation. If cash recording times out, read the same order before retrying. Do not create a second sale to fix an unknown payment outcome.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 204, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Record the handoff", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "POST /admin/pos/{channel_id}/orders/{id}/handoff with a new Idempotency-Key, a pickup shipping_option_id and items containing each order item id and quantity. Use order item IDs here, even though quote creation used variant IDs. List each item once.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 372, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Resume or discard", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "GET the order by ID to check payment collection statuses and fulfilment IDs. Filter the list with is_draft_order, limit and offset. DELETE the open draft to discard an abandoned quote. Use normal Admin return, cancellation or refund workflows for completed sales.", "fill": true},
+          {"width": 350, "style": "layout229", "height": 154, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 286, "style": "type230", "text": "Quote and handoff retries reuse the original key and body for the same action. The workflow retains those keys for seven days. A new handoff needs its own key."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 161, "href": "/build-a-custom-storefront", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 137, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 137, "style": "type247", "text": "Store API", "fill": true}
+            ]}
+          ]},
+          {"width": 161, "href": "/send-and-receive-webhooks", "style": "layout91", "height": 42, "children": [
+            {"width": 137, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 137, "style": "type247", "text": "Webhooks", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-22-7869", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

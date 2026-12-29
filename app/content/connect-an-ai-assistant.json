@@ -1,0 +1,471 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-22-8297", "style": "layout0", "height": 2442, "children": [
+    {"width": 1440, "id": "desktop-22-8298", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout210", "height": 2284, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 1074, "children": [
+        {"width": 245, "style": "layout211", "height": 1074, "children": [
+          {"width": 224, "href": "/all-guides", "style": "layout4", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 73, "style": "type212", "text": "All guides", "compact": true}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 101, "style": "type124", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 224, "href": "/what-bazaar-does", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 67, "style": "type86", "text": "Use cases", "compact": true}
+            ]},
+            {"width": 224, "href": "/accounts-and-team-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Accounts & roles", "compact": true}
+            ]},
+            {"width": 224, "href": "/launch-a-store", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Launch checklist", "compact": true}
+            ]},
+            {"width": 224, "href": "/storefront-and-content", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 132, "style": "type86", "text": "Storefront & content", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Selling products", "compact": true}
+            ]},
+            {"width": 224, "href": "/products-and-variants", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 51, "style": "type86", "text": "Catalog", "compact": true}
+            ]},
+            {"width": 224, "href": "/inventory-and-malaysian-shipping", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Stock & shipping", "compact": true}
+            ]},
+            {"width": 224, "href": "/customers-and-member-pricing", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 102, "style": "type86", "text": "Member pricing", "compact": true}
+            ]},
+            {"width": 224, "href": "/promotions-and-checkout", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 117, "style": "type86", "text": "Offers & checkout", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Daily operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/duitnow-qr-payments", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 79, "style": "type86", "text": "DuitNow QR", "compact": true}
+            ]},
+            {"width": 224, "href": "/orders-delivery-and-returns", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 110, "style": "type86", "text": "Order operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/sales-and-profitability", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 96, "style": "type86", "text": "Sales analytics", "compact": true}
+            ]},
+            {"width": 224, "href": "/email-and-customer-messages", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 121, "style": "type86", "text": "Email & campaigns", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 80, "style": "type124", "text": "Integrations", "compact": true}
+            ]},
+            {"width": 224, "href": "/connected-services-and-media", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 130, "style": "type86", "text": "Connected services", "compact": true}
+            ]},
+            {"width": 224, "href": "/channels-keys-and-api-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 106, "style": "type86", "text": "Keys & channels", "compact": true}
+            ]},
+            {"width": 224, "href": "/build-a-custom-storefront", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 61, "style": "type86", "text": "Store API", "compact": true}
+            ]},
+            {"width": 224, "href": "/retail-pos-integration", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 68, "style": "type86", "text": "Retail POS", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 145, "style": "type124", "text": "Automation & support", "compact": true}
+            ]},
+            {"width": 224, "href": "/send-and-receive-webhooks", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 69, "style": "type86", "text": "Webhooks", "compact": true}
+            ]},
+            {"width": 224, "href": "/connect-an-ai-assistant", "style": "layout214", "height": 36, "fill": true, "children": [
+              {"width": 114, "style": "type88", "text": "MCP & assistants", "compact": true}
+            ]},
+            {"width": 224, "href": "/operating-a-bazaar-deployment", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 78, "style": "type86", "text": "Deployment", "compact": true}
+            ]},
+            {"width": 224, "href": "/troubleshooting-by-symptom", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 105, "style": "type86", "text": "Troubleshooting", "compact": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 692, "style": "layout89", "height": 2184, "children": [
+        {"width": 692, "style": "layout216", "height": 205, "fill": true, "children": [
+          {"width": 692, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 143, "style": "type217", "text": "Automation & support", "compact": true}
+          ]},
+          {"width": 692, "style": "type218", "text": "Connect an AI assistant", "tag": "h1", "fill": true},
+          {"width": 692, "style": "type219", "text": "Use Bazaar Assistant directly in shared Admin. For an external client, connect through Bazaar MCP with scoped access.", "fill": true},
+          {"width": 692, "href": "/mcp", "style": "layout255", "height": 30, "fill": true, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "sparkles-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 668, "style": "type187", "text": "Open the Bazaar MCP reference"}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "id": "desktop-22-8412", "style": "layout67", "height": 459, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Choose a binding", "tag": "h2", "fill": true},
+          {"width": 692, "style": "layout138", "height": 318, "fill": true, "children": [
+            {"width": 692, "style": "layout223", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type224", "text": "Connection"},
+              {"width": 416, "style": "type225", "text": "Whose access it uses"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 72, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "My account"},
+              {"width": 416, "style": "type228", "text": "Current personal permissions in active businesses, including future memberships"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 72, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Business token"},
+              {"width": 416, "style": "type228", "text": "Manager-level service identity in one business, created by its owner"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 72, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Managed ChatGPT OAuth"},
+              {"width": 416, "style": "type228", "text": "Read-only grant for one consenting user and business, if deployed"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Standalone MCP"},
+              {"width": 416, "style": "type228", "text": "The Admin credential configured for that server"}
+            ]}
+          ]},
+          {"width": 692, "style": "type221", "text": "A business token can survive ownership or staffing changes. It cannot manage users or API keys. Dedicated business tokens require self-serve owner roles and are unavailable under enterprise RBAC. A pending invitation or an unassigned role does not grant account access.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-8435", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Connect with a managed token", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Open the Admin user menu and select MCP tokens. Owners can also use Settings → Developer → MCP tokens. Name the integration, check its binding, start with Read only and select an expiry. Save the one-time token securely.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Copy the MCP server URL to a Streamable HTTP client. Put the bearer token in the client’s secret settings. Use the URL displayed for the account host, ending in /mcp. Signing out does not revoke a token. Use Revoke on the token page.", "runs": [{"style": "type221", "text": "Copy the MCP server URL to a Streamable HTTP client. Put the bearer token in the client’s secret settings. Use the URL displayed for the account host, ending in /mcp. Signing out does not revoke a token. Use "}, {"style": "type222", "text": "Revoke"}, {"style": "type221", "text": " on the token page."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-8439", "style": "layout67", "height": 431, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Find an operation", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Use bazaar_list_businesses for managed access. An account token requires a business slug on each read or write. A business token defaults to its own store. Search with bazaar_list_operations, follow next_offset and inspect the exact route with bazaar_describe_operation.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Use bazaar_read for GET or HEAD. Place path parameters under path and filters under query. For example, pass the following input to read five products from the sample store.", "fill": true},
+          {"width": 692, "style": "layout149", "height": 195, "fill": true, "children": [
+            {"width": 692, "style": "layout249", "height": 42, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 80, "style": "type250", "text": "bazaar_read", "compact": true}
+            ]},
+            {"width": 692, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout251", "height": 152, "fill": true, "children": [
+              {"width": 660, "style": "type156", "text": "{\n  \"business\": \"kedai-pagi\",\n  \"operation\": \"GET /admin/products\",\n  \"query\": {\"limit\": 5, \"fields\": \"id,title\"}\n}", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 692, "id": "desktop-22-8453", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Decide when to allow writes", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Read-only clients have no bazaar_write. A write-enabled caller can submit JSON in body or supported multipart files. Confirm the business, record and intended change first. Re-read the record afterwards. Use idempotency_key on POS quote and handoff operations.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Managed MCP can list issued copies with GET /admin/orders/{id}/documents. Retrieving a PDF uses POST with action archive, so it requires write access. Inspect the live catalog and permissions first. Keep within the 8 MiB request and 2 MiB upstream response limits.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-8457", "style": "layout67", "height": 345, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "ChatGPT OAuth · deployment check", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "For managed ChatGPT OAuth, check that your operator enabled the account service. Use client ID bazaar-chatgpt, no client secret, token endpoint authentication none, PKCE S256, scope bazaar:read and OpenID Connect off. Use a registered callback URL.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Sign in to Bazaar, choose one business and review the grant. The proposed connection can read records and files your role can access, with no writes. Its 15-minute access tokens renew within a grant of up to 30 days. Revoke the ChatGPT entry in MCP tokens to disconnect it.", "fill": true},
+          {"width": 692, "style": "layout229", "height": 82, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 628, "style": "type230", "text": "Try “List five product titles in Kedai Pagi. Show only IDs and titles.” Compare the result with Admin before building a larger workflow."}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 294, "href": "/send-and-receive-webhooks", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 270, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 270, "style": "type232", "text": "Webhooks", "fill": true}
+            ]}
+          ]},
+          {"width": 294, "href": "/operating-a-bazaar-deployment", "style": "layout91", "height": 42, "children": [
+            {"width": 270, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 270, "style": "type232", "text": "Deployment", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 246, "children": [
+        {"width": 236, "style": "layout4", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type234", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 206, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-22-8412", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type235", "text": "Choose a binding"}
+          ]},
+          {"width": 236, "href": "#desktop-22-8435", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Connect with a managed token"}
+          ]},
+          {"width": 236, "href": "#desktop-22-8439", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Find an operation"}
+          ]},
+          {"width": 236, "href": "#desktop-22-8453", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Decide when to allow writes"}
+          ]},
+          {"width": 236, "href": "#desktop-22-8457", "style": "layout125", "height": 58, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "ChatGPT OAuth · deployment check"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-22-8298", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-22-8516", "style": "layout0", "height": 3150, "children": [
+    {"width": 390, "id": "mobile-22-8517", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout237", "height": 3010, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 2946, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 215, "fill": true, "children": [
+          {"width": 350, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 143, "style": "type217", "text": "Automation & support", "compact": true}
+          ]},
+          {"width": 350, "style": "type238", "text": "Connect an AI assistant", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type239", "text": "Use Bazaar Assistant directly in shared Admin. For an external client, connect through Bazaar MCP with scoped access.", "fill": true},
+          {"width": 350, "href": "/mcp", "style": "layout255", "height": 30, "fill": true, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "sparkles-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 326, "style": "type187", "text": "Open the Bazaar MCP reference"}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout67", "height": 599, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Choose a binding", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout138", "height": 354, "fill": true, "children": [
+            {"width": 350, "style": "layout241", "height": 42, "fill": true, "children": [
+              {"width": 112, "style": "type242", "text": "Connection"},
+              {"width": 202, "style": "type243", "text": "Whose access it uses"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 82, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "My account"},
+              {"width": 202, "style": "type246", "text": "Current personal permissions in active businesses, including future memberships"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 82, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Business token"},
+              {"width": 202, "style": "type246", "text": "Manager-level service identity in one business, created by its owner"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 82, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Managed ChatGPT OAuth"},
+              {"width": 202, "style": "type246", "text": "Read-only grant for one consenting user and business, if deployed"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Standalone MCP"},
+              {"width": 202, "style": "type246", "text": "The Admin credential configured for that server"}
+            ]}
+          ]},
+          {"width": 350, "style": "type221", "text": "A business token can survive ownership or staffing changes. It cannot manage users or API keys. Dedicated business tokens require self-serve owner roles and are unavailable under enterprise RBAC. A pending invitation or an unassigned role does not grant account access.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 380, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Connect with a managed token", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Open the Admin user menu and select MCP tokens. Owners can also use Settings → Developer → MCP tokens. Name the integration, check its binding, start with Read only and select an expiry. Save the one-time token securely.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Copy the MCP server URL to a Streamable HTTP client. Put the bearer token in the client’s secret settings. Use the URL displayed for the account host, ending in /mcp. Signing out does not revoke a token. Use Revoke on the token page.", "runs": [{"style": "type221", "text": "Copy the MCP server URL to a Streamable HTTP client. Put the bearer token in the client’s secret settings. Use the URL displayed for the account host, ending in /mcp. Signing out does not revoke a token. Use "}, {"style": "type222", "text": "Revoke"}, {"style": "type221", "text": " on the token page."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 542, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Find an operation", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Use bazaar_list_businesses for managed access. An account token requires a business slug on each read or write. A business token defaults to its own store. Search with bazaar_list_operations, follow next_offset and inspect the exact route with bazaar_describe_operation.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Use bazaar_read for GET or HEAD. Place path parameters under path and filters under query. For example, pass the following input to read five products from the sample store.", "fill": true},
+          {"width": 350, "style": "layout149", "height": 175, "fill": true, "children": [
+            {"width": 350, "style": "layout249", "height": 42, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 80, "style": "type250", "text": "bazaar_read", "compact": true}
+            ]},
+            {"width": 350, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout251", "height": 132, "fill": true, "children": [
+              {"width": 318, "style": "type252", "text": "{\n  \"business\": \"kedai-pagi\",\n  \"operation\": \"GET /admin/products\",\n  \"query\": {\"limit\": 5, \"fields\": \"id,title\"}\n}", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout67", "height": 407, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Decide when to allow writes", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Read-only clients have no bazaar_write. A write-enabled caller can submit JSON in body or supported multipart files. Confirm the business, record and intended change first. Re-read the record afterwards. Use idempotency_key on POS quote and handoff operations.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Managed MCP can list issued copies with GET /admin/orders/{id}/documents. Retrieving a PDF uses POST with action archive, so it requires write access. Inspect the live catalog and permissions first. Keep within the 8 MiB request and 2 MiB upstream response limits.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 551, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "ChatGPT OAuth · deployment check", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "For managed ChatGPT OAuth, check that your operator enabled the account service. Use client ID bazaar-chatgpt, no client secret, token endpoint authentication none, PKCE S256, scope bazaar:read and OpenID Connect off. Use a registered callback URL.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Sign in to Bazaar, choose one business and review the grant. The proposed connection can read records and files your role can access, with no writes. Its 15-minute access tokens renew within a grant of up to 30 days. Revoke the ChatGPT entry in MCP tokens to disconnect it.", "fill": true},
+          {"width": 350, "style": "layout229", "height": 130, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 286, "style": "type230", "text": "Try “List five product titles in Kedai Pagi. Show only IDs and titles.” Compare the result with Admin before building a larger workflow."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 161, "href": "/send-and-receive-webhooks", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 137, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 137, "style": "type247", "text": "Webhooks", "fill": true}
+            ]}
+          ]},
+          {"width": 161, "href": "/operating-a-bazaar-deployment", "style": "layout91", "height": 42, "children": [
+            {"width": 137, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 137, "style": "type247", "text": "Deployment", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-22-8517", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

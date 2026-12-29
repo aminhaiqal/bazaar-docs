@@ -1,0 +1,425 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-22-7982", "style": "layout0", "height": 2353, "children": [
+    {"width": 1440, "id": "desktop-22-7983", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout210", "height": 2195, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 1074, "children": [
+        {"width": 245, "style": "layout211", "height": 1074, "children": [
+          {"width": 224, "href": "/all-guides", "style": "layout4", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 73, "style": "type212", "text": "All guides", "compact": true}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 101, "style": "type124", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 224, "href": "/what-bazaar-does", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 67, "style": "type86", "text": "Use cases", "compact": true}
+            ]},
+            {"width": 224, "href": "/accounts-and-team-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Accounts & roles", "compact": true}
+            ]},
+            {"width": 224, "href": "/launch-a-store", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Launch checklist", "compact": true}
+            ]},
+            {"width": 224, "href": "/storefront-and-content", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 132, "style": "type86", "text": "Storefront & content", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Selling products", "compact": true}
+            ]},
+            {"width": 224, "href": "/products-and-variants", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 51, "style": "type86", "text": "Catalog", "compact": true}
+            ]},
+            {"width": 224, "href": "/inventory-and-malaysian-shipping", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Stock & shipping", "compact": true}
+            ]},
+            {"width": 224, "href": "/customers-and-member-pricing", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 102, "style": "type86", "text": "Member pricing", "compact": true}
+            ]},
+            {"width": 224, "href": "/promotions-and-checkout", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 117, "style": "type86", "text": "Offers & checkout", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Daily operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/duitnow-qr-payments", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 79, "style": "type86", "text": "DuitNow QR", "compact": true}
+            ]},
+            {"width": 224, "href": "/orders-delivery-and-returns", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 110, "style": "type86", "text": "Order operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/sales-and-profitability", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 96, "style": "type86", "text": "Sales analytics", "compact": true}
+            ]},
+            {"width": 224, "href": "/email-and-customer-messages", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 121, "style": "type86", "text": "Email & campaigns", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 80, "style": "type124", "text": "Integrations", "compact": true}
+            ]},
+            {"width": 224, "href": "/connected-services-and-media", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 130, "style": "type86", "text": "Connected services", "compact": true}
+            ]},
+            {"width": 224, "href": "/channels-keys-and-api-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 106, "style": "type86", "text": "Keys & channels", "compact": true}
+            ]},
+            {"width": 224, "href": "/build-a-custom-storefront", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 61, "style": "type86", "text": "Store API", "compact": true}
+            ]},
+            {"width": 224, "href": "/retail-pos-integration", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 68, "style": "type86", "text": "Retail POS", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 145, "style": "type124", "text": "Automation & support", "compact": true}
+            ]},
+            {"width": 224, "href": "/send-and-receive-webhooks", "style": "layout214", "height": 36, "fill": true, "children": [
+              {"width": 70, "style": "type88", "text": "Webhooks", "compact": true}
+            ]},
+            {"width": 224, "href": "/connect-an-ai-assistant", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 113, "style": "type86", "text": "MCP & assistants", "compact": true}
+            ]},
+            {"width": 224, "href": "/operating-a-bazaar-deployment", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 78, "style": "type86", "text": "Deployment", "compact": true}
+            ]},
+            {"width": 224, "href": "/troubleshooting-by-symptom", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 105, "style": "type86", "text": "Troubleshooting", "compact": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 692, "style": "layout89", "height": 2095, "children": [
+        {"width": 692, "style": "layout216", "height": 199, "fill": true, "children": [
+          {"width": 692, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 143, "style": "type217", "text": "Automation & support", "compact": true}
+          ]},
+          {"width": 692, "style": "type218", "text": "Send and receive webhooks", "tag": "h1", "fill": true},
+          {"width": 692, "style": "type219", "text": "Notify an external system when a business record changes. Design the receiver to tolerate retries and events arriving out of order.", "fill": true},
+          {"width": 335, "href": "/api-webhook-topics", "style": "layout253", "height": 24, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "link-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 206, "style": "type254", "text": "Browse all 87 webhook topics", "compact": true},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "id": "desktop-22-8097", "style": "layout67", "height": 249, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Register a destination", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "As Owner, open Settings → Webhooks → Add endpoint. Choose a public HTTPS hostname on port 443 with public IPv4 resolution, no embedded credentials and no fragment. Use the final URL because Bazaar does not follow redirects. Select only the events the receiver needs.", "runs": [{"style": "type221", "text": "As Owner, open "}, {"style": "type222", "text": "Settings → Webhooks → Add endpoint"}, {"style": "type221", "text": ". Choose a public HTTPS hostname on port 443 with public IPv4 resolution, no embedded credentials and no fragment. Use the final URL because Bazaar does not follow redirects. Select only the events the receiver needs."}], "fill": true},
+          {"width": 692, "style": "type221", "text": "Choose Create endpoint and save the signing secret when shown. The list displays the origin and a short ID. To change the URL, create a replacement endpoint. Each business supports up to 20 endpoints. Licensed access uses the corresponding api_key permissions.", "runs": [{"style": "type221", "text": "Choose "}, {"style": "type222", "text": "Create endpoint"}, {"style": "type221", "text": " and save the signing secret when shown. The list displays the origin and a short ID. To change the URL, create a replacement endpoint. Each business supports up to 20 endpoints. Licensed access uses the corresponding api_key permissions."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-8101", "style": "layout67", "height": 531, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Test a subscription", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Choose Send test. The worker checks the queue each minute. Look for webhook.test and a successful 2xx response in Recent deliveries. Then test one real business action in a controlled store. A synthetic test confirms delivery, not that your event filter matched a purchase.", "runs": [{"style": "type221", "text": "Choose "}, {"style": "type222", "text": "Send test"}, {"style": "type221", "text": ". The worker checks the queue each minute. Look for webhook.test and a successful 2xx response in "}, {"style": "type222", "text": "Recent deliveries"}, {"style": "type221", "text": ". Then test one real business action in a controlled store. A synthetic test confirms delivery, not that your event filter matched a purchase."}], "fill": true},
+          {"width": 692, "style": "layout149", "height": 363, "fill": true, "children": [
+            {"width": 692, "style": "layout249", "height": 42, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 224, "style": "type250", "text": "Example event · abbreviated IDs", "compact": true}
+            ]},
+            {"width": 692, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout251", "height": 320, "fill": true, "children": [
+              {"width": 660, "style": "type156", "text": "{\n  \"id\": \"evt_example\",\n  \"type\": \"inventory.updated\",\n  \"created_at\": \"2026-12-01T12:00:00Z\",\n  \"business\": \"kedai-pagi\",\n  \"data\": {\n    \"id\": \"ilev_example\",\n    \"action\": \"updated\",\n    \"stocked_quantity\": 15,\n    \"reserved_quantity\": 3\n  }\n}", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 692, "id": "desktop-22-8114", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Check the request before processing", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Preserve the raw body. Read X-Bazaar-Timestamp as Unix seconds. The repository example rejects timestamps more than 300 seconds from the receiver’s clock. Use the full signing secret including its whsec_ prefix.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Compute HMAC-SHA256 over the timestamp, a literal dot and the original body bytes. Compare the result with the hexadecimal value after sha256= in X-Bazaar-Signature using a timing-safe comparison. Parse the JSON only after the check passes.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-8118", "style": "layout67", "height": 276, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Process an event once", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Deduplicate on the signed body id. Record it with the business and queue the work before responding with 2xx. X-Bazaar-Delivery identifies the delivery across retries. X-Bazaar-Event mirrors the type. The request timeout is ten seconds. Retrieve current resource details with your own authorised client.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Product creation includes duplicated drafts. Use product.published when visibility matters. Inventory level changes use inventory.updated and an action. Product and stock data can reflect the record at processing time. An order.placed event alone does not mean the buyer has paid.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-8122", "style": "layout67", "height": 318, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Retry, pause or replace", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "The automatic retry delays are 1, 5, 30 and 120 minutes. Manual Retry restarts the schedule for a failed delivery with the same body and delivery ID. The list returns the latest 25 deliveries per endpoint. Records expire after 30 days.", "runs": [{"style": "type221", "text": "The automatic retry delays are 1, 5, 30 and 120 minutes. Manual "}, {"style": "type222", "text": "Retry"}, {"style": "type221", "text": " restarts the schedule for a failed delivery with the same body and delivery ID. The list returns the latest 25 deliveries per endpoint. Records expire after 30 days."}], "fill": true},
+          {"width": 692, "style": "type221", "text": "Pause holds pending deliveries and stops new events. Resume before retrying. Removing an event subscription cancels pending sends for it. Deleting an endpoint removes its queue and history. Requests already in flight can finish.", "fill": true},
+          {"width": 692, "style": "layout248", "height": 82, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 628, "style": "type230", "text": "Rotating the signing secret changes new requests immediately. Coordinate the change with the receiver and verify another test delivery."}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 294, "href": "/retail-pos-integration", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 270, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 270, "style": "type232", "text": "Retail POS", "fill": true}
+            ]}
+          ]},
+          {"width": 294, "href": "/connect-an-ai-assistant", "style": "layout91", "height": 42, "children": [
+            {"width": 270, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 270, "style": "type232", "text": "MCP & assistants", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 246, "children": [
+        {"width": 236, "style": "layout4", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type234", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 206, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-22-8097", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type235", "text": "Register a destination"}
+          ]},
+          {"width": 236, "href": "#desktop-22-8101", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Test a subscription"}
+          ]},
+          {"width": 236, "href": "#desktop-22-8114", "style": "layout125", "height": 58, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Check the request before processing"}
+          ]},
+          {"width": 236, "href": "#desktop-22-8118", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Process an event once"}
+          ]},
+          {"width": 236, "href": "#desktop-22-8122", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Retry, pause or replace"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-22-7983", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-22-8186", "style": "layout0", "height": 3008, "children": [
+    {"width": 390, "id": "mobile-22-8187", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout237", "height": 2868, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 2804, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 273, "fill": true, "children": [
+          {"width": 350, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 143, "style": "type217", "text": "Automation & support", "compact": true}
+          ]},
+          {"width": 350, "style": "type238", "text": "Send and receive webhooks", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type239", "text": "Notify an external system when a business record changes. Design the receiver to tolerate retries and events arriving out of order.", "fill": true},
+          {"width": 335, "href": "/api-webhook-topics", "style": "layout253", "height": 24, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "link-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 206, "style": "type254", "text": "Browse all 87 webhook topics", "compact": true},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout67", "height": 407, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Register a destination", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "As Owner, open Settings → Webhooks → Add endpoint. Choose a public HTTPS hostname on port 443 with public IPv4 resolution, no embedded credentials and no fragment. Use the final URL because Bazaar does not follow redirects. Select only the events the receiver needs.", "runs": [{"style": "type221", "text": "As Owner, open "}, {"style": "type222", "text": "Settings → Webhooks → Add endpoint"}, {"style": "type221", "text": ". Choose a public HTTPS hostname on port 443 with public IPv4 resolution, no embedded credentials and no fragment. Use the final URL because Bazaar does not follow redirects. Select only the events the receiver needs."}], "fill": true},
+          {"width": 350, "style": "type221", "text": "Choose Create endpoint and save the signing secret when shown. The list displays the origin and a short ID. To change the URL, create a replacement endpoint. Each business supports up to 20 endpoints. Licensed access uses the corresponding api_key permissions.", "runs": [{"style": "type221", "text": "Choose "}, {"style": "type222", "text": "Create endpoint"}, {"style": "type221", "text": " and save the signing secret when shown. The list displays the origin and a short ID. To change the URL, create a replacement endpoint. Each business supports up to 20 endpoints. Licensed access uses the corresponding api_key permissions."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 560, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Test a subscription", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Choose Send test. The worker checks the queue each minute. Look for webhook.test and a successful 2xx response in Recent deliveries. Then test one real business action in a controlled store. A synthetic test confirms delivery, not that your event filter matched a purchase.", "runs": [{"style": "type221", "text": "Choose "}, {"style": "type222", "text": "Send test"}, {"style": "type221", "text": ". The worker checks the queue each minute. Look for webhook.test and a successful 2xx response in "}, {"style": "type222", "text": "Recent deliveries"}, {"style": "type221", "text": ". Then test one real business action in a controlled store. A synthetic test confirms delivery, not that your event filter matched a purchase."}], "fill": true},
+          {"width": 350, "style": "layout149", "height": 315, "fill": true, "children": [
+            {"width": 350, "style": "layout249", "height": 42, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 224, "style": "type250", "text": "Example event · abbreviated IDs", "compact": true}
+            ]},
+            {"width": 350, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout251", "height": 272, "fill": true, "children": [
+              {"width": 318, "style": "type252", "text": "{\n  \"id\": \"evt_example\",\n  \"type\": \"inventory.updated\",\n  \"created_at\": \"2026-12-01T12:00:00Z\",\n  \"business\": \"kedai-pagi\",\n  \"data\": {\n    \"id\": \"ilev_example\",\n    \"action\": \"updated\",\n    \"stocked_quantity\": 15,\n    \"reserved_quantity\": 3\n  }\n}", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout67", "height": 381, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Check the request before processing", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Preserve the raw body. Read X-Bazaar-Timestamp as Unix seconds. The repository example rejects timestamps more than 300 seconds from the receiver’s clock. Use the full signing secret including its whsec_ prefix.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Compute HMAC-SHA256 over the timestamp, a literal dot and the original body bytes. Compare the result with the hexadecimal value after sha256= in X-Bazaar-Signature using a timing-safe comparison. Parse the JSON only after the check passes.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 434, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Process an event once", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Deduplicate on the signed body id. Record it with the business and queue the work before responding with 2xx. X-Bazaar-Delivery identifies the delivery across retries. X-Bazaar-Event mirrors the type. The request timeout is ten seconds. Retrieve current resource details with your own authorised client.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Product creation includes duplicated drafts. Use product.published when visibility matters. Inventory level changes use inventory.updated and an action. Product and stock data can reflect the record at processing time. An order.placed event alone does not mean the buyer has paid.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 497, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Retry, pause or replace", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "The automatic retry delays are 1, 5, 30 and 120 minutes. Manual Retry restarts the schedule for a failed delivery with the same body and delivery ID. The list returns the latest 25 deliveries per endpoint. Records expire after 30 days.", "runs": [{"style": "type221", "text": "The automatic retry delays are 1, 5, 30 and 120 minutes. Manual "}, {"style": "type222", "text": "Retry"}, {"style": "type221", "text": " restarts the schedule for a failed delivery with the same body and delivery ID. The list returns the latest 25 deliveries per endpoint. Records expire after 30 days."}], "fill": true},
+          {"width": 350, "style": "type221", "text": "Pause holds pending deliveries and stops new events. Resume before retrying. Removing an event subscription cancels pending sends for it. Deleting an endpoint removes its queue and history. Requests already in flight can finish.", "fill": true},
+          {"width": 350, "style": "layout248", "height": 130, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 286, "style": "type230", "text": "Rotating the signing secret changes new requests immediately. Coordinate the change with the receiver and verify another test delivery."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 161, "href": "/retail-pos-integration", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 137, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 137, "style": "type247", "text": "Retail POS", "fill": true}
+            ]}
+          ]},
+          {"width": 161, "href": "/connect-an-ai-assistant", "style": "layout91", "height": 42, "children": [
+            {"width": 137, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 137, "style": "type247", "text": "MCP & assistants", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-22-8187", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+body { font-family: "Inter Variable", sans-serif; color: #18181b; }
+body > .desktop { max-width: 1440px; margin: auto; }
+.mobile { display: none; }
+.box { display: flex; align-items: flex-start; min-width: 0; max-width: 100%; }
+.copy { white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; max-width: 100%; }
+.compact { white-space: nowrap; overflow-wrap: normal; }
+.fixed-size { flex-shrink: 0; }
+.illustration { align-self: center; }
+button, a { cursor: pointer; text-align: left; }
+a:hover .copy, a.copy:hover { text-decoration: underline; text-underline-offset: 3px; }
+button:hover { filter: brightness(.97); }
+:focus-visible { outline: 2px solid #2555cd; outline-offset: 2px; }
+header h2 { white-space: nowrap; }
+dialog {
+  width: min(620px, 100% - 32px);
+  margin: min(12vh, 100px) auto auto;
+  max-height: 80dvh;
+  border-radius: 16px;
+  box-shadow: 0 16px 48px #0002;
+}
+dialog.menu { width: min(370px, 100% - 20px); margin-top: 10px; max-height: calc(100dvh - 20px); }
+dialog::backdrop { background: #18181b80; }
+html:has(dialog[open]) { overflow: hidden; }
+.close { position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; display: grid; place-items: center; }
+.search-input { display: flex; gap: 12px; height: 64px; padding: 0 60px 0 20px; align-items: center; }
+.search-input input { width: 100%; outline: none; font-size: 17px; letter-spacing: -.3px; }
+.search-input input::placeholder { color: #616572; }
+.results { border-top: 1px solid #e4e4e7; padding: 10px; }
+.results a, .results p { display: block; padding: 12px 16px; font-size: 15px; border-radius: 9px; }
+.results a:hover, .results a:first-child { background: #edf3ff; color: #2555cd; }
+@media (max-width: 999px) {
+  .desktop { display: none; }
+  .mobile { display: block; max-width: 620px; margin: auto; }
+  dialog:not(.menu) { width: min(358px, 100% - 32px); margin-top: 24px; }
+}
+@media (max-width: 389px) {
+  .compact { white-space: normal; overflow-wrap: anywhere; }
+  header .compact { white-space: nowrap; }
+}
+.endpoint { word-break: break-all; }
+@media (min-width: 1000px) and (max-width: 1290px) {
+  main .compact { white-space: normal; }
+}

@@ -1,0 +1,244 @@
+{
+  "desktop": {"width": 620, "id": "desktop-16-2240", "style": "layout160", "height": 610, "children": [
+    {"width": 620, "style": "layout161", "height": 64, "fill": true, "children": [
+      {"width": 76, "href": "/search-suggestions", "style": "layout162", "height": 42, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "arrow-left-18-18-2555cd.svg", "height": 18, "fill": true}
+        ]},
+        {"width": 47, "style": "type179", "text": "Setup", "compact": true}
+      ]},
+      {"width": 40, "style": "layout5", "height": 40, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "x-mark-18-18-616572.svg", "height": 18, "fill": true}
+        ]}
+      ]}
+    ]},
+    {"width": 620, "style": "layout16", "children": [], "height": 1, "fill": true},
+    {"width": 620, "style": "layout164", "height": 543, "fill": true, "children": [
+      {"width": 600, "style": "layout171", "height": 513, "fill": true, "children": [
+        {"width": 600, "style": "layout172", "height": 30, "fill": true, "children": [
+          {"width": 112, "style": "type173", "text": "7 matching guides", "compact": true}
+        ]},
+        {"width": 600, "href": "/create-a-business", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type175", "text": "Create a business", "fill": true},
+            {"width": 92, "style": "type176", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/join-a-business", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Join a business", "fill": true},
+            {"width": 92, "style": "type176", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/add-your-store-logo", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Add your store logo", "fill": true},
+            {"width": 92, "style": "type176", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/connect-bazaar-mcp", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "sparkles-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Connect Bazaar MCP", "fill": true},
+            {"width": 95, "style": "type176", "text": "Developer tools", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/store-connect-a-custom-domain", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Connect a custom domain", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/store-invite-staff-and-manage-roles", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Invite staff and manage roles", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/assistant-meet-bazaar-assistant", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "sparkles-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Meet Bazaar Assistant", "fill": true},
+            {"width": 101, "style": "type176", "text": "Bazaar Assistant", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 358, "style": "layout160", "height": 610, "children": [
+    {"width": 358, "style": "layout161", "height": 64, "fill": true, "children": [
+      {"width": 76, "href": "/search-suggestions", "style": "layout162", "height": 42, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "arrow-left-18-18-2555cd.svg", "height": 18, "fill": true}
+        ]},
+        {"width": 47, "style": "type179", "text": "Setup", "compact": true}
+      ]},
+      {"width": 40, "style": "layout5", "height": 40, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "x-mark-18-18-616572.svg", "height": 18, "fill": true}
+        ]}
+      ]}
+    ]},
+    {"width": 358, "style": "layout16", "children": [], "height": 1, "fill": true},
+    {"width": 358, "style": "layout164", "height": 543, "fill": true, "children": [
+      {"width": 338, "style": "layout171", "height": 513, "fill": true, "children": [
+        {"width": 338, "style": "layout172", "height": 30, "fill": true, "children": [
+          {"width": 112, "style": "type173", "text": "7 matching guides", "compact": true}
+        ]},
+        {"width": 338, "href": "/create-a-business", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type175", "text": "Create a business", "fill": true},
+            {"width": 92, "style": "type176", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/join-a-business", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Join a business", "fill": true},
+            {"width": 92, "style": "type176", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/add-your-store-logo", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Add your store logo", "fill": true},
+            {"width": 92, "style": "type176", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/connect-bazaar-mcp", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "sparkles-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Connect Bazaar MCP", "fill": true},
+            {"width": 95, "style": "type176", "text": "Developer tools", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/store-connect-a-custom-domain", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Connect a custom domain", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/store-invite-staff-and-manage-roles", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "building-storefront-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Invite staff and manage roles", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/assistant-meet-bazaar-assistant", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "sparkles-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Meet Bazaar Assistant", "fill": true},
+            {"width": 101, "style": "type176", "text": "Bazaar Assistant", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

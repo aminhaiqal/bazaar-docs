@@ -1,0 +1,417 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-15-3071", "style": "layout0", "height": 1308, "children": [
+    {"width": 1440, "id": "desktop-15-3072", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout79", "height": 1150, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 601, "children": [
+        {"width": 248, "style": "layout80", "height": 601, "children": [
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "building-storefront-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 100, "style": "type83", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/create-a-business", "style": "layout85", "height": 36, "children": [
+                {"width": 116, "style": "type86", "text": "Create a business", "compact": true}
+              ]},
+              {"width": 242, "href": "/join-a-business", "style": "layout85", "height": 36, "children": [
+                {"width": 100, "style": "type86", "text": "Join a business", "compact": true}
+              ]},
+              {"width": 242, "href": "/add-your-store-logo", "style": "layout85", "height": 36, "children": [
+                {"width": 128, "style": "type86", "text": "Add your store logo", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "archive-box-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 136, "style": "type83", "text": "Products & inventory", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/add-a-product", "style": "layout85", "height": 36, "children": [
+                {"width": 93, "style": "type86", "text": "Add a product", "compact": true}
+              ]},
+              {"width": 242, "href": "/update-stock-levels", "style": "layout85", "height": 36, "children": [
+                {"width": 128, "style": "type86", "text": "Update stock levels", "compact": true}
+              ]},
+              {"width": 242, "href": "/set-member-prices", "style": "layout85", "height": 36, "children": [
+                {"width": 123, "style": "type86", "text": "Set member prices", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "shopping-bag-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 125, "style": "type83", "text": "Orders & payments", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/verify-a-duitnow-qr-payment", "style": "layout85", "height": 36, "children": [
+                {"width": 133, "style": "type86", "text": "Verify a QR payment", "compact": true}
+              ]},
+              {"width": 242, "href": "/download-an-invoice", "style": "layout85", "height": 36, "children": [
+                {"width": 134, "style": "type86", "text": "Download an invoice", "compact": true}
+              ]},
+              {"width": 242, "style": "layout87", "height": 36, "children": [
+                {"width": 88, "style": "type88", "text": "Ship an order", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 103, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "code-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 102, "style": "type83", "text": "Developer tools", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 73, "fill": true, "children": [
+              {"width": 242, "href": "/api", "style": "layout85", "height": 36, "children": [
+                {"width": 88, "style": "type86", "text": "API reference", "compact": true}
+              ]},
+              {"width": 242, "href": "/mcp", "style": "layout85", "height": 36, "children": [
+                {"width": 80, "style": "type86", "text": "Bazaar MCP", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 684, "style": "layout89", "height": 1042, "children": [
+        {"width": 684, "style": "layout90", "height": 162, "fill": true, "children": [
+          {"width": 684, "style": "layout91", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-717580.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 126, "style": "type93", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 684, "style": "layout19", "height": 118, "fill": true, "children": [
+            {"width": 684, "style": "type94", "text": "Ship an order", "tag": "h1", "fill": true},
+            {"width": 684, "style": "type95", "text": "Prepare items for dispatch, add courier tracking and let the customer know their parcel is on its way.", "fill": true}
+          ]}
+        ]},
+        {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 684, "id": "desktop-15-3181", "style": "layout19", "height": 97, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 647, "style": "type99", "text": "Choose the items", "tag": "h2"}
+          ]},
+          {"width": 684, "style": "type100", "text": "In Orders, open the order and choose Fulfill items. Check the quantities against the items in the parcel. Leave any items shipping later out of this fulfillment.", "runs": [{"style": "type100", "text": "In "}, {"style": "type113", "text": "Orders"}, {"style": "type100", "text": ", open the order and choose "}, {"style": "type113", "text": "Fulfill items"}, {"style": "type100", "text": ". Check the quantities against the items in the parcel. Leave any items shipping later out of this fulfillment."}], "fill": true}
+        ]},
+        {"width": 684, "id": "desktop-15-3187", "style": "layout19", "height": 295, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 647, "style": "type99", "text": "Create the fulfillment", "tag": "h2"}
+          ]},
+          {"width": 684, "style": "type100", "text": "Select the stock location and check the shipping method. Choose Create Fulfillment. When the courier has the parcel, select Mark as shipped.", "runs": [{"style": "type100", "text": "Select the stock location and check the shipping method. Choose "}, {"style": "type113", "text": "Create Fulfillment"}, {"style": "type100", "text": ". When the courier has the parcel, select "}, {"style": "type113", "text": "Mark as shipped"}, {"style": "type100", "text": "."}], "fill": true},
+          {"width": 684, "style": "layout138", "height": 186, "fill": true, "children": [
+            {"width": 684, "style": "layout139", "height": 46, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "truck-fast-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 110, "style": "type140", "text": "Shipment details", "compact": true}
+            ]},
+            {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 270, "style": "type142", "text": "Tracking number"},
+              {"width": 372, "style": "type143", "text": "Courier parcel ID", "align": "right"}
+            ]},
+            {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 270, "style": "type142", "text": "Tracking URL"},
+              {"width": 372, "style": "type143", "text": "Parcel tracking page", "align": "right"}
+            ]},
+            {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 270, "style": "type142", "text": "Label URL"},
+              {"width": 372, "style": "type143", "text": "Shipping label link", "align": "right"}
+            ]}
+          ]}
+        ]},
+        {"width": 684, "id": "desktop-15-3216", "style": "layout19", "height": 124, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 647, "style": "type99", "text": "Add tracking", "tag": "h2"}
+          ]},
+          {"width": 684, "style": "type100", "text": "Choose Add tracking number, enter the courier details and check Send notification before confirming. Use Mark as delivered only after the parcel arrives. For collection, use Mark as picked up.", "fill": true}
+        ]},
+        {"width": 684, "style": "layout144", "height": 109, "fill": true, "children": [
+          {"width": 20, "style": "layout5", "height": 22, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 616, "style": "layout115", "height": 71, "children": [
+            {"width": 616, "style": "type145", "text": "Sending a second parcel?", "fill": true},
+            {"width": 616, "style": "type117", "text": "Create a separate fulfillment for the remaining items so each parcel has its own tracking details.", "fill": true}
+          ]}
+        ]},
+        {"width": 684, "style": "layout90", "height": 62, "fill": true, "children": [
+          {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 684, "style": "layout118", "height": 41, "fill": true, "children": [
+            {"width": 294, "href": "/download-an-invoice", "style": "layout91", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 270, "style": "layout119", "height": 41, "children": [
+                {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+                {"width": 270, "style": "type121", "text": "Download an invoice", "fill": true}
+              ]}
+            ]},
+            {"width": 294, "href": "/list-products", "style": "layout91", "height": 41, "children": [
+              {"width": 270, "style": "layout122", "height": 41, "children": [
+                {"width": 27, "style": "type120", "text": "Next", "compact": true},
+                {"width": 270, "style": "type121", "text": "List products", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 151, "children": [
+        {"width": 236, "style": "layout91", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 84, "style": "type124", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 111, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-15-3181", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type126", "text": "Choose the items"}
+          ]},
+          {"width": 236, "href": "#desktop-15-3187", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type127", "text": "Create the fulfillment"}
+          ]},
+          {"width": 236, "href": "#desktop-15-3216", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type127", "text": "Add tracking"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-15-3072", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-15-3276", "style": "layout0", "height": 1385, "children": [
+    {"width": 390, "id": "mobile-15-3277", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout128", "height": 1245, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 1175, "fill": true, "children": [
+        {"width": 350, "style": "layout123", "height": 169, "fill": true, "children": [
+          {"width": 350, "style": "layout91", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-717580.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 126, "style": "type93", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 350, "style": "layout19", "height": 129, "fill": true, "children": [
+            {"width": 350, "style": "type129", "text": "Ship an order", "tag": "h1", "fill": true},
+            {"width": 350, "style": "type130", "text": "Prepare items for dispatch, add courier tracking and let the customer know their parcel is on its way.", "fill": true}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout19", "height": 144, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 313, "style": "type131", "text": "Choose the items"}
+          ]},
+          {"width": 350, "style": "type132", "text": "In Orders, open the order and choose Fulfill items. Check the quantities against the items in the parcel. Leave any items shipping later out of this fulfillment.", "runs": [{"style": "type132", "text": "In "}, {"style": "type136", "text": "Orders"}, {"style": "type132", "text": ", open the order and choose "}, {"style": "type136", "text": "Fulfill items"}, {"style": "type132", "text": ". Check the quantities against the items in the parcel. Leave any items shipping later out of this fulfillment."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout19", "height": 342, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 313, "style": "type131", "text": "Create the fulfillment"}
+          ]},
+          {"width": 350, "style": "type132", "text": "Select the stock location and check the shipping method. Choose Create Fulfillment. When the courier has the parcel, select Mark as shipped.", "runs": [{"style": "type132", "text": "Select the stock location and check the shipping method. Choose "}, {"style": "type136", "text": "Create Fulfillment"}, {"style": "type132", "text": ". When the courier has the parcel, select "}, {"style": "type136", "text": "Mark as shipped"}, {"style": "type132", "text": "."}], "fill": true},
+          {"width": 350, "style": "layout138", "height": 186, "fill": true, "children": [
+            {"width": 350, "style": "layout139", "height": 46, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "truck-fast-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 110, "style": "type140", "text": "Shipment details", "compact": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 129, "style": "type142", "text": "Tracking number"},
+              {"width": 179, "style": "type143", "text": "Courier parcel ID", "align": "right"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 129, "style": "type142", "text": "Tracking URL"},
+              {"width": 179, "style": "type143", "text": "Parcel tracking page", "align": "right"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 129, "style": "type142", "text": "Label URL"},
+              {"width": 179, "style": "type143", "text": "Shipping label link", "align": "right"}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout19", "height": 170, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 313, "style": "type131", "text": "Add tracking"}
+          ]},
+          {"width": 350, "style": "type132", "text": "Choose Add tracking number, enter the courier details and check Send notification before confirming. Use Mark as delivered only after the parcel arrives. For collection, use Mark as picked up.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout144", "height": 131, "fill": true, "children": [
+          {"width": 20, "style": "layout5", "height": 22, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 282, "style": "layout115", "height": 93, "children": [
+            {"width": 282, "style": "type145", "text": "Sending a second parcel?", "fill": true},
+            {"width": 282, "style": "type117", "text": "Create a separate fulfillment for the remaining items so each parcel has its own tracking details.", "fill": true}
+          ]}
+        ]},
+        {"width": 350, "style": "layout90", "height": 62, "fill": true, "children": [
+          {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 350, "style": "layout118", "height": 41, "fill": true, "children": [
+            {"width": 161, "href": "/download-an-invoice", "style": "layout91", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 137, "style": "layout119", "height": 41, "children": [
+                {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+                {"width": 137, "style": "type137", "text": "Download an invoice", "fill": true}
+              ]}
+            ]},
+            {"width": 161, "href": "/list-products", "style": "layout91", "height": 41, "children": [
+              {"width": 137, "style": "layout122", "height": 41, "children": [
+                {"width": 27, "style": "type120", "text": "Next", "compact": true},
+                {"width": 137, "style": "type137", "text": "List products", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-15-3277", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

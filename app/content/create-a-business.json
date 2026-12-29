@@ -1,0 +1,417 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-15-860", "style": "layout0", "height": 1230, "children": [
+    {"width": 1440, "id": "desktop-15-861", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout79", "height": 1072, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 601, "children": [
+        {"width": 248, "style": "layout80", "height": 601, "children": [
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "building-storefront-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 100, "style": "type83", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "style": "layout87", "height": 36, "children": [
+                {"width": 118, "style": "type88", "text": "Create a business", "compact": true}
+              ]},
+              {"width": 242, "href": "/join-a-business", "style": "layout85", "height": 36, "children": [
+                {"width": 100, "style": "type86", "text": "Join a business", "compact": true}
+              ]},
+              {"width": 242, "href": "/add-your-store-logo", "style": "layout85", "height": 36, "children": [
+                {"width": 128, "style": "type86", "text": "Add your store logo", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "archive-box-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 136, "style": "type83", "text": "Products & inventory", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/add-a-product", "style": "layout85", "height": 36, "children": [
+                {"width": 93, "style": "type86", "text": "Add a product", "compact": true}
+              ]},
+              {"width": 242, "href": "/update-stock-levels", "style": "layout85", "height": 36, "children": [
+                {"width": 128, "style": "type86", "text": "Update stock levels", "compact": true}
+              ]},
+              {"width": 242, "href": "/set-member-prices", "style": "layout85", "height": 36, "children": [
+                {"width": 123, "style": "type86", "text": "Set member prices", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "shopping-bag-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 125, "style": "type83", "text": "Orders & payments", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/verify-a-duitnow-qr-payment", "style": "layout85", "height": 36, "children": [
+                {"width": 133, "style": "type86", "text": "Verify a QR payment", "compact": true}
+              ]},
+              {"width": 242, "href": "/download-an-invoice", "style": "layout85", "height": 36, "children": [
+                {"width": 134, "style": "type86", "text": "Download an invoice", "compact": true}
+              ]},
+              {"width": 242, "href": "/ship-an-order", "style": "layout85", "height": 36, "children": [
+                {"width": 87, "style": "type86", "text": "Ship an order", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 103, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "code-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 102, "style": "type83", "text": "Developer tools", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 73, "fill": true, "children": [
+              {"width": 242, "href": "/api", "style": "layout85", "height": 36, "children": [
+                {"width": 88, "style": "type86", "text": "API reference", "compact": true}
+              ]},
+              {"width": 242, "href": "/mcp", "style": "layout85", "height": 36, "children": [
+                {"width": 80, "style": "type86", "text": "Bazaar MCP", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 684, "style": "layout89", "height": 964, "children": [
+        {"width": 684, "style": "layout90", "height": 133, "fill": true, "children": [
+          {"width": 684, "style": "layout91", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-717580.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 100, "style": "type93", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 684, "style": "layout19", "height": 89, "fill": true, "children": [
+            {"width": 684, "style": "type94", "text": "Create a business", "tag": "h1", "fill": true},
+            {"width": 684, "style": "type95", "text": "Set up a new store and open its dashboard in Bazaar Admin.", "fill": true}
+          ]}
+        ]},
+        {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 684, "id": "desktop-15-970", "style": "layout19", "height": 97, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 647, "style": "type99", "text": "Sign in by email", "tag": "h2"}
+          ]},
+          {"width": 684, "style": "type100", "text": "Enter your email and choose Send sign-in link. Open the single-use link within 30 minutes and confirm your address. On your first visit, enter your full name.", "fill": true}
+        ]},
+        {"width": 684, "id": "desktop-15-976", "style": "layout19", "height": 295, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 647, "style": "type99", "text": "Enter the business details", "tag": "h2"}
+          ]},
+          {"width": 684, "style": "type100", "text": "Choose Create a business. Enter your business name, category and address. You can choose a store address or leave it blank to use the business name.", "runs": [{"style": "type100", "text": "Choose "}, {"style": "type113", "text": "Create a business"}, {"style": "type100", "text": ". Enter your business name, category and address. You can choose a store address or leave it blank to use the business name."}], "fill": true},
+          {"width": 684, "style": "layout138", "height": 186, "fill": true, "children": [
+            {"width": 684, "style": "layout139", "height": 46, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "building-storefront-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 119, "style": "type140", "text": "Example business", "compact": true}
+            ]},
+            {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 270, "style": "type142", "text": "Business name"},
+              {"width": 372, "style": "type143", "text": "Kedai Pagi", "align": "right"}
+            ]},
+            {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 270, "style": "type142", "text": "Business category"},
+              {"width": 372, "style": "type143", "text": "Clothing and accessories", "align": "right"}
+            ]},
+            {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 270, "style": "type142", "text": "Store address"},
+              {"width": 372, "style": "type143", "text": "kedai-pagi", "align": "right"}
+            ]}
+          ]}
+        ]},
+        {"width": 684, "id": "desktop-15-1004", "style": "layout19", "height": 97, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 647, "style": "type99", "text": "Open Bazaar Admin", "tag": "h2"}
+          ]},
+          {"width": 684, "style": "type100", "text": "Select Create business, then Finish setup. If setup pauses, retry from Your businesses. In Admin, complete the product, shipping and payment checks before going live.", "fill": true}
+        ]},
+        {"width": 684, "style": "layout144", "height": 87, "fill": true, "children": [
+          {"width": 20, "style": "layout5", "height": 22, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 616, "style": "layout115", "height": 49, "children": [
+            {"width": 616, "style": "type145", "text": "Already on a team?", "fill": true},
+            {"width": 616, "style": "type117", "text": "If the store exists, ask its owner to invite your email. Sign in with that address to join.", "fill": true}
+          ]}
+        ]},
+        {"width": 684, "style": "layout90", "height": 62, "fill": true, "children": [
+          {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 684, "style": "layout118", "height": 41, "fill": true, "children": [
+            {"width": 294, "href": "/", "style": "layout91", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 270, "style": "layout119", "height": 41, "children": [
+                {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+                {"width": 270, "style": "type121", "text": "Overview", "fill": true}
+              ]}
+            ]},
+            {"width": 294, "href": "/join-a-business", "style": "layout91", "height": 41, "children": [
+              {"width": 270, "style": "layout122", "height": 41, "children": [
+                {"width": 27, "style": "type120", "text": "Next", "compact": true},
+                {"width": 270, "style": "type121", "text": "Join a business", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 151, "children": [
+        {"width": 236, "style": "layout91", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 84, "style": "type124", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 111, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-15-970", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type126", "text": "Sign in by email"}
+          ]},
+          {"width": 236, "href": "#desktop-15-976", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type127", "text": "Enter the business details"}
+          ]},
+          {"width": 236, "href": "#desktop-15-1004", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type127", "text": "Open Bazaar Admin"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-15-861", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-15-1064", "style": "layout0", "height": 1333, "children": [
+    {"width": 390, "id": "mobile-15-1065", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout128", "height": 1193, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 1123, "fill": true, "children": [
+        {"width": 350, "style": "layout123", "height": 143, "fill": true, "children": [
+          {"width": 350, "style": "layout91", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-717580.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 100, "style": "type93", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 350, "style": "layout19", "height": 103, "fill": true, "children": [
+            {"width": 350, "style": "type129", "text": "Create a business", "tag": "h1", "fill": true},
+            {"width": 350, "style": "type130", "text": "Set up a new store and open its dashboard in Bazaar Admin.", "fill": true}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout19", "height": 144, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 313, "style": "type131", "text": "Sign in by email"}
+          ]},
+          {"width": 350, "style": "type132", "text": "Enter your email and choose Send sign-in link. Open the single-use link within 30 minutes and confirm your address. On your first visit, enter your full name.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout19", "height": 342, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 313, "style": "type131", "text": "Enter the business details"}
+          ]},
+          {"width": 350, "style": "type132", "text": "Choose Create a business. Enter your business name, category and address. You can choose a store address or leave it blank to use the business name.", "runs": [{"style": "type132", "text": "Choose "}, {"style": "type136", "text": "Create a business"}, {"style": "type132", "text": ". Enter your business name, category and address. You can choose a store address or leave it blank to use the business name."}], "fill": true},
+          {"width": 350, "style": "layout138", "height": 186, "fill": true, "children": [
+            {"width": 350, "style": "layout139", "height": 46, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "building-storefront-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 119, "style": "type140", "text": "Example business", "compact": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 129, "style": "type142", "text": "Business name"},
+              {"width": 179, "style": "type143", "text": "Kedai Pagi", "align": "right"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 129, "style": "type142", "text": "Business category"},
+              {"width": 179, "style": "type143", "text": "Clothing and accessories", "align": "right"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 129, "style": "type142", "text": "Store address"},
+              {"width": 179, "style": "type143", "text": "kedai-pagi", "align": "right"}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout19", "height": 144, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 313, "style": "type131", "text": "Open Bazaar Admin"}
+          ]},
+          {"width": 350, "style": "type132", "text": "Select Create business, then Finish setup. If setup pauses, retry from Your businesses. In Admin, complete the product, shipping and payment checks before going live.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout144", "height": 131, "fill": true, "children": [
+          {"width": 20, "style": "layout5", "height": 22, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 282, "style": "layout115", "height": 93, "children": [
+            {"width": 282, "style": "type145", "text": "Already on a team?", "fill": true},
+            {"width": 282, "style": "type117", "text": "If the store exists, ask its owner to invite your email. Sign in with that address to join.", "fill": true}
+          ]}
+        ]},
+        {"width": 350, "style": "layout90", "height": 62, "fill": true, "children": [
+          {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 350, "style": "layout118", "height": 41, "fill": true, "children": [
+            {"width": 161, "href": "/", "style": "layout91", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 137, "style": "layout119", "height": 41, "children": [
+                {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+                {"width": 137, "style": "type137", "text": "Overview", "fill": true}
+              ]}
+            ]},
+            {"width": 161, "href": "/join-a-business", "style": "layout91", "height": 41, "children": [
+              {"width": 137, "style": "layout122", "height": 41, "children": [
+                {"width": 27, "style": "type120", "text": "Next", "compact": true},
+                {"width": 137, "style": "type137", "text": "Join a business", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-15-1065", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

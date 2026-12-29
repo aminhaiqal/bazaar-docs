@@ -1,0 +1,667 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-48-18588", "style": "layout0", "height": 2135, "children": [
+    {"width": 1440, "id": "desktop-48-18589", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout284", "height": 1977, "fill": true, "children": [
+      {"width": 235, "style": "layout84", "height": 1869, "children": [
+        {"width": 235, "href": "/store", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 85, "style": "type192", "text": "Store guides", "compact": true}
+        ]},
+        {"width": 235, "href": "/assistant", "style": "layout455", "height": 30, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "sparkles-17-17-2555cd.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 113, "style": "type192", "text": "Bazaar Assistant", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 96, "style": "type457", "text": "Getting started", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-sign-in-and-join-a-business", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 101, "style": "type426", "text": "Sign in and join", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-launch-your-first-store", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 111, "style": "type426", "text": "Launch checklist", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-find-work-and-save-views", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 117, "style": "type426", "text": "Search and views", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-customize-your-workspace", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 118, "style": "type426", "text": "Workspace layout", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-manage-your-profile-and-sign-in", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 128, "style": "type426", "text": "Profile and security", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 65, "style": "type457", "text": "Storefront", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-store-details-and-defaults", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 84, "style": "type426", "text": "Store details", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-design-your-storefront", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 116, "style": "type426", "text": "Storefront design", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-publish-pages-and-journal-posts", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 118, "style": "type426", "text": "Pages and journal", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-organize-and-share-media", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 87, "style": "type426", "text": "Media library", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 57, "style": "type457", "text": "Products", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-create-and-publish-a-product", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 112, "style": "type426", "text": "Create a product", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-build-options-and-variants", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 137, "style": "type426", "text": "Options and variants", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-arrange-images-and-product-details", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 125, "style": "type426", "text": "Images and details", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-organize-categories-and-collections", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 176, "style": "type426", "text": "Categories and collections", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-import-export-and-print-a-catalog", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 164, "style": "type426", "text": "Imports and catalog PDF", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 106, "style": "type457", "text": "Stock and prices", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-track-inventory-by-location", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 104, "style": "type426", "text": "Inventory levels", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-reserve-and-release-stock", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 86, "style": "type426", "text": "Reservations", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-retail-and-member-prices", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 169, "style": "type426", "text": "Retail and member prices", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-run-a-scheduled-price-list", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 64, "style": "type426", "text": "Price lists", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 163, "style": "type457", "text": "Customers and marketing", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-manage-customers-and-groups", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 151, "style": "type426", "text": "Customers and groups", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-create-a-promotion", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 76, "style": "type426", "text": "Promotions", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-campaign-dates-and-budgets", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 126, "style": "type426", "text": "Campaign budgets", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-design-email-templates", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 105, "style": "type426", "text": "Email templates", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-send-email-campaigns", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 111, "style": "type426", "text": "Email campaigns", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-review-email-history-and-retry", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 85, "style": "type426", "text": "Email history", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 136, "style": "type457", "text": "Orders and payments", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-find-and-manage-orders", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 86, "style": "type426", "text": "Order details", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-up-and-review-duitnow-qr", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 81, "style": "type426", "text": "DuitNow QR", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-pack-ship-and-deliver-orders", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 68, "style": "type426", "text": "Fulfillment", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-edit-or-cancel-an-order", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 152, "style": "type426", "text": "Edits and cancellations", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-process-returns-and-refunds", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 135, "style": "type426", "text": "Returns and refunds", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-handle-exchanges-and-claims", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 147, "style": "type426", "text": "Exchanges and claims", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-issue-documents-and-check-profit", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 123, "style": "type426", "text": "Invoices and profit", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-read-sales-analytics", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 99, "style": "type426", "text": "Sales analytics", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 123, "style": "type457", "text": "Selling and delivery", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-connect-channels-and-locations", "style": "layout458", "height": 30, "fill": true, "children": [
+          {"width": 154, "style": "type459", "text": "Channels and locations", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-up-shipping-and-pickup", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 135, "style": "type426", "text": "Shipping and pickup", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-configure-regions-and-payment", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 143, "style": "type426", "text": "Regions and payment", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-manage-tax-regions-and-rates", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 77, "style": "type426", "text": "Tax regions", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-reasons-and-property-labels", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 128, "style": "type426", "text": "Reasons and labels", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-translate-your-catalog", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 81, "style": "type426", "text": "Translations", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 142, "style": "type457", "text": "Team and permissions", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-invite-staff-and-manage-roles", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 101, "style": "type426", "text": "Team and roles", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-configure-access-policies", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 102, "style": "type426", "text": "Access policies", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-investigate-changes-in-audit-logs", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 67, "style": "type426", "text": "Audit logs", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 119, "style": "type457", "text": "Developer settings", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-manage-api-keys-and-usage", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 57, "style": "type426", "text": "API keys", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-up-and-monitor-webhooks", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 70, "style": "type426", "text": "Webhooks", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-connect-an-assistant-with-mcp", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 80, "style": "type426", "text": "MCP tokens", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-inspect-workflows-and-search-indexes", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 146, "style": "type426", "text": "Workflows and search", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-connect-a-custom-domain", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 112, "style": "type426", "text": "Custom domains", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-design-invoices-and-receipts", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 138, "style": "type426", "text": "Document templates", "compact": true}
+        ]}
+      ]},
+      {"width": 766, "style": "layout89", "height": 1596, "children": [
+        {"width": 766, "style": "layout216", "height": 254, "fill": true, "children": [
+          {"width": 766, "style": "layout51", "height": 20, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type426", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 85, "href": "/store", "style": "type192", "text": "Store guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 129, "style": "type257", "text": "Selling and delivery", "compact": true}
+          ]},
+          {"width": 766, "style": "type460", "text": "Connect channels and locations", "tag": "h1", "fill": true},
+          {"width": 766, "style": "type461", "text": "Connect the products you offer with the places that can fulfill them. A published listing can still be missing from a channel.", "fill": true},
+          {"width": 766, "style": "layout462", "height": 84, "fill": true, "children": [
+            {"width": 730, "style": "layout463", "height": 22, "fill": true, "children": [
+              {"width": 19, "style": "layout464", "height": 20, "children": [
+                {"width": 18, "style": "layout5", "height": 18, "children": [
+                  {"width": 18, "image": "building-storefront-18-18-2555cd.svg", "height": 18, "fill": true}
+                ]}
+              ]},
+              {"width": 700, "style": "type465", "text": "Settings → Sales Channels and Locations & Shipping"}
+            ]},
+            {"width": 730, "style": "layout463", "height": 22, "fill": true, "children": [
+              {"width": 19, "style": "layout464", "height": 20, "children": [
+                {"width": 18, "style": "layout5", "height": 18, "children": [
+                  {"width": 18, "image": "user-group-18-18-2555cd.svg", "height": 18, "fill": true}
+                ]}
+              ]},
+              {"width": 700, "style": "type466", "text": "Owner or administrator with channel and location permissions"}
+            ]}
+          ]}
+        ]},
+        {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 766, "id": "desktop-57-27959", "style": "layout439", "height": 228, "fill": true, "children": [
+          {"width": 766, "style": "type467", "text": "Set up a channel", "tag": "h2", "fill": true},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Open Sales Channels → Create Sales Channel. Name the selling surface, add a description and decide whether it should be enabled now.", "runs": [{"style": "type469", "text": "Open "}, {"style": "type470", "text": "Sales Channels → Create Sales Channel"}, {"style": "type469", "text": ". Name the selling surface, add a description and decide whether it should be enabled now."}]}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Open the channel, choose Add Products and select the intended listings. Confirm the product count and check one listing’s channel assignment."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "For a custom storefront, confirm its publishable key includes this channel. Review the Store default before changing the default selling channel."}
+          ]}
+        ]},
+        {"width": 766, "id": "desktop-57-27976", "style": "layout439", "height": 228, "fill": true, "children": [
+          {"width": 766, "style": "type467", "text": "Connect a stock location", "tag": "h2", "fill": true},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "In Locations & Shipping, create a location. Enter the site name and full dispatch or collection address, then save.", "runs": [{"style": "type469", "text": "In "}, {"style": "type470", "text": "Locations & Shipping"}, {"style": "type469", "text": ", create a location. Enter the site name and full dispatch or collection address, then save."}]}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Open Sales channels on the location, choose Add and select the channels it serves. Review the fulfillment providers enabled for this location."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Add inventory levels for the relevant SKUs, then configure shipping or pickup. Check the address used for customer collection before advertising it."}
+          ]}
+        ]},
+        {"width": 766, "id": "desktop-57-27993", "style": "layout439", "height": 228, "fill": true, "children": [
+          {"width": 766, "style": "type467", "text": "Move or retire a selling route", "tag": "h2", "fill": true},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Connect the replacement location first and move physical stock through your stock-count process. Reconcile open allocations at the old site."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Remove products or unlink the channel from a location only after checking outstanding orders. Disable an unused channel before considering permanent deletion."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "A default channel cannot be deleted. Change the store default and check keys, orders, reservations and shipping options before removing a channel or location."}
+          ]}
+        ]},
+        {"width": 766, "id": "desktop-57-28010", "style": "layout123", "height": 217, "fill": true, "children": [
+          {"width": 766, "style": "layout471", "height": 151, "fill": true, "children": [
+            {"width": 724, "style": "layout4", "height": 24, "fill": true, "children": [
+              {"width": 20, "style": "layout5", "height": 20, "children": [
+                {"width": 20, "image": "building-storefront-20-20-2555cd.svg", "height": 20, "fill": true}
+              ]},
+              {"width": 694, "style": "type472", "text": "Example at Kedai Pagi"}
+            ]},
+            {"width": 724, "style": "type473", "text": "Kedai Pagi sells online and at a pop-up. Klang holds four totes for online orders. The event location holds two separately counted units. Each location is connected to the selling channel it serves.", "fill": true}
+          ]},
+          {"width": 766, "style": "layout463", "height": 50, "fill": true, "children": [
+            {"width": 20, "style": "layout474", "height": 23, "children": [
+              {"width": 20, "style": "layout5", "height": 20, "fill": true, "children": [
+                {"width": 20, "image": "check-circle-20-20-097254.svg", "height": 20, "fill": true}
+              ]}
+            ]},
+            {"width": 735, "style": "type475", "text": "A test cart on the online channel should see its assigned inventory and delivery options. Check the pop-up separately."}
+          ]}
+        ]},
+        {"width": 766, "style": "layout171", "height": 139, "fill": true, "children": [
+          {"width": 766, "style": "type476", "text": "Related guides", "fill": true},
+          {"width": 766, "href": "/store-track-inventory-by-location", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 740, "style": "type432", "text": "Track inventory by location"}
+          ]},
+          {"width": 766, "href": "/store-set-up-shipping-and-pickup", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 740, "style": "type432", "text": "Set up shipping and pickup"}
+          ]},
+          {"width": 766, "href": "/store-manage-api-keys-and-usage", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 740, "style": "type432", "text": "Manage API keys and usage"}
+          ]}
+        ]},
+        {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 766, "style": "layout31", "height": 44, "fill": true, "children": [
+          {"width": 355, "href": "/store-read-sales-analytics", "style": "layout33", "height": 44, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 332, "style": "layout171", "height": 44, "children": [
+              {"width": 53, "style": "type202", "text": "Previous", "compact": true},
+              {"width": 332, "style": "type477", "text": "Sales analytics", "fill": true}
+            ]}
+          ]},
+          {"width": 355, "href": "/store-set-up-shipping-and-pickup", "style": "layout33", "height": 44, "children": [
+            {"width": 332, "style": "layout233", "height": 44, "children": [
+              {"width": 29, "style": "type202", "text": "Next", "compact": true},
+              {"width": 332, "style": "type477", "text": "Shipping and pickup", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 223, "style": "layout115", "height": 181, "children": [
+        {"width": 223, "style": "layout478", "height": 29, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "list-bullet-17-17-18181b.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 92, "style": "type479", "text": "On this page", "compact": true}
+        ]},
+        {"width": 223, "href": "#desktop-57-27959", "style": "layout480", "height": 33, "fill": true, "children": [
+          {"width": 19, "style": "type481", "text": "01"},
+          {"width": 195, "style": "type482", "text": "Set up a channel"}
+        ]},
+        {"width": 223, "href": "#desktop-57-27976", "style": "layout480", "height": 33, "fill": true, "children": [
+          {"width": 19, "style": "type481", "text": "02"},
+          {"width": 195, "style": "type482", "text": "Connect a stock location"}
+        ]},
+        {"width": 223, "href": "#desktop-57-27993", "style": "layout480", "height": 33, "fill": true, "children": [
+          {"width": 19, "style": "type481", "text": "03"},
+          {"width": 195, "style": "type482", "text": "Move or retire a selling route"}
+        ]},
+        {"width": 223, "href": "#desktop-57-28010", "style": "layout480", "height": 33, "fill": true, "children": [
+          {"width": 19, "style": "type481", "text": "04"},
+          {"width": 195, "style": "type482", "text": "Worked example"}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout5", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-48-18589", "style": "layout31", "height": 84, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-48-18624", "style": "layout0", "height": 2580, "children": [
+    {"width": 390, "id": "mobile-48-18625", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout128", "height": 2440, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 2370, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 349, "fill": true, "children": [
+          {"width": 350, "style": "layout51", "height": 20, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type426", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 85, "href": "/store", "style": "type192", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 350, "style": "type483", "text": "Connect channels and locations", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type448", "text": "Connect the products you offer with the places that can fulfill them. A published listing can still be missing from a channel.", "fill": true},
+          {"width": 350, "style": "layout462", "height": 128, "fill": true, "children": [
+            {"width": 314, "style": "layout463", "height": 44, "fill": true, "children": [
+              {"width": 19, "style": "layout464", "height": 20, "children": [
+                {"width": 18, "style": "layout5", "height": 18, "children": [
+                  {"width": 18, "image": "building-storefront-18-18-2555cd.svg", "height": 18, "fill": true}
+                ]}
+              ]},
+              {"width": 284, "style": "type465", "text": "Settings → Sales Channels and Locations & Shipping"}
+            ]},
+            {"width": 314, "style": "layout463", "height": 44, "fill": true, "children": [
+              {"width": 19, "style": "layout464", "height": 20, "children": [
+                {"width": 18, "style": "layout5", "height": 18, "children": [
+                  {"width": 18, "image": "user-group-18-18-2555cd.svg", "height": 18, "fill": true}
+                ]}
+              ]},
+              {"width": 284, "style": "type466", "text": "Owner or administrator with channel and location permissions"}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout1", "height": 169, "fill": true, "children": [
+          {"width": 350, "style": "layout478", "height": 29, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "list-bullet-17-17-18181b.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 92, "style": "type479", "text": "On this page", "compact": true}
+          ]},
+          {"width": 350, "href": "#mobile-57-28124", "style": "layout395", "height": 35, "fill": true, "children": [
+            {"width": 19, "style": "type481", "text": "01"},
+            {"width": 322, "style": "type482", "text": "Set up a channel"}
+          ]},
+          {"width": 350, "href": "#mobile-57-28141", "style": "layout395", "height": 35, "fill": true, "children": [
+            {"width": 19, "style": "type481", "text": "02"},
+            {"width": 322, "style": "type482", "text": "Connect a stock location"}
+          ]},
+          {"width": 350, "href": "#mobile-57-28158", "style": "layout395", "height": 35, "fill": true, "children": [
+            {"width": 19, "style": "type481", "text": "03"},
+            {"width": 322, "style": "type482", "text": "Move or retire a selling route"}
+          ]},
+          {"width": 350, "href": "#mobile-57-28175", "style": "layout395", "height": 35, "fill": true, "children": [
+            {"width": 19, "style": "type481", "text": "04"},
+            {"width": 322, "style": "type482", "text": "Worked example"}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "id": "mobile-57-28124", "style": "layout67", "height": 383, "fill": true, "children": [
+          {"width": 350, "style": "type484", "text": "Set up a channel", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Open Sales Channels → Create Sales Channel. Name the selling surface, add a description and decide whether it should be enabled now.", "runs": [{"style": "type469", "text": "Open "}, {"style": "type470", "text": "Sales Channels → Create Sales Channel"}, {"style": "type469", "text": ". Name the selling surface, add a description and decide whether it should be enabled now."}]}
+          ]},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Open the channel, choose Add Products and select the intended listings. Confirm the product count and check one listing’s channel assignment."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "For a custom storefront, confirm its publishable key includes this channel. Review the Store default before changing the default selling channel."}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-57-28141", "style": "layout67", "height": 357, "fill": true, "children": [
+          {"width": 350, "style": "type484", "text": "Connect a stock location", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout463", "height": 78, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "In Locations & Shipping, create a location. Enter the site name and full dispatch or collection address, then save.", "runs": [{"style": "type469", "text": "In "}, {"style": "type470", "text": "Locations & Shipping"}, {"style": "type469", "text": ", create a location. Enter the site name and full dispatch or collection address, then save."}]}
+          ]},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Open Sales channels on the location, choose Add and select the channels it serves. Review the fulfillment providers enabled for this location."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Add inventory levels for the relevant SKUs, then configure shipping or pickup. Check the address used for customer collection before advertising it."}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-57-28158", "style": "layout67", "height": 409, "fill": true, "children": [
+          {"width": 350, "style": "type484", "text": "Move or retire a selling route", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Connect the replacement location first and move physical stock through your stock-count process. Reconcile open allocations at the old site."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 130, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Remove products or unlink the channel from a location only after checking outstanding orders. Disable an unused channel before considering permanent deletion."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "A default channel cannot be deleted. Change the store default and check keys, orders, reservations and shipping options before removing a channel or location."}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-57-28175", "style": "layout123", "height": 284, "fill": true, "children": [
+          {"width": 350, "style": "layout485", "height": 193, "fill": true, "children": [
+            {"width": 316, "style": "layout4", "height": 24, "fill": true, "children": [
+              {"width": 20, "style": "layout5", "height": 20, "children": [
+                {"width": 20, "image": "building-storefront-20-20-2555cd.svg", "height": 20, "fill": true}
+              ]},
+              {"width": 286, "style": "type472", "text": "Example at Kedai Pagi"}
+            ]},
+            {"width": 316, "style": "type473", "text": "Kedai Pagi sells online and at a pop-up. Klang holds four totes for online orders. The event location holds two separately counted units. Each location is connected to the selling channel it serves.", "fill": true}
+          ]},
+          {"width": 350, "style": "layout463", "height": 75, "fill": true, "children": [
+            {"width": 20, "style": "layout474", "height": 23, "children": [
+              {"width": 20, "style": "layout5", "height": 20, "fill": true, "children": [
+                {"width": 20, "image": "check-circle-20-20-097254.svg", "height": 20, "fill": true}
+              ]}
+            ]},
+            {"width": 319, "style": "type475", "text": "A test cart on the online channel should see its assigned inventory and delivery options. Check the pop-up separately."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout171", "height": 139, "fill": true, "children": [
+          {"width": 350, "style": "type476", "text": "Related guides", "fill": true},
+          {"width": 350, "href": "/store-track-inventory-by-location", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 324, "style": "type432", "text": "Track inventory by location"}
+          ]},
+          {"width": 350, "href": "/store-set-up-shipping-and-pickup", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 324, "style": "type432", "text": "Set up shipping and pickup"}
+          ]},
+          {"width": 350, "href": "/store-manage-api-keys-and-usage", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 324, "style": "type432", "text": "Manage API keys and usage"}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout31", "height": 44, "fill": true, "children": [
+          {"width": 167, "href": "/store-read-sales-analytics", "style": "layout33", "height": 44, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 144, "style": "layout171", "height": 44, "children": [
+              {"width": 53, "style": "type202", "text": "Previous", "compact": true},
+              {"width": 144, "style": "type477", "text": "Sales analytics", "fill": true}
+            ]}
+          ]},
+          {"width": 167, "href": "/store-set-up-shipping-and-pickup", "style": "layout33", "height": 44, "children": [
+            {"width": 144, "style": "layout233", "height": 44, "children": [
+              {"width": 29, "style": "type202", "text": "Next", "compact": true},
+              {"width": 144, "style": "type477", "text": "Shipping and pickup", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout5", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-48-18625", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

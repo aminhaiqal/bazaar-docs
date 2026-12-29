@@ -1,0 +1,25 @@
+<svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="22" height="21.9334" rx="4.8125" fill="#18181B"/>
+<path d="M9.10938 2.95118C9.71055 2.81191 10.3368 2.73828 10.98 2.73828C11.4394 2.73828 11.89 2.77582 12.3291 2.84801L13.3715 6.94727C13.5429 7.62166 14.0123 8.57245 14.5179 6.98088C14.6965 6.41864 15.015 5.31876 15.3853 4.00998C16.164 4.50167 16.8551 5.11978 17.4297 5.83537L15.9174 8.16933C15.215 9.29616 13.4292 10.8503 11.9048 8.05172C11.1567 6.67838 10.1154 4.78061 9.10938 2.95118Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_120_35391)" stroke-width="0.00833326" stroke-miterlimit="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#F5F5F5"/>
+<path d="M3.55552 7.36563C4.08697 6.28534 4.84735 5.33762 5.77318 4.58594L10.4024 7.57288C11.5306 8.27305 13.0882 10.0558 10.2926 11.5856C8.57118 12.5276 6.02508 13.9328 3.82391 15.1502C3.23721 14.1398 2.85838 12.9941 2.74609 11.7718L9.18528 10.1212C9.85934 9.94837 10.8092 9.47716 9.21667 8.97463C8.29354 8.68334 5.92212 8.0183 3.55552 7.36563Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint1_linear_120_35391)" stroke-width="0.00833326" stroke-miterlimit="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#F5F5F5"/>
+<path d="M15.9404 17.6169C15.1659 18.1992 14.286 18.6487 13.3347 18.9314L12.1419 14.6999C11.9531 14.0302 11.4594 13.0918 10.9949 14.6958C10.7712 15.4684 10.3134 17.2467 9.82298 19.1922C8.71924 19.0375 7.68509 18.6646 6.76562 18.1184L9.56534 13.5438C10.2384 12.3993 11.9836 10.7997 13.5796 13.5581C14.2231 14.6702 15.0735 16.1311 15.9404 17.6169Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint2_linear_120_35391)" stroke-width="0.00833326" stroke-miterlimit="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#F5F5F5"/>
+<path d="M18.7728 8.24609C19.0705 9.0864 19.236 9.98897 19.2445 10.9288L16.8391 11.8532C16.1895 12.1028 15.3006 12.6807 16.9406 12.9956C17.356 13.0754 18.0544 13.194 18.9116 13.3336C18.6837 14.1101 18.3447 14.8394 17.9132 15.5029L15.925 14.5251C14.7233 13.9602 12.97 12.3696 15.5698 10.5266C16.4623 9.89393 17.5927 9.08859 18.7728 8.24609Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint3_linear_120_35391)" stroke-width="0.00833326" stroke-miterlimit="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#F5F5F5"/>
+<defs>
+<linearGradient id="paint0_linear_120_35391" x1="13.2696" y1="2.73828" x2="13.2696" y2="9.62867" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FDFDFD"/>
+<stop offset="1" stop-color="#BEBEBE"/>
+</linearGradient>
+<linearGradient id="paint1_linear_120_35391" x1="7.30592" y1="4.58594" x2="7.30592" y2="15.1502" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FDFDFD"/>
+<stop offset="1" stop-color="#BEBEBE"/>
+</linearGradient>
+<linearGradient id="paint2_linear_120_35391" x1="11.353" y1="12.0312" x2="11.353" y2="19.1922" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FDFDFD"/>
+<stop offset="1" stop-color="#BEBEBE"/>
+</linearGradient>
+<linearGradient id="paint3_linear_120_35391" x1="16.7336" y1="8.24609" x2="16.7336" y2="15.5029" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FDFDFD"/>
+<stop offset="1" stop-color="#BEBEBE"/>
+</linearGradient>
+</defs>
+</svg>

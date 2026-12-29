@@ -1,0 +1,729 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-48-19307", "style": "layout0", "height": 2235, "children": [
+    {"width": 1440, "id": "desktop-48-19308", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout284", "height": 2077, "fill": true, "children": [
+      {"width": 235, "style": "layout84", "height": 1869, "children": [
+        {"width": 235, "href": "/store", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 85, "style": "type192", "text": "Store guides", "compact": true}
+        ]},
+        {"width": 235, "href": "/assistant", "style": "layout455", "height": 30, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "sparkles-17-17-2555cd.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 113, "style": "type192", "text": "Bazaar Assistant", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 96, "style": "type457", "text": "Getting started", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-sign-in-and-join-a-business", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 101, "style": "type426", "text": "Sign in and join", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-launch-your-first-store", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 111, "style": "type426", "text": "Launch checklist", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-find-work-and-save-views", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 117, "style": "type426", "text": "Search and views", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-customize-your-workspace", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 118, "style": "type426", "text": "Workspace layout", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-manage-your-profile-and-sign-in", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 128, "style": "type426", "text": "Profile and security", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 65, "style": "type457", "text": "Storefront", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-store-details-and-defaults", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 84, "style": "type426", "text": "Store details", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-design-your-storefront", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 116, "style": "type426", "text": "Storefront design", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-publish-pages-and-journal-posts", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 118, "style": "type426", "text": "Pages and journal", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-organize-and-share-media", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 87, "style": "type426", "text": "Media library", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 57, "style": "type457", "text": "Products", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-create-and-publish-a-product", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 112, "style": "type426", "text": "Create a product", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-build-options-and-variants", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 137, "style": "type426", "text": "Options and variants", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-arrange-images-and-product-details", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 125, "style": "type426", "text": "Images and details", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-organize-categories-and-collections", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 176, "style": "type426", "text": "Categories and collections", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-import-export-and-print-a-catalog", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 164, "style": "type426", "text": "Imports and catalog PDF", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 106, "style": "type457", "text": "Stock and prices", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-track-inventory-by-location", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 104, "style": "type426", "text": "Inventory levels", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-reserve-and-release-stock", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 86, "style": "type426", "text": "Reservations", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-retail-and-member-prices", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 169, "style": "type426", "text": "Retail and member prices", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-run-a-scheduled-price-list", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 64, "style": "type426", "text": "Price lists", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 163, "style": "type457", "text": "Customers and marketing", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-manage-customers-and-groups", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 151, "style": "type426", "text": "Customers and groups", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-create-a-promotion", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 76, "style": "type426", "text": "Promotions", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-campaign-dates-and-budgets", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 126, "style": "type426", "text": "Campaign budgets", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-design-email-templates", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 105, "style": "type426", "text": "Email templates", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-send-email-campaigns", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 111, "style": "type426", "text": "Email campaigns", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-review-email-history-and-retry", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 85, "style": "type426", "text": "Email history", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 136, "style": "type457", "text": "Orders and payments", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-find-and-manage-orders", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 86, "style": "type426", "text": "Order details", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-up-and-review-duitnow-qr", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 81, "style": "type426", "text": "DuitNow QR", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-pack-ship-and-deliver-orders", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 68, "style": "type426", "text": "Fulfillment", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-edit-or-cancel-an-order", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 152, "style": "type426", "text": "Edits and cancellations", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-process-returns-and-refunds", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 135, "style": "type426", "text": "Returns and refunds", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-handle-exchanges-and-claims", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 147, "style": "type426", "text": "Exchanges and claims", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-issue-documents-and-check-profit", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 123, "style": "type426", "text": "Invoices and profit", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-read-sales-analytics", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 99, "style": "type426", "text": "Sales analytics", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 123, "style": "type457", "text": "Selling and delivery", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-connect-channels-and-locations", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 154, "style": "type426", "text": "Channels and locations", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-up-shipping-and-pickup", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 135, "style": "type426", "text": "Shipping and pickup", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-configure-regions-and-payment", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 143, "style": "type426", "text": "Regions and payment", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-manage-tax-regions-and-rates", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 77, "style": "type426", "text": "Tax regions", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-reasons-and-property-labels", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 128, "style": "type426", "text": "Reasons and labels", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-translate-your-catalog", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 81, "style": "type426", "text": "Translations", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 142, "style": "type457", "text": "Team and permissions", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-invite-staff-and-manage-roles", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 101, "style": "type426", "text": "Team and roles", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-configure-access-policies", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 102, "style": "type426", "text": "Access policies", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-investigate-changes-in-audit-logs", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 67, "style": "type426", "text": "Audit logs", "compact": true}
+        ]},
+        {"width": 235, "style": "layout456", "height": 38, "fill": true, "children": [
+          {"width": 119, "style": "type457", "text": "Developer settings", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-manage-api-keys-and-usage", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 57, "style": "type426", "text": "API keys", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-set-up-and-monitor-webhooks", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 70, "style": "type426", "text": "Webhooks", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-connect-an-assistant-with-mcp", "style": "layout458", "height": 30, "fill": true, "children": [
+          {"width": 80, "style": "type459", "text": "MCP tokens", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-inspect-workflows-and-search-indexes", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 146, "style": "type426", "text": "Workflows and search", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-connect-a-custom-domain", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 112, "style": "type426", "text": "Custom domains", "compact": true}
+        ]},
+        {"width": 235, "href": "/store-design-invoices-and-receipts", "style": "layout454", "height": 30, "fill": true, "children": [
+          {"width": 138, "style": "type426", "text": "Document templates", "compact": true}
+        ]}
+      ]},
+      {"width": 766, "style": "layout89", "height": 1969, "children": [
+        {"width": 766, "style": "layout216", "height": 254, "fill": true, "children": [
+          {"width": 766, "style": "layout51", "height": 20, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type426", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 85, "href": "/store", "style": "type192", "text": "Store guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 125, "style": "type257", "text": "Developer settings", "compact": true}
+          ]},
+          {"width": 766, "style": "type460", "text": "Connect an assistant with MCP", "tag": "h1", "fill": true},
+          {"width": 766, "style": "type461", "text": "Connect an external client to a business. Start with read-only access. Bazaar Assistant in shared Admin uses your sign-in directly.", "fill": true},
+          {"width": 766, "style": "layout462", "height": 84, "fill": true, "children": [
+            {"width": 730, "style": "layout463", "height": 22, "fill": true, "children": [
+              {"width": 19, "style": "layout464", "height": 20, "children": [
+                {"width": 18, "style": "layout5", "height": 18, "children": [
+                  {"width": 18, "image": "sparkles-18-18-2555cd.svg", "height": 18, "fill": true}
+                ]}
+              ]},
+              {"width": 700, "style": "type465", "text": "User menu → MCP tokens or Settings → Developer → MCP tokens"}
+            ]},
+            {"width": 730, "style": "layout463", "height": 22, "fill": true, "children": [
+              {"width": 19, "style": "layout464", "height": 20, "children": [
+                {"width": 18, "style": "layout5", "height": 18, "children": [
+                  {"width": 18, "image": "user-group-18-18-2555cd.svg", "height": 18, "fill": true}
+                ]}
+              ]},
+              {"width": 700, "style": "type466", "text": "Managed accounts. The in-store token screen is owner-only on shared Admin."}
+            ]}
+          ]}
+        ]},
+        {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 766, "id": "desktop-60-30407", "style": "layout439", "height": 254, "fill": true, "children": [
+          {"width": 766, "style": "type467", "text": "Choose who the token represents", "tag": "h2", "fill": true},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "For a manual connection, open MCP tokens in the Admin user menu and choose Create token. Name it and check the business and account email. Bazaar Assistant itself needs no token."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 78, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Choose Business to bind the token to this shop with a separate Manager identity that can outlast staff changes. Choose My account only when it should follow your permissions across current and future businesses."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Choose Read only for lookup work. Use Read and write only for an approved editing workflow. Select a 7, 30, 90 or 365 day expiry and create the token.", "runs": [{"style": "type469", "text": "Choose "}, {"style": "type470", "text": "Read only"}, {"style": "type469", "text": " for lookup work. Use Read and write only for an approved editing workflow. Select a 7, 30, 90 or 365 day expiry and create the token."}]}
+          ]}
+        ]},
+        {"width": 766, "id": "desktop-60-30424", "style": "layout439", "height": 254, "fill": true, "children": [
+          {"width": 766, "style": "type467", "text": "Connect a compatible client", "tag": "h2", "fill": true},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Copy the one-time token into secure storage before choosing Done. Under Client connection copy the Server URL shown for your account.", "runs": [{"style": "type469", "text": "Copy the one-time token into secure storage before choosing Done. Under Client connection copy the "}, {"style": "type470", "text": "Server URL"}, {"style": "type469", "text": " shown for your account."}]}
+          ]},
+          {"width": 766, "style": "layout468", "height": 78, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "For a bearer client, use Streamable HTTP and its secure token field. A verified custom MCP hostname accepts only a business token for that store. Use the platform URL for personal tokens and ChatGPT OAuth."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Run bazaar_list_businesses with empty input and verify the store. Search for products with bazaar_list_operations, then read one product. A read-only connection omits bazaar_write."}
+          ]}
+        ]},
+        {"width": 766, "id": "desktop-60-30441", "style": "layout439", "height": 228, "fill": true, "children": [
+          {"width": 766, "style": "type467", "text": "Maintain or disconnect", "tag": "h2", "fill": true},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Review token names, binding, access and expiry regularly. For a planned change, create and test the replacement in the client before retiring the old token."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Select Revoke on the correct row and confirm. Connected clients using that credential lose access immediately. Signing out alone leaves the token active.", "runs": [{"style": "type469", "text": "Select "}, {"style": "type470", "text": "Revoke"}, {"style": "type469", "text": " on the correct row and confirm. Connected clients using that credential lose access immediately. Signing out alone leaves the token active."}]}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "If a secret was lost or exposed, revoke it and issue a replacement. Recheck business tokens when staff leave and ask the client to reload its tool list."}
+          ]}
+        ]},
+        {"width": 766, "id": "desktop-117-35341", "style": "layout439", "height": 254, "fill": true, "children": [
+          {"width": 766, "style": "type467", "text": "Use ChatGPT OAuth", "tag": "h2", "fill": true},
+          {"width": 766, "style": "layout468", "height": 78, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "For a managed read-only connection, confirm that your account host supports ChatGPT OAuth. Use the platform MCP URL and the registered callback. The full connection guide lists the client settings."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Sign in with your Bazaar email. Select one business and review the consent screen. Approve only that business. Ask for three product titles and compare them with Admin."}
+          ]},
+          {"width": 766, "style": "layout468", "height": 52, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 725, "style": "type469", "text": "Check that the write tool is absent. To disconnect, revoke the ChatGPT entry for that business in MCP tokens. Revoke any manual bearer token separately."}
+          ]}
+        ]},
+        {"width": 766, "id": "desktop-60-30458", "style": "layout123", "height": 217, "fill": true, "children": [
+          {"width": 766, "style": "layout471", "height": 151, "fill": true, "children": [
+            {"width": 724, "style": "layout4", "height": 24, "fill": true, "children": [
+              {"width": 20, "style": "layout5", "height": 20, "children": [
+                {"width": 20, "image": "building-storefront-20-20-2555cd.svg", "height": 20, "fill": true}
+              ]},
+              {"width": 694, "style": "type472", "text": "Example at Kedai Pagi"}
+            ]},
+            {"width": 724, "style": "type473", "text": "Mira creates a seven-day read-only connection and asks, “Which Iris variants have fewer than two units available in Klang? Show the SKU and reserved quantity. Make no changes.” She compares the answer with Inventory.", "fill": true}
+          ]},
+          {"width": 766, "style": "layout463", "height": 50, "fill": true, "children": [
+            {"width": 20, "style": "layout474", "height": 23, "children": [
+              {"width": 20, "style": "layout5", "height": 20, "fill": true, "children": [
+                {"width": 20, "image": "check-circle-20-20-097254.svg", "height": 20, "fill": true}
+              ]}
+            ]},
+            {"width": 735, "style": "type475", "text": "The client should identify the intended shop and return matching stock figures. Keep tokens out of chat messages, screenshots and client logs."}
+          ]}
+        ]},
+        {"width": 766, "style": "layout171", "height": 174, "fill": true, "children": [
+          {"width": 766, "style": "type476", "text": "Related guides", "fill": true},
+          {"width": 766, "href": "/mcp-managed-tokens", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "link-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 740, "style": "type432", "text": "Managed MCP tokens"}
+          ]},
+          {"width": 766, "href": "/mcp", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "link-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 740, "style": "type432", "text": "Bazaar MCP setup and tools"}
+          ]},
+          {"width": 766, "href": "/store-track-inventory-by-location", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 740, "style": "type432", "text": "Track inventory by location"}
+          ]},
+          {"width": 766, "href": "/assistant", "style": "layout429", "height": 32, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "sparkles-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 740, "style": "type430", "text": "Use the built-in Bazaar Assistant"}
+          ]}
+        ]},
+        {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 766, "style": "layout31", "height": 44, "fill": true, "children": [
+          {"width": 355, "href": "/store-set-up-and-monitor-webhooks", "style": "layout33", "height": 44, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 332, "style": "layout171", "height": 44, "children": [
+              {"width": 53, "style": "type202", "text": "Previous", "compact": true},
+              {"width": 332, "style": "type477", "text": "Webhooks", "fill": true}
+            ]}
+          ]},
+          {"width": 355, "href": "/store-inspect-workflows-and-search-indexes", "style": "layout33", "height": 44, "children": [
+            {"width": 332, "style": "layout233", "height": 44, "children": [
+              {"width": 29, "style": "type202", "text": "Next", "compact": true},
+              {"width": 332, "style": "type477", "text": "Workflows and search", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 223, "style": "layout115", "height": 240, "children": [
+        {"width": 223, "style": "layout478", "height": 29, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "list-bullet-17-17-18181b.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 92, "style": "type479", "text": "On this page", "compact": true}
+        ]},
+        {"width": 223, "href": "#desktop-60-30407", "style": "layout480", "height": 54, "fill": true, "children": [
+          {"width": 19, "style": "type481", "text": "01"},
+          {"width": 195, "style": "type482", "text": "Choose who the token represents"}
+        ]},
+        {"width": 223, "href": "#desktop-60-30424", "style": "layout480", "height": 33, "fill": true, "children": [
+          {"width": 19, "style": "type481", "text": "02"},
+          {"width": 195, "style": "type482", "text": "Connect a compatible client"}
+        ]},
+        {"width": 223, "href": "#desktop-60-30441", "style": "layout480", "height": 33, "fill": true, "children": [
+          {"width": 19, "style": "type481", "text": "03"},
+          {"width": 195, "style": "type482", "text": "Maintain or disconnect"}
+        ]},
+        {"width": 223, "href": "#desktop-117-35341", "style": "layout480", "height": 33, "fill": true, "children": [
+          {"width": 19, "style": "type481", "text": "04"},
+          {"width": 195, "style": "type482", "text": "Use ChatGPT OAuth"}
+        ]},
+        {"width": 223, "href": "#desktop-60-30458", "style": "layout480", "height": 33, "fill": true, "children": [
+          {"width": 19, "style": "type481", "text": "05"},
+          {"width": 195, "style": "type482", "text": "Worked example"}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout5", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-48-19308", "style": "layout31", "height": 84, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-48-19343", "style": "layout0", "height": 3365, "children": [
+    {"width": 390, "id": "mobile-48-19344", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout128", "height": 3225, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 3155, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 375, "fill": true, "children": [
+          {"width": 350, "style": "layout51", "height": 20, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type426", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 85, "href": "/store", "style": "type192", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 350, "style": "type483", "text": "Connect an assistant with MCP", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type448", "text": "Connect an external client to a business. Start with read-only access. Bazaar Assistant in shared Admin uses your sign-in directly.", "fill": true},
+          {"width": 350, "style": "layout462", "height": 128, "fill": true, "children": [
+            {"width": 314, "style": "layout463", "height": 44, "fill": true, "children": [
+              {"width": 19, "style": "layout464", "height": 20, "children": [
+                {"width": 18, "style": "layout5", "height": 18, "children": [
+                  {"width": 18, "image": "sparkles-18-18-2555cd.svg", "height": 18, "fill": true}
+                ]}
+              ]},
+              {"width": 284, "style": "type465", "text": "User menu → MCP tokens or Settings → Developer → MCP tokens"}
+            ]},
+            {"width": 314, "style": "layout463", "height": 44, "fill": true, "children": [
+              {"width": 19, "style": "layout464", "height": 20, "children": [
+                {"width": 18, "style": "layout5", "height": 18, "children": [
+                  {"width": 18, "image": "user-group-18-18-2555cd.svg", "height": 18, "fill": true}
+                ]}
+              ]},
+              {"width": 284, "style": "type466", "text": "Managed accounts. The in-store token screen is owner-only on shared Admin."}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout1", "height": 204, "fill": true, "children": [
+          {"width": 350, "style": "layout478", "height": 29, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "list-bullet-17-17-18181b.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 92, "style": "type479", "text": "On this page", "compact": true}
+          ]},
+          {"width": 350, "href": "#mobile-60-30577", "style": "layout395", "height": 35, "fill": true, "children": [
+            {"width": 19, "style": "type481", "text": "01"},
+            {"width": 322, "style": "type482", "text": "Choose who the token represents"}
+          ]},
+          {"width": 350, "href": "#mobile-60-30594", "style": "layout395", "height": 35, "fill": true, "children": [
+            {"width": 19, "style": "type481", "text": "02"},
+            {"width": 322, "style": "type482", "text": "Connect a compatible client"}
+          ]},
+          {"width": 350, "href": "#mobile-60-30611", "style": "layout395", "height": 35, "fill": true, "children": [
+            {"width": 19, "style": "type481", "text": "03"},
+            {"width": 322, "style": "type482", "text": "Maintain or disconnect"}
+          ]},
+          {"width": 350, "href": "#mobile-117-35358", "style": "layout395", "height": 35, "fill": true, "children": [
+            {"width": 19, "style": "type481", "text": "04"},
+            {"width": 322, "style": "type482", "text": "Use ChatGPT OAuth"}
+          ]},
+          {"width": 350, "href": "#mobile-60-30628", "style": "layout395", "height": 35, "fill": true, "children": [
+            {"width": 19, "style": "type481", "text": "05"},
+            {"width": 322, "style": "type482", "text": "Worked example"}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "id": "mobile-60-30577", "style": "layout67", "height": 461, "fill": true, "children": [
+          {"width": 350, "style": "type484", "text": "Choose who the token represents", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout463", "height": 130, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "For a manual connection, open MCP tokens in the Admin user menu and choose Create token. Name it and check the business and account email. Bazaar Assistant itself needs no token."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 156, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Choose Business to bind the token to this shop with a separate Manager identity that can outlast staff changes. Choose My account only when it should follow your permissions across current and future businesses."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Choose Read only for lookup work. Use Read and write only for an approved editing workflow. Select a 7, 30, 90 or 365 day expiry and create the token.", "runs": [{"style": "type469", "text": "Choose "}, {"style": "type470", "text": "Read only"}, {"style": "type469", "text": " for lookup work. Use Read and write only for an approved editing workflow. Select a 7, 30, 90 or 365 day expiry and create the token."}]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-60-30594", "style": "layout67", "height": 461, "fill": true, "children": [
+          {"width": 350, "style": "type484", "text": "Connect a compatible client", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Copy the one-time token into secure storage before choosing Done. Under Client connection copy the Server URL shown for your account.", "runs": [{"style": "type469", "text": "Copy the one-time token into secure storage before choosing Done. Under Client connection copy the "}, {"style": "type470", "text": "Server URL"}, {"style": "type469", "text": " shown for your account."}]}
+          ]},
+          {"width": 350, "style": "layout463", "height": 156, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "For a bearer client, use Streamable HTTP and its secure token field. A verified custom MCP hostname accepts only a business token for that store. Use the platform URL for personal tokens and ChatGPT OAuth."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 130, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Run bazaar_list_businesses with empty input and verify the store. Search for products with bazaar_list_operations, then read one product. A read-only connection omits bazaar_write."}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-60-30611", "style": "layout67", "height": 383, "fill": true, "children": [
+          {"width": 350, "style": "type484", "text": "Maintain or disconnect", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Review token names, binding, access and expiry regularly. For a planned change, create and test the replacement in the client before retiring the old token."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Select Revoke on the correct row and confirm. Connected clients using that credential lose access immediately. Signing out alone leaves the token active.", "runs": [{"style": "type469", "text": "Select "}, {"style": "type470", "text": "Revoke"}, {"style": "type469", "text": " on the correct row and confirm. Connected clients using that credential lose access immediately. Signing out alone leaves the token active."}]}
+          ]},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "If a secret was lost or exposed, revoke it and issue a replacement. Recheck business tokens when staff leave and ask the client to reload its tool list."}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-117-35358", "style": "layout67", "height": 435, "fill": true, "children": [
+          {"width": 350, "style": "type484", "text": "Use ChatGPT OAuth", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout463", "height": 130, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "For a managed read-only connection, confirm that your account host supports ChatGPT OAuth. Use the platform MCP URL and the registered callback. The full connection guide lists the client settings."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 130, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Sign in with your Bazaar email. Select one business and review the consent screen. Approve only that business. Ask for three product titles and compare them with Admin."}
+          ]},
+          {"width": 350, "style": "layout463", "height": 104, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 312, "style": "type469", "text": "Check that the write tool is absent. To disconnect, revoke the ChatGPT entry for that business in MCP tokens. Revoke any manual bearer token separately."}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-60-30628", "style": "layout123", "height": 334, "fill": true, "children": [
+          {"width": 350, "style": "layout485", "height": 218, "fill": true, "children": [
+            {"width": 316, "style": "layout4", "height": 24, "fill": true, "children": [
+              {"width": 20, "style": "layout5", "height": 20, "children": [
+                {"width": 20, "image": "building-storefront-20-20-2555cd.svg", "height": 20, "fill": true}
+              ]},
+              {"width": 286, "style": "type472", "text": "Example at Kedai Pagi"}
+            ]},
+            {"width": 316, "style": "type473", "text": "Mira creates a seven-day read-only connection and asks, “Which Iris variants have fewer than two units available in Klang? Show the SKU and reserved quantity. Make no changes.” She compares the answer with Inventory.", "fill": true}
+          ]},
+          {"width": 350, "style": "layout463", "height": 100, "fill": true, "children": [
+            {"width": 20, "style": "layout474", "height": 23, "children": [
+              {"width": 20, "style": "layout5", "height": 20, "fill": true, "children": [
+                {"width": 20, "image": "check-circle-20-20-097254.svg", "height": 20, "fill": true}
+              ]}
+            ]},
+            {"width": 319, "style": "type475", "text": "The client should identify the intended shop and return matching stock figures. Keep tokens out of chat messages, screenshots and client logs."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout171", "height": 174, "fill": true, "children": [
+          {"width": 350, "style": "type476", "text": "Related guides", "fill": true},
+          {"width": 350, "href": "/mcp-managed-tokens", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "link-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 324, "style": "type432", "text": "Managed MCP tokens"}
+          ]},
+          {"width": 350, "href": "/mcp", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "link-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 324, "style": "type432", "text": "Bazaar MCP setup and tools"}
+          ]},
+          {"width": 350, "href": "/store-track-inventory-by-location", "style": "layout431", "height": 34, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 324, "style": "type432", "text": "Track inventory by location"}
+          ]},
+          {"width": 350, "href": "/assistant", "style": "layout429", "height": 32, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "sparkles-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 324, "style": "type430", "text": "Use the built-in Bazaar Assistant"}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout31", "height": 66, "fill": true, "children": [
+          {"width": 167, "href": "/store-set-up-and-monitor-webhooks", "style": "layout33", "height": 44, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 144, "style": "layout171", "height": 44, "children": [
+              {"width": 53, "style": "type202", "text": "Previous", "compact": true},
+              {"width": 144, "style": "type477", "text": "Webhooks", "fill": true}
+            ]}
+          ]},
+          {"width": 167, "href": "/store-inspect-workflows-and-search-indexes", "style": "layout33", "height": 66, "children": [
+            {"width": 144, "style": "layout233", "height": 66, "children": [
+              {"width": 29, "style": "type202", "text": "Next", "compact": true},
+              {"width": 144, "style": "type477", "text": "Workflows and search", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout5", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-48-19344", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

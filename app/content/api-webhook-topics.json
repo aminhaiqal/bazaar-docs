@@ -1,0 +1,1455 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-30-6708", "style": "layout0", "height": 5434, "children": [
+    {"width": 1440, "id": "desktop-30-6709", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 83, "href": "/store", "style": "layout5", "height": 72, "children": [
+                {"width": 83, "style": "type12", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 89, "href": "/api", "style": "layout10", "height": 72, "children": [
+                {"width": 89, "style": "type11", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout284", "height": 5276, "fill": true, "children": [
+      {"width": 235, "style": "layout119", "height": 1046, "children": [
+        {"width": 235, "href": "/api", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "code-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 88, "style": "type217", "text": "API reference", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-webhook-topics", "style": "layout286", "height": 35, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "link-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 105, "style": "type217", "text": "Webhook topics", "compact": true}
+        ]},
+        {"width": 235, "style": "layout287", "height": 39, "fill": true, "children": [
+          {"width": 61, "style": "type83", "text": "Store API", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-catalog-content", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 116, "style": "type288", "text": "Catalog & content", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-carts-checkout", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 111, "style": "type288", "text": "Carts & checkout", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-customer-accounts", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 126, "style": "type288", "text": "Customer accounts", "compact": true}
+        ]},
+        {"width": 235, "style": "layout287", "height": 39, "fill": true, "children": [
+          {"width": 170, "style": "type83", "text": "Authentication & payment", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-authentication", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 94, "style": "type288", "text": "Authentication", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-hosted-qr-payment", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 130, "style": "type288", "text": "Hosted QR payment", "compact": true}
+        ]},
+        {"width": 235, "style": "layout287", "height": 39, "fill": true, "children": [
+          {"width": 68, "style": "type83", "text": "Admin API", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-products-variants", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 124, "style": "type288", "text": "Products & variants", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-catalog-structure", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 112, "style": "type288", "text": "Catalog structure", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-pricing-promotions", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 133, "style": "type288", "text": "Pricing & promotions", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-inventory-channels", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 134, "style": "type288", "text": "Inventory & channels", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-customers-email", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 120, "style": "type288", "text": "Customers & email", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-orders-delivery", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 111, "style": "type288", "text": "Orders & delivery", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-drafts-order-edits", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 125, "style": "type288", "text": "Drafts & order edits", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-payments-retail-pos", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 143, "style": "type288", "text": "Payments & retail POS", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-returns", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 50, "style": "type288", "text": "Returns", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-claims", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 44, "style": "type288", "text": "Claims", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-exchanges", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 70, "style": "type288", "text": "Exchanges", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-shipping-fulfilment", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 132, "style": "type288", "text": "Shipping & fulfilment", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-regions-taxes", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 102, "style": "type288", "text": "Regions & taxes", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-storefront-media", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 121, "style": "type288", "text": "Storefront & media", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-access-audit", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 95, "style": "type288", "text": "Access & audit", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-connectors-webhooks", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 157, "style": "type288", "text": "Connectors & webhooks", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-admin-workspace", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 115, "style": "type288", "text": "Admin workspace", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-search-workflows", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 127, "style": "type288", "text": "Search & workflows", "compact": true}
+        ]}
+      ]},
+      {"width": 779, "style": "layout89", "height": 5168, "children": [
+        {"width": 779, "style": "layout67", "height": 318, "fill": true, "children": [
+          {"width": 779, "style": "layout51", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type257", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 88, "href": "/api", "style": "type289", "text": "API reference", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 70, "style": "type257", "text": "Webhooks", "compact": true}
+          ]},
+          {"width": 779, "style": "type258", "text": "Webhook topics", "tag": "h1", "fill": true},
+          {"width": 779, "style": "type290", "text": "Use the exact event name when you create a subscription. Check GET /admin/webhooks for the topics enabled on your business.", "fill": true},
+          {"width": 147, "href": "/send-and-receive-webhooks", "style": "type187", "text": "Set up a webhook  →", "compact": true},
+          {"width": 779, "style": "layout291", "height": 74, "fill": true, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "information-circle-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]},
+            {"width": 719, "style": "type292", "text": "87 subscription topics. The webhook.test event is sent separately. Inventory level changes use inventory.updated."}
+          ]},
+          {"width": 204, "href": "/api-connectors-webhooks", "style": "type289", "text": "Manage webhook endpoints  →", "compact": true}
+        ]},
+        {"width": 779, "id": "desktop-32-8664", "style": "layout19", "height": 733, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Orders & edits", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 15, "style": "type295", "text": "15", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 689, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.archived"},
+              {"width": 422, "style": "type236", "text": "An order is archived."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.canceled"},
+              {"width": 422, "style": "type236", "text": "An order is canceled."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.claim_created"},
+              {"width": 422, "style": "type236", "text": "An order has a new claim."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.completed"},
+              {"width": 422, "style": "type236", "text": "An order is completed."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.exchange_created"},
+              {"width": 422, "style": "type236", "text": "An order has a new exchange."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.fulfillment_canceled"},
+              {"width": 422, "style": "type236", "text": "An order fulfilment is canceled."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.fulfillment_created"},
+              {"width": 422, "style": "type236", "text": "A fulfilment is created for an order."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.placed"},
+              {"width": 422, "style": "type236", "text": "An order is placed."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.return_received"},
+              {"width": 422, "style": "type236", "text": "Returned items are received."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.return_requested"},
+              {"width": 422, "style": "type236", "text": "An order has a new return request."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.transfer_requested"},
+              {"width": 422, "style": "type236", "text": "An order transfer is requested."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order.updated"},
+              {"width": 422, "style": "type236", "text": "An order is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order-edit.canceled"},
+              {"width": 422, "style": "type236", "text": "An order edit is canceled."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order-edit.confirmed"},
+              {"width": 422, "style": "type236", "text": "An order edit is confirmed."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "order-edit.requested"},
+              {"width": 422, "style": "type236", "text": "An order edit is requested."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-32-8729", "style": "layout19", "height": 411, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Carts & customers", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "8", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 367, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "cart.created"},
+              {"width": 422, "style": "type236", "text": "A cart is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "cart.customer_transferred"},
+              {"width": 422, "style": "type236", "text": "A cart moves to a different customer."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "cart.customer_updated"},
+              {"width": 422, "style": "type236", "text": "The customer on a cart changes."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "cart.region_updated"},
+              {"width": 422, "style": "type236", "text": "A cart changes region."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "cart.updated"},
+              {"width": 422, "style": "type236", "text": "A cart is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "customer.created"},
+              {"width": 422, "style": "type236", "text": "A customer is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "customer.deleted"},
+              {"width": 422, "style": "type236", "text": "A customer is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "customer.updated"},
+              {"width": 422, "style": "type236", "text": "A customer is updated."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-32-8766", "style": "layout19", "height": 227, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Payments & delivery", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "4", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 183, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "payment.captured"},
+              {"width": 422, "style": "type236", "text": "A payment is captured."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "payment.refunded"},
+              {"width": 422, "style": "type236", "text": "A payment is refunded."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "delivery.created"},
+              {"width": 422, "style": "type236", "text": "A delivery is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "shipment.created"},
+              {"width": 422, "style": "type236", "text": "A shipment is created."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-32-8787", "style": "layout19", "height": 365, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Inventory & reservations", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "7", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 321, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "inventory-item.created"},
+              {"width": 422, "style": "type236", "text": "An inventory item is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "inventory-item.deleted"},
+              {"width": 422, "style": "type236", "text": "An inventory item is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "inventory-item.updated"},
+              {"width": 422, "style": "type236", "text": "An inventory item is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "inventory.updated"},
+              {"width": 422, "style": "type236", "text": "A stock level changes at a location."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "reservation-item.created"},
+              {"width": 422, "style": "type236", "text": "A reservation is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "reservation-item.deleted"},
+              {"width": 422, "style": "type236", "text": "A reservation is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "reservation-item.updated"},
+              {"width": 422, "style": "type236", "text": "A reservation is updated."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-32-8820", "style": "layout19", "height": 365, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Products & variants", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "7", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 321, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product.created"},
+              {"width": 422, "style": "type236", "text": "A product is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product.deleted"},
+              {"width": 422, "style": "type236", "text": "A product is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product.published"},
+              {"width": 422, "style": "type236", "text": "A product is published."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product.updated"},
+              {"width": 422, "style": "type236", "text": "A product is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-variant.created"},
+              {"width": 422, "style": "type236", "text": "A product variant is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-variant.deleted"},
+              {"width": 422, "style": "type236", "text": "A product variant is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-variant.updated"},
+              {"width": 422, "style": "type236", "text": "A product variant is updated."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-32-8853", "style": "layout19", "height": 595, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Catalog organisation", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 15, "style": "type295", "text": "12", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 551, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-category.created"},
+              {"width": 422, "style": "type236", "text": "A product category is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-category.deleted"},
+              {"width": 422, "style": "type236", "text": "A product category is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-category.updated"},
+              {"width": 422, "style": "type236", "text": "A product category is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-collection.created"},
+              {"width": 422, "style": "type236", "text": "A collection is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-collection.deleted"},
+              {"width": 422, "style": "type236", "text": "A collection is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-collection.updated"},
+              {"width": 422, "style": "type236", "text": "A collection is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-tag.created"},
+              {"width": 422, "style": "type236", "text": "A product tag is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-tag.deleted"},
+              {"width": 422, "style": "type236", "text": "A product tag is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-tag.updated"},
+              {"width": 422, "style": "type236", "text": "A product tag is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-type.created"},
+              {"width": 422, "style": "type236", "text": "A product type is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-type.deleted"},
+              {"width": 422, "style": "type236", "text": "A product type is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-type.updated"},
+              {"width": 422, "style": "type236", "text": "A product type is updated."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-32-8906", "style": "layout19", "height": 273, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Options & values", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "5", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 229, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-option.created"},
+              {"width": 422, "style": "type236", "text": "An option is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-option.deleted"},
+              {"width": 422, "style": "type236", "text": "An option is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-option.updated"},
+              {"width": 422, "style": "type236", "text": "An option is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-option-value.deleted"},
+              {"width": 422, "style": "type236", "text": "An option value is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "product-option-value.updated"},
+              {"width": 422, "style": "type236", "text": "An option value is updated."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-32-8931", "style": "layout19", "height": 687, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Prices & campaigns", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 15, "style": "type295", "text": "14", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 643, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "price-list.created"},
+              {"width": 422, "style": "type236", "text": "A price list is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "price-list.deleted"},
+              {"width": 422, "style": "type236", "text": "A price list is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "price-list.prices_added"},
+              {"width": 422, "style": "type236", "text": "A price list receives new prices."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "price-list.prices_removed"},
+              {"width": 422, "style": "type236", "text": "Prices are removed from a list."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "price-list.prices_updated"},
+              {"width": 422, "style": "type236", "text": "Prices in a list change."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "price-list.updated"},
+              {"width": 422, "style": "type236", "text": "A price list is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "promotion.created"},
+              {"width": 422, "style": "type236", "text": "A promotion is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "promotion.deleted"},
+              {"width": 422, "style": "type236", "text": "A promotion is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "promotion.rules_updated"},
+              {"width": 422, "style": "type236", "text": "Promotion rules change."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "promotion.updated"},
+              {"width": 422, "style": "type236", "text": "A promotion is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "campaign.created"},
+              {"width": 422, "style": "type236", "text": "A campaign is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "campaign.deleted"},
+              {"width": 422, "style": "type236", "text": "A campaign is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "campaign.promotions_updated"},
+              {"width": 422, "style": "type236", "text": "The promotions linked to a campaign change."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "campaign.updated"},
+              {"width": 422, "style": "type236", "text": "A campaign is updated."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-32-8992", "style": "layout19", "height": 319, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Shipping options", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "6", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 275, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "shipping-option.created"},
+              {"width": 422, "style": "type236", "text": "A shipping option is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "shipping-option.deleted"},
+              {"width": 422, "style": "type236", "text": "A shipping option is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "shipping-option.updated"},
+              {"width": 422, "style": "type236", "text": "A shipping option is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "shipping-option-type.created"},
+              {"width": 422, "style": "type236", "text": "A shipping option type is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "shipping-option-type.deleted"},
+              {"width": 422, "style": "type236", "text": "A shipping option type is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "shipping-option-type.updated"},
+              {"width": 422, "style": "type236", "text": "A shipping option type is updated."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-32-9021", "style": "layout19", "height": 457, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Regions & channels", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "9", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 413, "fill": true, "children": [
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "region.created"},
+              {"width": 422, "style": "type236", "text": "A region is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "region.deleted"},
+              {"width": 422, "style": "type236", "text": "A region is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "region.updated"},
+              {"width": 422, "style": "type236", "text": "A region is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "sales-channel.created"},
+              {"width": 422, "style": "type236", "text": "A sales channel is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "sales-channel.deleted"},
+              {"width": 422, "style": "type236", "text": "A sales channel is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "sales-channel.updated"},
+              {"width": 422, "style": "type236", "text": "A sales channel is updated."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "translation.created"},
+              {"width": 422, "style": "type236", "text": "A translation is created."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "translation.deleted"},
+              {"width": 422, "style": "type236", "text": "A translation is deleted."}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout296", "height": 45, "fill": true, "children": [
+              {"width": 303, "style": "type297", "text": "translation.updated"},
+              {"width": 422, "style": "type236", "text": "A translation is updated."}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "style": "layout298", "height": 66, "fill": true, "children": [
+          {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 779, "style": "layout31", "height": 41, "fill": true, "children": [
+            {"width": 384, "href": "/api", "style": "layout33", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 361, "style": "layout119", "height": 41, "children": [
+                {"width": 361, "style": "type299", "text": "Previous", "fill": true},
+                {"width": 361, "style": "type300", "text": "API reference", "fill": true}
+              ]}
+            ]},
+            {"width": 384, "href": "/api-catalog-content", "style": "layout301", "height": 41, "children": [
+              {"width": 361, "style": "layout119", "height": 41, "children": [
+                {"width": 361, "style": "type299", "text": "Next", "align": "right", "fill": true},
+                {"width": 361, "style": "type300", "text": "Catalog & content", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 210, "style": "layout302", "height": 392, "children": [
+        {"width": 210, "style": "layout303", "height": 29, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-40404a.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type140", "text": "On this page", "compact": true}
+        ]},
+        {"width": 210, "href": "#desktop-32-8664", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "01"},
+          {"width": 182, "style": "type306", "text": "Orders & edits"}
+        ]},
+        {"width": 210, "href": "#desktop-32-8729", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "02"},
+          {"width": 182, "style": "type306", "text": "Carts & customers"}
+        ]},
+        {"width": 210, "href": "#desktop-32-8766", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "03"},
+          {"width": 182, "style": "type306", "text": "Payments & delivery"}
+        ]},
+        {"width": 210, "href": "#desktop-32-8787", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "04"},
+          {"width": 182, "style": "type306", "text": "Inventory & reservations"}
+        ]},
+        {"width": 210, "href": "#desktop-32-8820", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "05"},
+          {"width": 182, "style": "type306", "text": "Products & variants"}
+        ]},
+        {"width": 210, "href": "#desktop-32-8853", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "06"},
+          {"width": 182, "style": "type306", "text": "Catalog organisation"}
+        ]},
+        {"width": 210, "href": "#desktop-32-8906", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "07"},
+          {"width": 182, "style": "type306", "text": "Options & values"}
+        ]},
+        {"width": 210, "href": "#desktop-32-8931", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "08"},
+          {"width": 182, "style": "type306", "text": "Prices & campaigns"}
+        ]},
+        {"width": 210, "href": "#desktop-32-8992", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "09"},
+          {"width": 182, "style": "type306", "text": "Shipping options"}
+        ]},
+        {"width": 210, "href": "#desktop-32-9021", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "10"},
+          {"width": 182, "style": "type306", "text": "Regions & channels"}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout5", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-30-6709", "style": "layout31", "height": 84, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "style": "layout0", "height": 7365, "children": [
+    {"width": 390, "id": "mobile-30-6745", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout128", "height": 7225, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 7155, "fill": true, "children": [
+        {"width": 350, "style": "layout19", "height": 331, "fill": true, "children": [
+          {"width": 350, "style": "layout51", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type257", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 88, "href": "/api", "style": "type289", "text": "API reference", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 70, "style": "type257", "text": "Webhooks", "compact": true}
+          ]},
+          {"width": 350, "style": "type275", "text": "Webhook topics", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type307", "text": "Use the exact event name when you create a subscription. Check GET /admin/webhooks for the topics enabled on your business.", "fill": true},
+          {"width": 147, "href": "/send-and-receive-webhooks", "style": "type187", "text": "Set up a webhook  →", "compact": true},
+          {"width": 350, "style": "layout308", "height": 89, "fill": true, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "information-circle-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]},
+            {"width": 296, "style": "type292", "text": "87 subscription topics. The webhook.test event is sent separately. Inventory level changes use inventory.updated."}
+          ]},
+          {"width": 204, "href": "/api-connectors-webhooks", "style": "type289", "text": "Manage webhook endpoints  →", "compact": true}
+        ]},
+        {"width": 350, "style": "layout309", "height": 411, "fill": true, "children": [
+          {"width": 330, "style": "layout310", "height": 26, "fill": true, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "list-bullet-16-16-40404a.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 83, "style": "type140", "text": "On this page", "compact": true}
+          ]},
+          {"width": 330, "href": "#mobile-32-9162", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "01"},
+            {"width": 287, "style": "type306", "text": "Orders & edits"}
+          ]},
+          {"width": 330, "href": "#mobile-32-9227", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "02"},
+            {"width": 287, "style": "type306", "text": "Carts & customers"}
+          ]},
+          {"width": 330, "href": "#mobile-32-9264", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "03"},
+            {"width": 287, "style": "type306", "text": "Payments & delivery"}
+          ]},
+          {"width": 330, "href": "#mobile-32-9285", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "04"},
+            {"width": 287, "style": "type306", "text": "Inventory & reservations"}
+          ]},
+          {"width": 330, "href": "#mobile-32-9318", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "05"},
+            {"width": 287, "style": "type306", "text": "Products & variants"}
+          ]},
+          {"width": 330, "href": "#mobile-32-9351", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "06"},
+            {"width": 287, "style": "type306", "text": "Catalog organisation"}
+          ]},
+          {"width": 330, "href": "#mobile-32-9404", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "07"},
+            {"width": 287, "style": "type306", "text": "Options & values"}
+          ]},
+          {"width": 330, "href": "#mobile-32-9429", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "08"},
+            {"width": 287, "style": "type306", "text": "Prices & campaigns"}
+          ]},
+          {"width": 330, "href": "#mobile-32-9490", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "09"},
+            {"width": 287, "style": "type306", "text": "Shipping options"}
+          ]},
+          {"width": 330, "href": "#mobile-32-9519", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "10"},
+            {"width": 287, "style": "type306", "text": "Regions & channels"}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9162", "style": "layout19", "height": 1013, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Orders & edits"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 15, "style": "type295", "text": "15", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 974, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.archived", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order is archived.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.canceled", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order is canceled.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.claim_created", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order has a new claim.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.completed", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order is completed.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.exchange_created", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order has a new exchange.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.fulfillment_canceled", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order fulfilment is canceled.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.fulfillment_created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A fulfilment is created for an order.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.placed", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order is placed.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.return_received", "fill": true},
+              {"width": 322, "style": "type236", "text": "Returned items are received.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.return_requested", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order has a new return request.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.transfer_requested", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order transfer is requested.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order-edit.canceled", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order edit is canceled.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order-edit.confirmed", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order edit is confirmed.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "order-edit.requested", "fill": true},
+              {"width": 322, "style": "type236", "text": "An order edit is requested.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9227", "style": "layout19", "height": 558, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Carts & customers"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "8", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 519, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "cart.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A cart is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "cart.customer_transferred", "fill": true},
+              {"width": 322, "style": "type236", "text": "A cart moves to a different customer.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "cart.customer_updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "The customer on a cart changes.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "cart.region_updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A cart changes region.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "cart.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A cart is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "customer.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A customer is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "customer.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A customer is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "customer.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A customer is updated.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9264", "style": "layout19", "height": 298, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Payments & delivery"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "4", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 259, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "payment.captured", "fill": true},
+              {"width": 322, "style": "type236", "text": "A payment is captured.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "payment.refunded", "fill": true},
+              {"width": 322, "style": "type236", "text": "A payment is refunded.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "delivery.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A delivery is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "shipment.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A shipment is created.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9285", "style": "layout19", "height": 493, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Inventory & reservations"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "7", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 454, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "inventory-item.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "An inventory item is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "inventory-item.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "An inventory item is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "inventory-item.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "An inventory item is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "inventory.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A stock level changes at a location.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "reservation-item.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A reservation is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "reservation-item.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A reservation is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "reservation-item.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A reservation is updated.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9318", "style": "layout19", "height": 493, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Products & variants"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "7", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 454, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product.published", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product is published.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-variant.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product variant is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-variant.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product variant is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-variant.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product variant is updated.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9351", "style": "layout19", "height": 818, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Catalog organisation"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 15, "style": "type295", "text": "12", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 779, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-category.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product category is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-category.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product category is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-category.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product category is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-collection.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A collection is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-collection.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A collection is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-collection.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A collection is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-tag.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product tag is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-tag.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product tag is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-tag.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product tag is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-type.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product type is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-type.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product type is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-type.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A product type is updated.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9404", "style": "layout19", "height": 363, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Options & values"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "5", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 324, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-option.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "An option is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-option.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "An option is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-option.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "An option is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-option-value.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "An option value is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "product-option-value.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "An option value is updated.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9429", "style": "layout19", "height": 948, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Prices & campaigns"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 15, "style": "type295", "text": "14", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 909, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "price-list.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A price list is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "price-list.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A price list is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "price-list.prices_added", "fill": true},
+              {"width": 322, "style": "type236", "text": "A price list receives new prices.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "price-list.prices_removed", "fill": true},
+              {"width": 322, "style": "type236", "text": "Prices are removed from a list.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "price-list.prices_updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "Prices in a list change.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "price-list.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A price list is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "promotion.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A promotion is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "promotion.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A promotion is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "promotion.rules_updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "Promotion rules change.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "promotion.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A promotion is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "campaign.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A campaign is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "campaign.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A campaign is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "campaign.promotions_updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "The promotions linked to a campaign change.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "campaign.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A campaign is updated.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9490", "style": "layout19", "height": 428, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Shipping options"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "6", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 389, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "shipping-option.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A shipping option is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "shipping-option.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A shipping option is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "shipping-option.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A shipping option is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "shipping-option-type.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A shipping option type is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "shipping-option-type.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A shipping option type is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "shipping-option-type.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A shipping option type is updated.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-32-9519", "style": "layout19", "height": 623, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Regions & channels"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "9", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 584, "fill": true, "children": [
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "region.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A region is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "region.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A region is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "region.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A region is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "sales-channel.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A sales channel is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "sales-channel.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A sales channel is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "sales-channel.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A sales channel is updated.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "translation.created", "fill": true},
+              {"width": 322, "style": "type236", "text": "A translation is created.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "translation.deleted", "fill": true},
+              {"width": 322, "style": "type236", "text": "A translation is deleted.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout313", "height": 64, "fill": true, "children": [
+              {"width": 322, "style": "type314", "text": "translation.updated", "fill": true},
+              {"width": 322, "style": "type236", "text": "A translation is updated.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout298", "height": 66, "fill": true, "children": [
+          {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 350, "style": "layout31", "height": 41, "fill": true, "children": [
+            {"width": 169, "href": "/api", "style": "layout33", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 146, "style": "layout119", "height": 41, "children": [
+                {"width": 146, "style": "type299", "text": "Previous", "fill": true},
+                {"width": 146, "style": "type315", "text": "API reference", "fill": true}
+              ]}
+            ]},
+            {"width": 169, "href": "/api-catalog-content", "style": "layout301", "height": 41, "children": [
+              {"width": 146, "style": "layout119", "height": 41, "children": [
+                {"width": 146, "style": "type299", "text": "Next", "align": "right", "fill": true},
+                {"width": 146, "style": "type315", "text": "Catalog & content", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout5", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-30-6745", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

@@ -1,0 +1,531 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-38-12121", "style": "layout0", "height": 2176, "children": [
+    {"width": 1440, "id": "desktop-38-12122", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 588, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 361, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 83, "href": "/store", "style": "layout5", "height": 72, "children": [
+                {"width": 83, "style": "type12", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout10", "height": 72, "children": [
+                {"width": 32, "style": "type11", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout284", "height": 2018, "fill": true, "children": [
+      {"width": 235, "style": "layout119", "height": 964, "children": [
+        {"width": 235, "href": "/mcp", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "sparkles-17-17-2555cd.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 80, "style": "type217", "text": "Bazaar MCP", "compact": true}
+        ]},
+        {"width": 235, "style": "layout373", "height": 40, "fill": true, "children": [
+          {"width": 57, "style": "type140", "text": "Connect", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-choose-a-connection", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 136, "style": "type288", "text": "Choose a connection", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-managed-tokens", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 107, "style": "type288", "text": "Managed tokens", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-connect-chatgpt", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 103, "style": "type288", "text": "ChatGPT OAuth", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-local-clients-with-stdio", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 70, "style": "type288", "text": "Local stdio", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-standalone-http", "style": "layout286", "height": 36, "fill": true, "children": [
+          {"width": 113, "style": "type316", "text": "Standalone HTTP", "compact": true}
+        ]},
+        {"width": 235, "style": "layout373", "height": 40, "fill": true, "children": [
+          {"width": 95, "style": "type140", "text": "Tool reference", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-tools-permissions", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 127, "style": "type288", "text": "Tools & permissions", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-bazaar-list-businesses", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 99, "style": "type288", "text": "List businesses", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-bazaar-list-operations", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 95, "style": "type288", "text": "List operations", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-bazaar-describe-operation", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 122, "style": "type288", "text": "Describe operation", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-bazaar-read", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 66, "style": "type288", "text": "Read data", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-bazaar-write", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 66, "style": "type288", "text": "Write data", "compact": true}
+        ]},
+        {"width": 235, "style": "layout373", "height": 40, "fill": true, "children": [
+          {"width": 128, "style": "type140", "text": "Example workflows", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-catalog-stock-checks", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 101, "style": "type288", "text": "Catalog & stock", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-orders-duitnow-qr", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 138, "style": "type288", "text": "Orders & DuitNow QR", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-member-pricing", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 101, "style": "type288", "text": "Member pricing", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-email-workflows", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 104, "style": "type288", "text": "Email workflows", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-retail-pos", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 67, "style": "type288", "text": "Retail POS", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-media-webhooks", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 122, "style": "type288", "text": "Media & webhooks", "compact": true}
+        ]},
+        {"width": 235, "style": "layout373", "height": 40, "fill": true, "children": [
+          {"width": 141, "style": "type140", "text": "Operations & support", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-admin-operation-map", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 138, "style": "type288", "text": "Admin operation map", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-deployment-limits", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 127, "style": "type288", "text": "Deployment & limits", "compact": true}
+        ]},
+        {"width": 235, "href": "/mcp-troubleshooting", "style": "layout285", "height": 36, "fill": true, "children": [
+          {"width": 104, "style": "type288", "text": "Troubleshooting", "compact": true}
+        ]}
+      ]},
+      {"width": 766, "style": "layout89", "height": 1910, "children": [
+        {"width": 766, "style": "layout67", "height": 158, "fill": true, "children": [
+          {"width": 766, "style": "layout51", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type257", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 82, "href": "/mcp", "style": "type192", "text": "Bazaar MCP", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 56, "style": "type257", "text": "Connect", "compact": true}
+          ]},
+          {"width": 766, "style": "type258", "text": "Standalone HTTP", "tag": "h1", "fill": true},
+          {"width": 766, "style": "type374", "text": "Host a dedicated MCP endpoint for remote clients. Configure the upstream Admin identity separately from client authentication.", "fill": true}
+        ]},
+        {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 766, "id": "desktop-40-14921", "style": "layout67", "height": 190, "fill": true, "children": [
+          {"width": 766, "style": "type375", "text": "Separate the two credentials", "tag": "h2", "fill": true},
+          {"width": 766, "style": "type376", "text": "Every authorised client of a standalone instance uses the same upstream Bazaar identity. Set BAZAAR_ADMIN_URL and exactly one Admin credential. Run separate instances when clients need different stores or roles.", "fill": true},
+          {"width": 766, "style": "type376", "text": "Choose one authentication method for incoming MCP clients. A static bearer token and an OAuth issuer cannot be enabled together.", "fill": true}
+        ]},
+        {"width": 766, "id": "desktop-40-14928", "style": "layout67", "height": 307, "fill": true, "children": [
+          {"width": 766, "style": "type375", "text": "Option A · bearer token", "tag": "h2", "fill": true},
+          {"width": 766, "style": "type376", "text": "Choose a separate random secret of at least 32 characters without spaces. Set it as BAZAAR_MCP_HTTP_TOKEN on the server. Configure the client to send the same value as a bearer credential.", "fill": true},
+          {"width": 766, "style": "layout387", "height": 98, "fill": true, "children": [
+            {"width": 766, "style": "layout388", "height": 41, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 704, "style": "type389", "text": "Client request header"}
+            ]},
+            {"width": 766, "style": "layout390", "children": [], "height": 1, "fill": true},
+            {"width": 766, "style": "layout391", "height": 56, "fill": true, "children": [
+              {"width": 728, "style": "type392", "text": "Authorization: Bearer <HTTP_TOKEN>", "fill": true}
+            ]}
+          ]},
+          {"width": 766, "style": "layout411", "height": 57, "fill": true, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+            ]},
+            {"width": 704, "style": "layout115", "height": 23, "children": [
+              {"width": 704, "style": "type394", "text": "Keep the Admin credential on the server. The client only needs the MCP credential and public URL.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 766, "id": "desktop-40-14955", "style": "layout67", "height": 426, "fill": true, "children": [
+          {"width": 766, "style": "type375", "text": "Option B · signed access tokens", "tag": "h2", "fill": true},
+          {"width": 766, "style": "layout377", "height": 288, "fill": true, "children": [
+            {"width": 766, "style": "layout378", "height": 48, "fill": true, "children": [
+              {"width": 230, "style": "type379", "text": "Environment variable"},
+              {"width": 488, "style": "type380", "text": "Purpose"}
+            ]},
+            {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 766, "style": "layout381", "height": 48, "fill": true, "children": [
+              {"width": 230, "style": "type382", "text": "BAZAAR_MCP_OAUTH_ISSUER"},
+              {"width": 488, "style": "type383", "text": "Issuer URL used to verify tokens."}
+            ]},
+            {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 766, "style": "layout381", "height": 70, "fill": true, "children": [
+              {"width": 230, "style": "type382", "text": "BAZAAR_MCP_OAUTH_JWKS_URL"},
+              {"width": 488, "style": "type383", "text": "Public signing-key endpoint."}
+            ]},
+            {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 766, "style": "layout381", "height": 70, "fill": true, "children": [
+              {"width": 230, "style": "type382", "text": "BAZAAR_MCP_OAUTH_SUBJECTS"},
+              {"width": 488, "style": "type383", "text": "Comma-separated list of permitted subject IDs."}
+            ]},
+            {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 766, "style": "layout381", "height": 48, "fill": true, "children": [
+              {"width": 230, "style": "type382", "text": "BAZAAR_MCP_OAUTH_SCOPE"},
+              {"width": 488, "style": "type383", "text": "Optional scope required in the access token."}
+            ]}
+          ]},
+          {"width": 766, "style": "type376", "text": "Configure your provider to issue signed JWTs with exp and sub. Set the audience to the exact BAZAAR_MCP_PUBLIC_URL. The provider manages client registration and login. The standalone server verifies tokens and continues to use its configured Admin identity.", "fill": true}
+        ]},
+        {"width": 766, "id": "desktop-40-14981", "style": "layout67", "height": 370, "fill": true, "children": [
+          {"width": 766, "style": "type375", "text": "Start and expose the endpoint", "tag": "h2", "fill": true},
+          {"width": 766, "style": "layout387", "height": 98, "fill": true, "children": [
+            {"width": 766, "style": "layout388", "height": 41, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 704, "style": "type389", "text": "Start from the repository root"}
+            ]},
+            {"width": 766, "style": "layout390", "children": [], "height": 1, "fill": true},
+            {"width": 766, "style": "layout391", "height": 56, "fill": true, "children": [
+              {"width": 728, "style": "type392", "text": "yarn workspace @bazaar/mcp start", "fill": true}
+            ]}
+          ]},
+          {"width": 766, "style": "type376", "text": "The listener defaults to 127.0.0.1:8787. Override BAZAAR_MCP_BIND and BAZAAR_MCP_PORT if needed. Set BAZAAR_MCP_PUBLIC_URL to the public HTTPS address ending in /mcp. Forward the endpoint and OAuth discovery path through the same public host.", "fill": true},
+          {"width": 766, "style": "layout387", "height": 120, "fill": true, "children": [
+            {"width": 766, "style": "layout388", "height": 41, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 704, "style": "type389", "text": "Example public routes"}
+            ]},
+            {"width": 766, "style": "layout390", "children": [], "height": 1, "fill": true},
+            {"width": 766, "style": "layout391", "height": 78, "fill": true, "children": [
+              {"width": 728, "style": "type392", "text": "https://mcp.example.com/mcp\nhttps://mcp.example.com/.well-known/oauth-protected-resource/mcp", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 766, "id": "desktop-40-15007", "style": "layout67", "height": 168, "fill": true, "children": [
+          {"width": 766, "style": "type375", "text": "Check both connections", "tag": "h2", "fill": true},
+          {"width": 766, "style": "type376", "text": "GET /health confirms the standalone service responds. Add the HTTPS endpoint as Streamable HTTP, authenticate and list tools. Then read one product to check the upstream credential. A health response alone cannot verify Admin access.", "fill": true},
+          {"width": 766, "href": "/mcp-deployment-limits", "style": "layout255", "height": 30, "fill": true, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 742, "style": "type187", "text": "See Docker configuration and limits"}
+          ]}
+        ]},
+        {"width": 766, "style": "layout298", "height": 66, "fill": true, "children": [
+          {"width": 766, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 766, "style": "layout31", "height": 41, "fill": true, "children": [
+            {"width": 377, "href": "/mcp-local-clients-with-stdio", "style": "layout33", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 354, "style": "layout119", "height": 41, "children": [
+                {"width": 354, "style": "type299", "text": "Previous", "fill": true},
+                {"width": 354, "style": "type300", "text": "Local stdio", "fill": true}
+              ]}
+            ]},
+            {"width": 377, "href": "/mcp-tools-permissions", "style": "layout301", "height": 41, "children": [
+              {"width": 354, "style": "layout119", "height": 41, "children": [
+                {"width": 354, "style": "type299", "text": "Next", "align": "right", "fill": true},
+                {"width": 354, "style": "type300", "text": "Tools & permissions", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 223, "style": "layout302", "height": 232, "children": [
+        {"width": 223, "style": "layout303", "height": 29, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-40404a.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type140", "text": "On this page", "compact": true}
+        ]},
+        {"width": 223, "href": "#desktop-40-14921", "style": "layout395", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "01"},
+          {"width": 196, "style": "type396", "text": "Separate the two credentials"}
+        ]},
+        {"width": 223, "href": "#desktop-40-14928", "style": "layout395", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "02"},
+          {"width": 196, "style": "type396", "text": "Option A · bearer token"}
+        ]},
+        {"width": 223, "href": "#desktop-40-14955", "style": "layout395", "height": 54, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "03"},
+          {"width": 196, "style": "type396", "text": "Option B · signed access tokens"}
+        ]},
+        {"width": 223, "href": "#desktop-40-14981", "style": "layout395", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "04"},
+          {"width": 196, "style": "type396", "text": "Start and expose the endpoint"}
+        ]},
+        {"width": 223, "href": "#desktop-40-15007", "style": "layout395", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "05"},
+          {"width": 196, "style": "type396", "text": "Check both connections"}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout5", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-38-12122", "style": "layout31", "height": 84, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-38-12157", "style": "layout0", "height": 2674, "children": [
+    {"width": 390, "id": "mobile-38-12158", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout128", "height": 2534, "fill": true, "children": [
+      {"width": 350, "style": "layout397", "height": 2464, "fill": true, "children": [
+        {"width": 350, "style": "layout19", "height": 162, "fill": true, "children": [
+          {"width": 350, "style": "layout51", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type257", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 82, "href": "/mcp", "style": "type192", "text": "Bazaar MCP", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 56, "style": "type257", "text": "Connect", "compact": true}
+          ]},
+          {"width": 350, "style": "type362", "text": "Standalone HTTP", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type276", "text": "Host a dedicated MCP endpoint for remote clients. Configure the upstream Admin identity separately from client authentication.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout309", "height": 229, "fill": true, "children": [
+          {"width": 330, "style": "layout310", "height": 26, "fill": true, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "list-bullet-16-16-40404a.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 83, "style": "type140", "text": "On this page", "compact": true}
+          ]},
+          {"width": 330, "href": "#mobile-40-15076", "style": "layout398", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "01"},
+            {"width": 287, "style": "type396", "text": "Separate the two credentials"}
+          ]},
+          {"width": 330, "href": "#mobile-40-15083", "style": "layout398", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "02"},
+            {"width": 287, "style": "type396", "text": "Option A · bearer token"}
+          ]},
+          {"width": 330, "href": "#mobile-40-15110", "style": "layout398", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "03"},
+            {"width": 287, "style": "type396", "text": "Option B · signed access tokens"}
+          ]},
+          {"width": 330, "href": "#mobile-40-15135", "style": "layout398", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "04"},
+            {"width": 287, "style": "type396", "text": "Start and expose the endpoint"}
+          ]},
+          {"width": 330, "href": "#mobile-40-15161", "style": "layout398", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "05"},
+            {"width": 287, "style": "type396", "text": "Check both connections"}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-40-15076", "style": "layout19", "height": 277, "fill": true, "children": [
+          {"width": 350, "style": "type399", "text": "Separate the two credentials", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type337", "text": "Every authorised client of a standalone instance uses the same upstream Bazaar identity. Set BAZAAR_ADMIN_URL and exactly one Admin credential. Run separate instances when clients need different stores or roles.", "fill": true},
+          {"width": 350, "style": "type337", "text": "Choose one authentication method for incoming MCP clients. A static bearer token and an OAuth issuer cannot be enabled together.", "fill": true}
+        ]},
+        {"width": 350, "id": "mobile-40-15083", "style": "layout19", "height": 376, "fill": true, "children": [
+          {"width": 350, "style": "type399", "text": "Option A · bearer token", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type337", "text": "Choose a separate random secret of at least 32 characters without spaces. Set it as BAZAAR_MCP_HTTP_TOKEN on the server. Configure the client to send the same value as a bearer credential.", "fill": true},
+          {"width": 350, "style": "layout387", "height": 90, "fill": true, "children": [
+            {"width": 350, "style": "layout406", "height": 41, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 298, "style": "type407", "text": "Client request header"}
+            ]},
+            {"width": 350, "style": "layout390", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout408", "height": 48, "fill": true, "children": [
+              {"width": 322, "style": "type409", "text": "Authorization: Bearer <HTTP_TOKEN>", "fill": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout418", "height": 97, "fill": true, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+            ]},
+            {"width": 294, "style": "layout115", "height": 69, "children": [
+              {"width": 294, "style": "type394", "text": "Keep the Admin credential on the server. The client only needs the MCP credential and public URL.", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-40-15110", "style": "layout19", "height": 515, "fill": true, "children": [
+          {"width": 350, "style": "type399", "text": "Option B · signed access tokens", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout377", "height": 313, "fill": true, "children": [
+            {"width": 350, "style": "layout400", "height": 41, "fill": true, "children": [
+              {"width": 324, "style": "type401", "text": "Environment variable  /  Purpose", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout402", "height": 67, "fill": true, "children": [
+              {"width": 324, "style": "type403", "text": "BAZAAR_MCP_OAUTH_ISSUER", "fill": true},
+              {"width": 324, "style": "type404", "text": "Issuer URL used to verify tokens.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout402", "height": 67, "fill": true, "children": [
+              {"width": 324, "style": "type403", "text": "BAZAAR_MCP_OAUTH_JWKS_URL", "fill": true},
+              {"width": 324, "style": "type404", "text": "Public signing-key endpoint.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout402", "height": 67, "fill": true, "children": [
+              {"width": 324, "style": "type403", "text": "BAZAAR_MCP_OAUTH_SUBJECTS", "fill": true},
+              {"width": 324, "style": "type404", "text": "Comma-separated list of permitted subject IDs.", "fill": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout402", "height": 67, "fill": true, "children": [
+              {"width": 324, "style": "type403", "text": "BAZAAR_MCP_OAUTH_SCOPE", "fill": true},
+              {"width": 324, "style": "type404", "text": "Optional scope required in the access token.", "fill": true}
+            ]}
+          ]},
+          {"width": 350, "style": "type337", "text": "Configure your provider to issue signed JWTs with exp and sub. Set the audience to the exact BAZAAR_MCP_PUBLIC_URL. The provider manages client registration and login. The standalone server verifies tokens and continues to use its configured Admin identity.", "fill": true}
+        ]},
+        {"width": 350, "id": "mobile-40-15135", "style": "layout19", "height": 432, "fill": true, "children": [
+          {"width": 350, "style": "type399", "text": "Start and expose the endpoint", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout387", "height": 90, "fill": true, "children": [
+            {"width": 350, "style": "layout406", "height": 41, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 298, "style": "type407", "text": "Start from the repository root"}
+            ]},
+            {"width": 350, "style": "layout390", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout408", "height": 48, "fill": true, "children": [
+              {"width": 322, "style": "type409", "text": "yarn workspace @bazaar/mcp start", "fill": true}
+            ]}
+          ]},
+          {"width": 350, "style": "type337", "text": "The listener defaults to 127.0.0.1:8787. Override BAZAAR_MCP_BIND and BAZAAR_MCP_PORT if needed. Set BAZAAR_MCP_PUBLIC_URL to the public HTTPS address ending in /mcp. Forward the endpoint and OAuth discovery path through the same public host.", "fill": true},
+          {"width": 350, "style": "layout387", "height": 128, "fill": true, "children": [
+            {"width": 350, "style": "layout406", "height": 41, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "command-line-16-16-a8b6d0.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 298, "style": "type407", "text": "Example public routes"}
+            ]},
+            {"width": 350, "style": "layout390", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout408", "height": 86, "fill": true, "children": [
+              {"width": 322, "style": "type409", "text": "https://mcp.example.com/mcp\nhttps://mcp.example.com/.well-known/oauth-protected-resource/mcp", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-40-15161", "style": "layout19", "height": 232, "fill": true, "children": [
+          {"width": 350, "style": "type399", "text": "Check both connections", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type337", "text": "GET /health confirms the standalone service responds. Add the HTTPS endpoint as Streamable HTTP, authenticate and list tools. Then read one product to check the upstream credential. A health response alone cannot verify Admin access.", "fill": true},
+          {"width": 350, "href": "/mcp-deployment-limits", "style": "layout255", "height": 30, "fill": true, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 326, "style": "type187", "text": "See Docker configuration and limits"}
+          ]}
+        ]},
+        {"width": 350, "style": "layout298", "height": 66, "fill": true, "children": [
+          {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 350, "style": "layout31", "height": 41, "fill": true, "children": [
+            {"width": 169, "href": "/mcp-local-clients-with-stdio", "style": "layout33", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 146, "style": "layout119", "height": 41, "children": [
+                {"width": 146, "style": "type299", "text": "Previous", "fill": true},
+                {"width": 146, "style": "type315", "text": "Local stdio", "fill": true}
+              ]}
+            ]},
+            {"width": 169, "href": "/mcp-tools-permissions", "style": "layout301", "height": 41, "children": [
+              {"width": 146, "style": "layout119", "height": 41, "children": [
+                {"width": 146, "style": "type299", "text": "Next", "align": "right", "fill": true},
+                {"width": 146, "style": "type315", "text": "Tools & permissions", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout5", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-38-12158", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

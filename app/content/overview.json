@@ -1,0 +1,462 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-13-49", "style": "layout0", "height": 1247, "children": [
+    {"width": 1440, "id": "desktop-13-50", "style": "layout1", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout2", "height": 72, "fill": true, "children": [
+        {"width": 589, "style": "layout3", "height": 72, "children": [
+          {"width": 175, "style": "layout4", "height": 36, "children": [
+            {"width": 32, "style": "layout5", "height": 32, "children": [
+              {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+            ]},
+            {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+            {"width": 8, "style": "type7", "text": "/", "compact": true},
+            {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+          ]},
+          {"width": 362, "style": "layout9", "height": 72, "children": [
+            {"width": 63, "style": "layout10", "height": 72, "children": [
+              {"width": 63, "style": "type11", "text": "Overview", "compact": true, "fill": true}
+            ]},
+            {"width": 83, "href": "/store", "style": "layout5", "height": 72, "children": [
+              {"width": 83, "style": "type12", "text": "Store guides", "compact": true, "fill": true}
+            ]},
+            {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+              {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+            ]},
+            {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+              {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 126, "style": "layout13", "height": 37, "children": [
+          {"width": 126, "href": "/create-a-business", "style": "layout14", "height": 37, "fill": true, "children": [
+            {"width": 74, "style": "type15", "text": "Get started", "compact": true},
+            {"width": 15, "style": "layout5", "height": 15, "children": [
+              {"width": 15, "image": "arrow-right-15-15-ffffff.svg", "height": 15, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+    ]},
+    {"width": 1440, "style": "layout17", "height": 354, "hero": true, "fill": true, "children": [
+      {"width": 610, "style": "layout18", "height": 184, "children": [
+        {"width": 610, "style": "layout19", "height": 100, "fill": true, "children": [
+          {"width": 610, "style": "type20", "text": "Bazaar documentation", "tag": "h1", "fill": true},
+          {"width": 610, "style": "type21", "text": "Set up your store, manage orders, or build a custom storefront.", "fill": true}
+        ]},
+        {"width": 556, "href": "/search-suggestions", "style": "layout22", "height": 56, "children": [
+          {"width": 227, "style": "layout23", "height": 22, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "magnifying-glass-19-19-616572.svg", "height": 19, "fill": true}
+            ]},
+            {"width": 196, "style": "type24", "text": "Search the documentation", "compact": true}
+          ]},
+          {"width": 38, "style": "layout25", "height": 26, "children": [
+            {"width": 24, "style": "type26", "text": "⌘ K", "compact": true}
+          ]}
+        ]}
+      ]},
+      {"width": 541, "style": "layout27", "height": 324, "art": true, "children": [
+        {"width": 541, "image": "shopfront-and-parcels-541-324-294575.svg", "height": 324, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout28", "children": [], "height": 1, "fill": true},
+    {"width": 1440, "style": "layout29", "height": 734, "fill": true, "children": [
+      {"width": 1160, "style": "layout30", "height": 277, "fill": true, "children": [
+        {"width": 1160, "style": "layout31", "height": 38, "fill": true, "children": [
+          {"width": 150, "style": "type32", "text": "Store guides", "tag": "h2", "compact": true},
+          {"width": 91, "href": "/store", "style": "layout33", "height": 38, "children": [
+            {"width": 69, "style": "type34", "text": "All guides", "compact": true},
+            {"width": 15, "style": "layout5", "height": 15, "children": [
+              {"width": 15, "image": "arrow-right-15-15-2555cd.svg", "height": 15, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout35", "height": 217, "fill": true, "children": [
+          {"width": 372, "style": "layout36", "height": 217, "children": [
+            {"width": 324, "style": "layout23", "height": 36, "fill": true, "children": [
+              {"width": 36, "style": "layout37", "height": 36, "children": [
+                {"width": 19, "style": "layout5", "height": 19, "children": [
+                  {"width": 19, "image": "building-storefront-19-19-2555cd.svg", "height": 19, "fill": true}
+                ]}
+              ]},
+              {"width": 126, "style": "type38", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 324, "style": "layout1", "height": 131, "fill": true, "children": [
+              {"width": 324, "href": "/create-a-business", "style": "layout31", "height": 43, "fill": true, "children": [
+                {"width": 124, "style": "type39", "text": "Create a business", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 324, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 324, "href": "/join-a-business", "style": "layout31", "height": 43, "fill": true, "children": [
+                {"width": 107, "style": "type39", "text": "Join a business", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 324, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 324, "href": "/add-your-store-logo", "style": "layout31", "height": 43, "fill": true, "children": [
+                {"width": 136, "style": "type39", "text": "Add your store logo", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]}
+            ]}
+          ]},
+          {"width": 372, "style": "layout36", "height": 217, "children": [
+            {"width": 324, "style": "layout23", "height": 36, "fill": true, "children": [
+              {"width": 36, "style": "layout37", "height": 36, "children": [
+                {"width": 19, "style": "layout5", "height": 19, "children": [
+                  {"width": 19, "image": "archive-box-19-19-2555cd.svg", "height": 19, "fill": true}
+                ]}
+              ]},
+              {"width": 172, "style": "type38", "text": "Products & inventory", "compact": true}
+            ]},
+            {"width": 324, "style": "layout1", "height": 131, "fill": true, "children": [
+              {"width": 324, "href": "/add-a-product", "style": "layout31", "height": 43, "fill": true, "children": [
+                {"width": 99, "style": "type39", "text": "Add a product", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 324, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 324, "href": "/update-stock-levels", "style": "layout31", "height": 43, "fill": true, "children": [
+                {"width": 136, "style": "type39", "text": "Update stock levels", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 324, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 324, "href": "/set-member-prices", "style": "layout31", "height": 43, "fill": true, "children": [
+                {"width": 131, "style": "type39", "text": "Set member prices", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]}
+            ]}
+          ]},
+          {"width": 372, "style": "layout36", "height": 217, "children": [
+            {"width": 324, "style": "layout23", "height": 36, "fill": true, "children": [
+              {"width": 36, "style": "layout37", "height": 36, "children": [
+                {"width": 19, "style": "layout5", "height": 19, "children": [
+                  {"width": 19, "image": "shopping-bag-19-19-2555cd.svg", "height": 19, "fill": true}
+                ]}
+              ]},
+              {"width": 159, "style": "type38", "text": "Orders & payments", "compact": true}
+            ]},
+            {"width": 324, "style": "layout1", "height": 131, "fill": true, "children": [
+              {"width": 324, "href": "/verify-a-duitnow-qr-payment", "style": "layout31", "height": 43, "fill": true, "children": [
+                {"width": 205, "style": "type39", "text": "Verify a DuitNow QR payment", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 324, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 324, "href": "/download-an-invoice", "style": "layout31", "height": 43, "fill": true, "children": [
+                {"width": 143, "style": "type39", "text": "Download an invoice", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 324, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 324, "href": "/ship-an-order", "style": "layout31", "height": 43, "fill": true, "children": [
+                {"width": 93, "style": "type39", "text": "Ship an order", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 1160, "href": "/assistant", "style": "layout40", "height": 89, "fill": true, "children": [
+        {"width": 40, "style": "layout41", "height": 40, "children": [
+          {"width": 24, "style": "layout5", "height": 24, "children": [
+            {"width": 24, "image": "sparkles-24-24-2555cd.svg", "height": 24, "fill": true}
+          ]}
+        ]},
+        {"width": 1022, "style": "layout42", "height": 51, "children": [
+          {"width": 1022, "style": "type43", "text": "Bazaar Assistant", "fill": true},
+          {"width": 1022, "style": "type44", "text": "Ask about sales, check stock and review changes in Admin. Explore all 14 guides with sample questions.", "fill": true}
+        ]},
+        {"width": 20, "style": "layout5", "height": 20, "children": [
+          {"width": 20, "image": "arrow-right-20-20-2555cd.svg", "height": 20, "fill": true}
+        ]}
+      ]},
+      {"width": 1160, "style": "layout30", "height": 172, "fill": true, "children": [
+        {"width": 186, "style": "type32", "text": "Developer tools", "tag": "h2", "compact": true},
+        {"width": 1160, "style": "layout45", "height": 116, "fill": true, "children": [
+          {"width": 568, "href": "/api", "style": "layout46", "height": 116, "children": [
+            {"width": 518, "style": "layout31", "height": 29, "children": [
+              {"width": 154, "style": "layout23", "height": 26, "children": [
+                {"width": 23, "style": "layout5", "height": 23, "children": [
+                  {"width": 23, "image": "code-23-23-2555cd.svg", "height": 23, "fill": true}
+                ]},
+                {"width": 119, "style": "type47", "text": "API reference", "compact": true}
+              ]},
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "arrow-right-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 518, "style": "type48", "text": "Browse 545 API operations and 87 webhook topics."}
+          ]},
+          {"width": 568, "href": "/mcp", "style": "layout46", "height": 116, "children": [
+            {"width": 518, "style": "layout31", "height": 29, "children": [
+              {"width": 143, "style": "layout23", "height": 26, "children": [
+                {"width": 23, "style": "layout5", "height": 23, "children": [
+                  {"width": 23, "image": "sparkles-23-23-2555cd.svg", "height": 23, "fill": true}
+                ]},
+                {"width": 108, "style": "type47", "text": "Bazaar MCP", "compact": true}
+              ]},
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "arrow-right-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 518, "style": "type48", "text": "Connect an assistant and explore all five MCP tools."}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-13-50", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-13-316", "style": "layout0", "height": 1841, "children": [
+    {"width": 390, "id": "mobile-13-317", "style": "layout1", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+        {"width": 154, "style": "layout3", "height": 32, "children": [
+          {"width": 154, "style": "layout54", "height": 32, "fill": true, "children": [
+            {"width": 28, "style": "layout5", "height": 28, "children": [
+              {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+            ]},
+            {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+            {"width": 7, "style": "type56", "text": "/", "compact": true},
+            {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+          ]}
+        ]},
+        {"width": 40, "style": "layout58", "height": 42, "children": [
+          {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "fill": true, "children": [
+            {"width": 21, "style": "layout5", "height": 21, "children": [
+              {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+    ]},
+    {"width": 390, "style": "layout59", "height": 416, "fill": true, "children": [
+      {"width": 350, "style": "layout30", "height": 170, "fill": true, "children": [
+        {"width": 350, "style": "layout60", "height": 98, "fill": true, "children": [
+          {"width": 350, "style": "type61", "text": "Bazaar documentation", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type62", "text": "Set up your store, manage orders, or build a custom storefront.", "fill": true}
+        ]},
+        {"width": 350, "href": "/search-suggestions", "style": "layout22", "height": 50, "fill": true, "children": [
+          {"width": 227, "style": "layout23", "height": 22, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "magnifying-glass-19-19-616572.svg", "height": 19, "fill": true}
+            ]},
+            {"width": 196, "style": "type24", "text": "Search the documentation", "compact": true}
+          ]}
+        ]}
+      ]},
+      {"width": 326, "style": "layout27", "height": 196, "art": true, "children": [
+        {"width": 326, "image": "shopfront-and-parcels-326-196-294575.svg", "height": 196, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout28", "children": [], "height": 1, "fill": true},
+    {"width": 390, "style": "layout63", "height": 1284, "fill": true, "children": [
+      {"width": 350, "style": "layout64", "height": 721, "fill": true, "children": [
+        {"width": 350, "style": "layout31", "height": 36, "fill": true, "children": [
+          {"width": 132, "style": "type65", "text": "Store guides", "tag": "h2", "compact": true},
+          {"width": 86, "href": "/store", "style": "layout33", "height": 36, "children": [
+            {"width": 64, "style": "type66", "text": "All guides", "compact": true},
+            {"width": 15, "style": "layout5", "height": 15, "children": [
+              {"width": 15, "image": "arrow-right-15-15-2555cd.svg", "height": 15, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout67", "height": 667, "fill": true, "children": [
+          {"width": 350, "style": "layout68", "height": 213, "fill": true, "children": [
+            {"width": 310, "style": "layout23", "height": 36, "fill": true, "children": [
+              {"width": 36, "style": "layout37", "height": 36, "children": [
+                {"width": 19, "style": "layout5", "height": 19, "children": [
+                  {"width": 19, "image": "building-storefront-19-19-2555cd.svg", "height": 19, "fill": true}
+                ]}
+              ]},
+              {"width": 126, "style": "type38", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 310, "style": "layout1", "height": 134, "fill": true, "children": [
+              {"width": 310, "href": "/create-a-business", "style": "layout31", "height": 44, "fill": true, "children": [
+                {"width": 124, "style": "type39", "text": "Create a business", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 310, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 310, "href": "/join-a-business", "style": "layout31", "height": 44, "fill": true, "children": [
+                {"width": 107, "style": "type39", "text": "Join a business", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 310, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 310, "href": "/add-your-store-logo", "style": "layout31", "height": 44, "fill": true, "children": [
+                {"width": 136, "style": "type39", "text": "Add your store logo", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]}
+            ]}
+          ]},
+          {"width": 350, "style": "layout68", "height": 213, "fill": true, "children": [
+            {"width": 310, "style": "layout23", "height": 36, "fill": true, "children": [
+              {"width": 36, "style": "layout37", "height": 36, "children": [
+                {"width": 19, "style": "layout5", "height": 19, "children": [
+                  {"width": 19, "image": "archive-box-19-19-2555cd.svg", "height": 19, "fill": true}
+                ]}
+              ]},
+              {"width": 172, "style": "type38", "text": "Products & inventory", "compact": true}
+            ]},
+            {"width": 310, "style": "layout1", "height": 134, "fill": true, "children": [
+              {"width": 310, "href": "/add-a-product", "style": "layout31", "height": 44, "fill": true, "children": [
+                {"width": 99, "style": "type39", "text": "Add a product", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 310, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 310, "href": "/update-stock-levels", "style": "layout31", "height": 44, "fill": true, "children": [
+                {"width": 136, "style": "type39", "text": "Update stock levels", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 310, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 310, "href": "/set-member-prices", "style": "layout31", "height": 44, "fill": true, "children": [
+                {"width": 131, "style": "type39", "text": "Set member prices", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]}
+            ]}
+          ]},
+          {"width": 350, "style": "layout68", "height": 213, "fill": true, "children": [
+            {"width": 310, "style": "layout23", "height": 36, "fill": true, "children": [
+              {"width": 36, "style": "layout37", "height": 36, "children": [
+                {"width": 19, "style": "layout5", "height": 19, "children": [
+                  {"width": 19, "image": "shopping-bag-19-19-2555cd.svg", "height": 19, "fill": true}
+                ]}
+              ]},
+              {"width": 159, "style": "type38", "text": "Orders & payments", "compact": true}
+            ]},
+            {"width": 310, "style": "layout1", "height": 134, "fill": true, "children": [
+              {"width": 310, "href": "/verify-a-duitnow-qr-payment", "style": "layout31", "height": 44, "fill": true, "children": [
+                {"width": 205, "style": "type39", "text": "Verify a DuitNow QR payment", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 310, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 310, "href": "/download-an-invoice", "style": "layout31", "height": 44, "fill": true, "children": [
+                {"width": 143, "style": "type39", "text": "Download an invoice", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]},
+              {"width": 310, "style": "layout16", "children": [], "height": 1, "fill": true},
+              {"width": 310, "href": "/ship-an-order", "style": "layout31", "height": 44, "fill": true, "children": [
+                {"width": 93, "style": "type39", "text": "Ship an order", "compact": true},
+                {"width": 16, "style": "layout5", "height": 16, "children": [
+                  {"width": 16, "image": "chevron-right-mini-16-16-717580.svg", "height": 16, "fill": true}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 350, "href": "/assistant", "style": "layout69", "height": 96, "fill": true, "children": [
+        {"width": 34, "style": "layout41", "height": 34, "children": [
+          {"width": 21, "style": "layout5", "height": 21, "children": [
+            {"width": 21, "image": "sparkles-21-21-2555cd.svg", "height": 21, "fill": true}
+          ]}
+        ]},
+        {"width": 244, "style": "layout42", "height": 68, "children": [
+          {"width": 244, "style": "type70", "text": "Bazaar Assistant", "fill": true},
+          {"width": 244, "style": "type71", "text": "Ask about sales, check stock and review changes in Admin.", "fill": true}
+        ]},
+        {"width": 20, "style": "layout5", "height": 20, "children": [
+          {"width": 20, "image": "arrow-right-20-20-2555cd.svg", "height": 20, "fill": true}
+        ]}
+      ]},
+      {"width": 350, "style": "layout64", "height": 327, "fill": true, "children": [
+        {"width": 163, "style": "type65", "text": "Developer tools", "tag": "h2", "compact": true},
+        {"width": 350, "style": "layout67", "height": 278, "fill": true, "children": [
+          {"width": 350, "href": "/api", "style": "layout72", "height": 132, "fill": true, "children": [
+            {"width": 308, "style": "layout31", "height": 29, "children": [
+              {"width": 154, "style": "layout23", "height": 26, "children": [
+                {"width": 23, "style": "layout5", "height": 23, "children": [
+                  {"width": 23, "image": "code-23-23-2555cd.svg", "height": 23, "fill": true}
+                ]},
+                {"width": 119, "style": "type47", "text": "API reference", "compact": true}
+              ]},
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "arrow-right-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 308, "style": "type48", "text": "Browse 545 API operations and 87 webhook topics."}
+          ]},
+          {"width": 350, "href": "/mcp", "style": "layout72", "height": 132, "fill": true, "children": [
+            {"width": 308, "style": "layout31", "height": 29, "children": [
+              {"width": 143, "style": "layout23", "height": 26, "children": [
+                {"width": 23, "style": "layout5", "height": 23, "children": [
+                  {"width": 23, "image": "sparkles-23-23-2555cd.svg", "height": 23, "fill": true}
+                ]},
+                {"width": 108, "style": "type47", "text": "Bazaar MCP", "compact": true}
+              ]},
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "arrow-right-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 308, "style": "type48", "text": "Connect an assistant and explore all five MCP tools."}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-13-317", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

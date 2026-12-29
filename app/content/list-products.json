@@ -1,0 +1,488 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-15-3394", "style": "layout0", "height": 1865, "children": [
+    {"width": 1440, "id": "desktop-15-3395", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 83, "href": "/store", "style": "layout5", "height": 72, "children": [
+                {"width": 83, "style": "type12", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 89, "href": "/api", "style": "layout10", "height": 72, "children": [
+                {"width": 89, "style": "type11", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout79", "height": 1707, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 601, "children": [
+        {"width": 248, "style": "layout80", "height": 601, "children": [
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "building-storefront-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 100, "style": "type83", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/create-a-business", "style": "layout85", "height": 36, "children": [
+                {"width": 116, "style": "type86", "text": "Create a business", "compact": true}
+              ]},
+              {"width": 242, "href": "/join-a-business", "style": "layout85", "height": 36, "children": [
+                {"width": 100, "style": "type86", "text": "Join a business", "compact": true}
+              ]},
+              {"width": 242, "href": "/add-your-store-logo", "style": "layout85", "height": 36, "children": [
+                {"width": 128, "style": "type86", "text": "Add your store logo", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "archive-box-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 136, "style": "type83", "text": "Products & inventory", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/add-a-product", "style": "layout85", "height": 36, "children": [
+                {"width": 93, "style": "type86", "text": "Add a product", "compact": true}
+              ]},
+              {"width": 242, "href": "/update-stock-levels", "style": "layout85", "height": 36, "children": [
+                {"width": 128, "style": "type86", "text": "Update stock levels", "compact": true}
+              ]},
+              {"width": 242, "href": "/set-member-prices", "style": "layout85", "height": 36, "children": [
+                {"width": 123, "style": "type86", "text": "Set member prices", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "shopping-bag-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 125, "style": "type83", "text": "Orders & payments", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/verify-a-duitnow-qr-payment", "style": "layout85", "height": 36, "children": [
+                {"width": 133, "style": "type86", "text": "Verify a QR payment", "compact": true}
+              ]},
+              {"width": 242, "href": "/download-an-invoice", "style": "layout85", "height": 36, "children": [
+                {"width": 134, "style": "type86", "text": "Download an invoice", "compact": true}
+              ]},
+              {"width": 242, "href": "/ship-an-order", "style": "layout85", "height": 36, "children": [
+                {"width": 87, "style": "type86", "text": "Ship an order", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 103, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "code-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 102, "style": "type83", "text": "Developer tools", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 73, "fill": true, "children": [
+              {"width": 242, "href": "/api", "style": "layout87", "height": 36, "children": [
+                {"width": 89, "style": "type88", "text": "API reference", "compact": true}
+              ]},
+              {"width": 242, "href": "/mcp", "style": "layout85", "height": 36, "children": [
+                {"width": 80, "style": "type86", "text": "Bazaar MCP", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 684, "style": "layout89", "height": 1599, "children": [
+        {"width": 684, "style": "layout90", "height": 183, "fill": true, "children": [
+          {"width": 684, "style": "layout91", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-717580.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 89, "href": "/api", "style": "type93", "text": "API reference", "compact": true}
+          ]},
+          {"width": 684, "style": "layout19", "height": 139, "fill": true, "children": [
+            {"width": 684, "style": "type94", "text": "List products", "tag": "h1", "fill": true},
+            {"width": 185, "style": "layout146", "height": 38, "children": [
+              {"width": 24, "style": "type147", "text": "GET", "compact": true},
+              {"width": 127, "style": "type148", "text": "/store/products", "compact": true}
+            ]},
+            {"width": 684, "style": "type95", "text": "List products from the sales channel linked to your storefront key.", "fill": true}
+          ]}
+        ]},
+        {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 684, "id": "desktop-15-3507", "style": "layout19", "height": 97, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 684, "style": "type99", "text": "Authentication", "tag": "h2", "fill": true}
+          ]},
+          {"width": 684, "style": "type100", "text": "In Settings → Developer → Publishable API Keys, create a key and link the online channel. Send the key in the x-publishable-api-key header on Store API requests.", "fill": true}
+        ]},
+        {"width": 684, "id": "desktop-15-3511", "style": "layout19", "height": 293, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 684, "style": "type99", "text": "Query parameters", "tag": "h2", "fill": true}
+          ]},
+          {"width": 684, "style": "type100", "text": "Use fields to select product properties. Set limit to the page size and offset to the number of products to skip.", "runs": [{"style": "type100", "text": "Use "}, {"style": "type113", "text": "fields"}, {"style": "type100", "text": " to select product properties. Set "}, {"style": "type113", "text": "limit"}, {"style": "type100", "text": " to the page size and "}, {"style": "type113", "text": "offset"}, {"style": "type100", "text": " to the number of products to skip."}], "fill": true},
+          {"width": 684, "style": "layout138", "height": 184, "fill": true, "children": [
+            {"width": 684, "style": "layout139", "height": 46, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "code-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 98, "style": "type140", "text": "Example query", "compact": true}
+            ]},
+            {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 270, "style": "type142", "text": "fields"},
+              {"width": 372, "style": "type143", "text": "id,title", "align": "right"}
+            ]},
+            {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 270, "style": "type142", "text": "limit"},
+              {"width": 372, "style": "type143", "text": "1", "align": "right"}
+            ]},
+            {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 270, "style": "type142", "text": "offset"},
+              {"width": 372, "style": "type143", "text": "0", "align": "right"}
+            ]}
+          ]}
+        ]},
+        {"width": 684, "id": "desktop-15-3537", "style": "layout19", "height": 279, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 684, "style": "type99", "text": "Example request", "tag": "h2", "fill": true}
+          ]},
+          {"width": 684, "style": "type100", "text": "Set BAZAAR_URL to your store’s API origin and BAZAAR_KEY to its publishable key. This example requests one product.", "fill": true},
+          {"width": 684, "style": "layout149", "height": 170, "fill": true, "children": [
+            {"width": 684, "style": "layout150", "height": 40, "fill": true, "children": [
+              {"width": 15, "style": "layout5", "height": 15, "children": [
+                {"width": 15, "image": "command-line-15-15-a8b6d0.svg", "height": 15, "fill": true}
+              ]},
+              {"width": 29, "style": "type151", "text": "cURL", "compact": true}
+            ]},
+            {"width": 684, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout153", "height": 129, "fill": true, "children": [
+              {"width": 652, "style": "type154", "text": "curl -G \"$BAZAAR_URL/store/products\" \\", "fill": true},
+              {"width": 652, "style": "type155", "text": "  -H \"x-publishable-api-key: $BAZAAR_KEY\" \\", "fill": true},
+              {"width": 652, "style": "type156", "text": "  -d \"fields=id,title\" \\", "fill": true},
+              {"width": 652, "style": "type156", "text": "  -d \"limit=1\" -d \"offset=0\"", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 684, "id": "desktop-15-3554", "style": "layout19", "height": 351, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 684, "style": "type99", "text": "Response", "tag": "h2", "fill": true}
+          ]},
+          {"width": 684, "style": "type100", "text": "The response includes the matching products and a total count. Increase the offset by the page size to fetch the next page.", "fill": true},
+          {"width": 684, "style": "layout149", "height": 242, "fill": true, "children": [
+            {"width": 684, "style": "layout150", "height": 40, "fill": true, "children": [
+              {"width": 15, "style": "layout5", "height": 15, "children": [
+                {"width": 15, "image": "command-line-15-15-a8b6d0.svg", "height": 15, "fill": true}
+              ]},
+              {"width": 123, "style": "type151", "text": "200 OK   /   JSON", "compact": true}
+            ]},
+            {"width": 684, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 684, "style": "layout153", "height": 201, "fill": true, "children": [
+              {"width": 652, "style": "type156", "text": "{", "fill": true},
+              {"width": 652, "style": "type154", "text": "  \"products\": [", "fill": true},
+              {"width": 652, "style": "type155", "text": "    { \"id\": \"prod_01\",", "fill": true},
+              {"width": 652, "style": "type155", "text": "      \"title\": \"Iris bag\" }", "fill": true},
+              {"width": 652, "style": "type156", "text": "  ],", "fill": true},
+              {"width": 652, "style": "type154", "text": "  \"count\": 12, \"offset\": 0, \"limit\": 1", "fill": true},
+              {"width": 652, "style": "type156", "text": "}", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 684, "style": "layout144", "height": 109, "fill": true, "children": [
+          {"width": 20, "style": "layout5", "height": 22, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 616, "style": "layout115", "height": 71, "children": [
+            {"width": 616, "style": "type145", "text": "No products returned?", "fill": true},
+            {"width": 616, "style": "type117", "text": "Check that the product is published and belongs to a sales channel linked to the publishable key.", "fill": true}
+          ]}
+        ]},
+        {"width": 684, "style": "layout90", "height": 62, "fill": true, "children": [
+          {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 684, "style": "layout118", "height": 41, "fill": true, "children": [
+            {"width": 294, "href": "/ship-an-order", "style": "layout91", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 270, "style": "layout119", "height": 41, "children": [
+                {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+                {"width": 270, "style": "type121", "text": "Ship an order", "fill": true}
+              ]}
+            ]},
+            {"width": 294, "href": "/connect-bazaar-mcp", "style": "layout91", "height": 41, "children": [
+              {"width": 270, "style": "layout122", "height": 41, "children": [
+                {"width": 27, "style": "type120", "text": "Next", "compact": true},
+                {"width": 270, "style": "type121", "text": "Connect Bazaar MCP", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 188, "children": [
+        {"width": 236, "style": "layout91", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 84, "style": "type124", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 148, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-15-3507", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type126", "text": "Authentication"}
+          ]},
+          {"width": 236, "href": "#desktop-15-3511", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type127", "text": "Query parameters"}
+          ]},
+          {"width": 236, "href": "#desktop-15-3537", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type127", "text": "Example request"}
+          ]},
+          {"width": 236, "href": "#desktop-15-3554", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type127", "text": "Response"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-15-3395", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-15-3630", "style": "layout0", "height": 1865, "children": [
+    {"width": 390, "id": "mobile-15-3631", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout128", "height": 1725, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 1655, "fill": true, "children": [
+        {"width": 350, "style": "layout123", "height": 193, "fill": true, "children": [
+          {"width": 350, "style": "layout91", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-717580.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 89, "href": "/api", "style": "type93", "text": "API reference", "compact": true}
+          ]},
+          {"width": 350, "style": "layout19", "height": 153, "fill": true, "children": [
+            {"width": 350, "style": "type129", "text": "List products", "tag": "h1", "fill": true},
+            {"width": 185, "style": "layout146", "height": 38, "children": [
+              {"width": 24, "style": "type147", "text": "GET", "compact": true},
+              {"width": 127, "style": "type148", "text": "/store/products", "compact": true}
+            ]},
+            {"width": 350, "style": "type130", "text": "List products from the sales channel linked to your storefront key.", "fill": true}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout19", "height": 144, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 350, "style": "type131", "text": "Authentication", "fill": true}
+          ]},
+          {"width": 350, "style": "type132", "text": "In Settings → Developer → Publishable API Keys, create a key and link the online channel. Send the key in the x-publishable-api-key header on Store API requests.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout19", "height": 314, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 350, "style": "type131", "text": "Query parameters", "fill": true}
+          ]},
+          {"width": 350, "style": "type132", "text": "Use fields to select product properties. Set limit to the page size and offset to the number of products to skip.", "runs": [{"style": "type132", "text": "Use "}, {"style": "type136", "text": "fields"}, {"style": "type132", "text": " to select product properties. Set "}, {"style": "type136", "text": "limit"}, {"style": "type132", "text": " to the page size and "}, {"style": "type136", "text": "offset"}, {"style": "type132", "text": " to the number of products to skip."}], "fill": true},
+          {"width": 350, "style": "layout138", "height": 184, "fill": true, "children": [
+            {"width": 350, "style": "layout139", "height": 46, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "code-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 98, "style": "type140", "text": "Example query", "compact": true}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 129, "style": "type142", "text": "fields"},
+              {"width": 179, "style": "type143", "text": "id,title", "align": "right"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 129, "style": "type142", "text": "limit"},
+              {"width": 179, "style": "type143", "text": "1", "align": "right"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout141", "height": 45, "fill": true, "children": [
+              {"width": 129, "style": "type142", "text": "offset"},
+              {"width": 179, "style": "type143", "text": "0", "align": "right"}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout19", "height": 284, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 350, "style": "type131", "text": "Example request", "fill": true}
+          ]},
+          {"width": 350, "style": "type132", "text": "Set BAZAAR_URL to your store’s API origin and BAZAAR_KEY to its publishable key. This example requests one product.", "fill": true},
+          {"width": 350, "style": "layout149", "height": 154, "fill": true, "children": [
+            {"width": 350, "style": "layout150", "height": 40, "fill": true, "children": [
+              {"width": 15, "style": "layout5", "height": 15, "children": [
+                {"width": 15, "image": "command-line-15-15-a8b6d0.svg", "height": 15, "fill": true}
+              ]},
+              {"width": 29, "style": "type151", "text": "cURL", "compact": true}
+            ]},
+            {"width": 350, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout153", "height": 113, "fill": true, "children": [
+              {"width": 318, "style": "type157", "text": "curl -G \"$BAZAAR_URL/store/products\" \\", "fill": true},
+              {"width": 318, "style": "type158", "text": "  -H \"x-publishable-api-key: $BAZAAR_KEY\" \\", "fill": true},
+              {"width": 318, "style": "type159", "text": "  -d \"fields=id,title\" \\", "fill": true},
+              {"width": 318, "style": "type159", "text": "  -d \"limit=1\" -d \"offset=0\"", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout19", "height": 344, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 350, "style": "type131", "text": "Response", "fill": true}
+          ]},
+          {"width": 350, "style": "type132", "text": "The response includes the matching products and a total count. Increase the offset by the page size to fetch the next page.", "fill": true},
+          {"width": 350, "style": "layout149", "height": 214, "fill": true, "children": [
+            {"width": 350, "style": "layout150", "height": 40, "fill": true, "children": [
+              {"width": 15, "style": "layout5", "height": 15, "children": [
+                {"width": 15, "image": "command-line-15-15-a8b6d0.svg", "height": 15, "fill": true}
+              ]},
+              {"width": 123, "style": "type151", "text": "200 OK   /   JSON", "compact": true}
+            ]},
+            {"width": 350, "style": "layout152", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout153", "height": 173, "fill": true, "children": [
+              {"width": 318, "style": "type159", "text": "{", "fill": true},
+              {"width": 318, "style": "type157", "text": "  \"products\": [", "fill": true},
+              {"width": 318, "style": "type158", "text": "    { \"id\": \"prod_01\",", "fill": true},
+              {"width": 318, "style": "type158", "text": "      \"title\": \"Iris bag\" }", "fill": true},
+              {"width": 318, "style": "type159", "text": "  ],", "fill": true},
+              {"width": 318, "style": "type157", "text": "  \"count\": 12, \"offset\": 0, \"limit\": 1", "fill": true},
+              {"width": 318, "style": "type159", "text": "}", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout144", "height": 131, "fill": true, "children": [
+          {"width": 20, "style": "layout5", "height": 22, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 282, "style": "layout115", "height": 93, "children": [
+            {"width": 282, "style": "type145", "text": "No products returned?", "fill": true},
+            {"width": 282, "style": "type117", "text": "Check that the product is published and belongs to a sales channel linked to the publishable key.", "fill": true}
+          ]}
+        ]},
+        {"width": 350, "style": "layout90", "height": 62, "fill": true, "children": [
+          {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 350, "style": "layout118", "height": 41, "fill": true, "children": [
+            {"width": 161, "href": "/ship-an-order", "style": "layout91", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 137, "style": "layout119", "height": 41, "children": [
+                {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+                {"width": 137, "style": "type137", "text": "Ship an order", "fill": true}
+              ]}
+            ]},
+            {"width": 161, "href": "/connect-bazaar-mcp", "style": "layout91", "height": 41, "children": [
+              {"width": 137, "style": "layout122", "height": 41, "children": [
+                {"width": 27, "style": "type120", "text": "Next", "compact": true},
+                {"width": 137, "style": "type137", "text": "Connect Bazaar MCP", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-15-3631", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

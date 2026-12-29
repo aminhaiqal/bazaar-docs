@@ -1,0 +1,216 @@
+{
+  "desktop": {"width": 620, "id": "desktop-16-2121", "style": "layout160", "height": 541, "children": [
+    {"width": 620, "style": "layout161", "height": 64, "fill": true, "children": [
+      {"width": 107, "href": "/search-suggestions", "style": "layout162", "height": 42, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "arrow-left-18-18-2555cd.svg", "height": 18, "fill": true}
+        ]},
+        {"width": 78, "style": "type179", "text": "Payments", "compact": true}
+      ]},
+      {"width": 40, "style": "layout5", "height": 40, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "x-mark-18-18-616572.svg", "height": 18, "fill": true}
+        ]}
+      ]}
+    ]},
+    {"width": 620, "style": "layout16", "children": [], "height": 1, "fill": true},
+    {"width": 620, "style": "layout164", "height": 474, "fill": true, "children": [
+      {"width": 600, "style": "layout171", "height": 444, "fill": true, "children": [
+        {"width": 600, "style": "layout172", "height": 30, "fill": true, "children": [
+          {"width": 113, "style": "type173", "text": "6 matching guides", "compact": true}
+        ]},
+        {"width": 600, "href": "/verify-a-duitnow-qr-payment", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "credit-card-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type175", "text": "Verify a DuitNow QR payment", "fill": true},
+            {"width": 116, "style": "type176", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/download-an-invoice", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "shopping-bag-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Download an invoice", "fill": true},
+            {"width": 116, "style": "type176", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/store-set-up-and-review-duitnow-qr", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "credit-card-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type175", "text": "Replace an unclear receipt", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/store-find-and-manage-orders", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "shopping-bag-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Recover a status link", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/store-design-invoices-and-receipts", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "shopping-bag-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Design invoices and receipts", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/store-process-returns-and-refunds", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "credit-card-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type175", "text": "Process returns and refunds", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 358, "id": "mobile-16-2380", "style": "layout160", "height": 541, "children": [
+    {"width": 358, "style": "layout161", "height": 64, "fill": true, "children": [
+      {"width": 107, "href": "/search-suggestions", "style": "layout162", "height": 42, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "arrow-left-18-18-2555cd.svg", "height": 18, "fill": true}
+        ]},
+        {"width": 78, "style": "type179", "text": "Payments", "compact": true}
+      ]},
+      {"width": 40, "style": "layout5", "height": 40, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "x-mark-18-18-616572.svg", "height": 18, "fill": true}
+        ]}
+      ]}
+    ]},
+    {"width": 358, "style": "layout16", "children": [], "height": 1, "fill": true},
+    {"width": 358, "style": "layout164", "height": 474, "fill": true, "children": [
+      {"width": 338, "style": "layout171", "height": 444, "fill": true, "children": [
+        {"width": 338, "style": "layout172", "height": 30, "fill": true, "children": [
+          {"width": 113, "style": "type173", "text": "6 matching guides", "compact": true}
+        ]},
+        {"width": 338, "href": "/verify-a-duitnow-qr-payment", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "credit-card-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type175", "text": "Verify a DuitNow QR payment", "fill": true},
+            {"width": 116, "style": "type176", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/download-an-invoice", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "shopping-bag-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Download an invoice", "fill": true},
+            {"width": 116, "style": "type176", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/store-set-up-and-review-duitnow-qr", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "credit-card-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type175", "text": "Replace an unclear receipt", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/store-find-and-manage-orders", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "shopping-bag-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Recover a status link", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/store-design-invoices-and-receipts", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "shopping-bag-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Design invoices and receipts", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/store-process-returns-and-refunds", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "credit-card-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type175", "text": "Process returns and refunds", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

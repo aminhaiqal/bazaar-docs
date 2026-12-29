@@ -1,0 +1,244 @@
+{
+  "desktop": {"width": 620, "id": "desktop-16-2164", "style": "layout160", "height": 610, "children": [
+    {"width": 620, "style": "layout161", "height": 64, "fill": true, "children": [
+      {"width": 100, "href": "/search-suggestions", "style": "layout162", "height": 42, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "arrow-left-18-18-2555cd.svg", "height": 18, "fill": true}
+        ]},
+        {"width": 71, "style": "type179", "text": "Products", "compact": true}
+      ]},
+      {"width": 40, "style": "layout5", "height": 40, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "x-mark-18-18-616572.svg", "height": 18, "fill": true}
+        ]}
+      ]}
+    ]},
+    {"width": 620, "style": "layout16", "children": [], "height": 1, "fill": true},
+    {"width": 620, "style": "layout164", "height": 543, "fill": true, "children": [
+      {"width": 600, "style": "layout171", "height": 513, "fill": true, "children": [
+        {"width": 600, "style": "layout172", "height": 30, "fill": true, "children": [
+          {"width": 112, "style": "type173", "text": "7 matching guides", "compact": true}
+        ]},
+        {"width": 600, "href": "/add-a-product", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type175", "text": "Add a product", "fill": true},
+            {"width": 126, "style": "type176", "text": "Products & inventory", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/update-stock-levels", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Update stock levels", "fill": true},
+            {"width": 126, "style": "type176", "text": "Products & inventory", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/set-member-prices", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Set member prices", "fill": true},
+            {"width": 126, "style": "type176", "text": "Products & inventory", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/list-products", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "code-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "List products", "fill": true},
+            {"width": 95, "style": "type176", "text": "Developer tools", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/store-organize-categories-and-collections", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type175", "text": "Types, tags and collections", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/store-arrange-images-and-product-details", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type175", "text": "Photos and focal points", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/store-import-export-and-print-a-catalog", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "code-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Import and export a catalog", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 358, "style": "layout160", "height": 610, "children": [
+    {"width": 358, "style": "layout161", "height": 64, "fill": true, "children": [
+      {"width": 100, "href": "/search-suggestions", "style": "layout162", "height": 42, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "arrow-left-18-18-2555cd.svg", "height": 18, "fill": true}
+        ]},
+        {"width": 71, "style": "type179", "text": "Products", "compact": true}
+      ]},
+      {"width": 40, "style": "layout5", "height": 40, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "x-mark-18-18-616572.svg", "height": 18, "fill": true}
+        ]}
+      ]}
+    ]},
+    {"width": 358, "style": "layout16", "children": [], "height": 1, "fill": true},
+    {"width": 358, "style": "layout164", "height": 543, "fill": true, "children": [
+      {"width": 338, "style": "layout171", "height": 513, "fill": true, "children": [
+        {"width": 338, "style": "layout172", "height": 30, "fill": true, "children": [
+          {"width": 112, "style": "type173", "text": "7 matching guides", "compact": true}
+        ]},
+        {"width": 338, "href": "/add-a-product", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type175", "text": "Add a product", "fill": true},
+            {"width": 126, "style": "type176", "text": "Products & inventory", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/update-stock-levels", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Update stock levels", "fill": true},
+            {"width": 126, "style": "type176", "text": "Products & inventory", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/set-member-prices", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Set member prices", "fill": true},
+            {"width": 126, "style": "type176", "text": "Products & inventory", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/list-products", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "code-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "List products", "fill": true},
+            {"width": 95, "style": "type176", "text": "Developer tools", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/store-organize-categories-and-collections", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type175", "text": "Types, tags and collections", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/store-arrange-images-and-product-details", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type175", "text": "Photos and focal points", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/store-import-export-and-print-a-catalog", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "code-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Import and export a catalog", "fill": true},
+            {"width": 76, "style": "type176", "text": "Store guides", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

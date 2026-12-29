@@ -1,0 +1,178 @@
+{
+  "desktop": {"width": 620, "id": "desktop-16-2054", "style": "layout160", "height": 470, "children": [
+    {"width": 620, "style": "layout161", "height": 64, "fill": true, "children": [
+      {"width": 126, "style": "layout162", "height": 42, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "magnifying-glass-18-18-616572.svg", "height": 18, "fill": true}
+        ]},
+        {"width": 97, "style": "type163", "text": "Search docs", "compact": true}
+      ]},
+      {"width": 40, "style": "layout5", "height": 40, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "x-mark-18-18-616572.svg", "height": 18, "fill": true}
+        ]}
+      ]}
+    ]},
+    {"width": 620, "style": "layout16", "children": [], "height": 1, "fill": true},
+    {"width": 620, "style": "layout164", "height": 403, "fill": true, "children": [
+      {"width": 600, "style": "layout165", "height": 64, "fill": true, "children": [
+        {"width": 125, "style": "type166", "text": "Suggested searches", "compact": true},
+        {"width": 580, "style": "layout91", "height": 34, "fill": true, "children": [
+          {"width": 91, "href": "/search-payments", "style": "layout167", "height": 34, "children": [
+            {"width": 65, "style": "type168", "text": "Payments", "compact": true}
+          ]},
+          {"width": 85, "href": "/search-products", "style": "layout167", "height": 34, "children": [
+            {"width": 59, "style": "type168", "text": "Products", "compact": true}
+          ]},
+          {"width": 65, "href": "/search-setup", "style": "layout167", "height": 34, "children": [
+            {"width": 39, "style": "type168", "text": "Setup", "compact": true}
+          ]}
+        ]}
+      ]},
+      {"width": 600, "href": "/assistant", "style": "layout169", "height": 44, "fill": true, "children": [
+        {"width": 17, "style": "layout5", "height": 17, "children": [
+          {"width": 17, "image": "sparkles-17-17-2555cd.svg", "height": 17, "fill": true}
+        ]},
+        {"width": 526, "style": "type170", "text": "Ask Bazaar · AI Assistant guides"},
+        {"width": 17, "style": "layout5", "height": 17, "children": [
+          {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+        ]}
+      ]},
+      {"width": 600, "style": "layout171", "height": 237, "fill": true, "children": [
+        {"width": 600, "style": "layout172", "height": 30, "fill": true, "children": [
+          {"width": 66, "style": "type173", "text": "Quick links", "compact": true}
+        ]},
+        {"width": 600, "href": "/verify-a-duitnow-qr-payment", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "credit-card-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type175", "text": "Verify a DuitNow QR payment", "fill": true},
+            {"width": 116, "style": "type176", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/add-a-product", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Add a product", "fill": true},
+            {"width": 126, "style": "type176", "text": "Products & inventory", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 600, "href": "/connect-bazaar-mcp", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "sparkles-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 508, "style": "layout119", "height": 42, "children": [
+            {"width": 508, "style": "type178", "text": "Connect Bazaar MCP", "fill": true},
+            {"width": 95, "style": "type176", "text": "Developer tools", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 358, "id": "mobile-16-2313", "style": "layout160", "height": 470, "children": [
+    {"width": 358, "style": "layout161", "height": 64, "fill": true, "children": [
+      {"width": 126, "style": "layout162", "height": 42, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "magnifying-glass-18-18-616572.svg", "height": 18, "fill": true}
+        ]},
+        {"width": 97, "style": "type163", "text": "Search docs", "compact": true}
+      ]},
+      {"width": 40, "style": "layout5", "height": 40, "children": [
+        {"width": 18, "style": "layout5", "height": 18, "children": [
+          {"width": 18, "image": "x-mark-18-18-616572.svg", "height": 18, "fill": true}
+        ]}
+      ]}
+    ]},
+    {"width": 358, "style": "layout16", "children": [], "height": 1, "fill": true},
+    {"width": 358, "style": "layout164", "height": 403, "fill": true, "children": [
+      {"width": 338, "style": "layout165", "height": 64, "fill": true, "children": [
+        {"width": 125, "style": "type166", "text": "Suggested searches", "compact": true},
+        {"width": 318, "style": "layout91", "height": 34, "fill": true, "children": [
+          {"width": 91, "href": "/search-payments", "style": "layout167", "height": 34, "children": [
+            {"width": 65, "style": "type168", "text": "Payments", "compact": true}
+          ]},
+          {"width": 85, "href": "/search-products", "style": "layout167", "height": 34, "children": [
+            {"width": 59, "style": "type168", "text": "Products", "compact": true}
+          ]},
+          {"width": 65, "href": "/search-setup", "style": "layout167", "height": 34, "children": [
+            {"width": 39, "style": "type168", "text": "Setup", "compact": true}
+          ]}
+        ]}
+      ]},
+      {"width": 338, "href": "/assistant", "style": "layout169", "height": 44, "fill": true, "children": [
+        {"width": 17, "style": "layout5", "height": 17, "children": [
+          {"width": 17, "image": "sparkles-17-17-2555cd.svg", "height": 17, "fill": true}
+        ]},
+        {"width": 264, "style": "type170", "text": "Ask Bazaar · AI Assistant guides"},
+        {"width": 17, "style": "layout5", "height": 17, "children": [
+          {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+        ]}
+      ]},
+      {"width": 338, "style": "layout171", "height": 237, "fill": true, "children": [
+        {"width": 338, "style": "layout172", "height": 30, "fill": true, "children": [
+          {"width": 66, "style": "type173", "text": "Quick links", "compact": true}
+        ]},
+        {"width": 338, "href": "/verify-a-duitnow-qr-payment", "style": "layout174", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "credit-card-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type175", "text": "Verify a DuitNow QR payment", "fill": true},
+            {"width": 116, "style": "type176", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/add-a-product", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "archive-box-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Add a product", "fill": true},
+            {"width": 126, "style": "type176", "text": "Products & inventory", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 338, "href": "/connect-bazaar-mcp", "style": "layout177", "height": 66, "fill": true, "children": [
+          {"width": 24, "style": "layout5", "height": 32, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "sparkles-18-18-616572.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 42, "children": [
+            {"width": 246, "style": "type178", "text": "Connect Bazaar MCP", "fill": true},
+            {"width": 95, "style": "type176", "text": "Developer tools", "compact": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

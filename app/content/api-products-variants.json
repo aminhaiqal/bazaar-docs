@@ -1,0 +1,1447 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-30-7086", "style": "layout0", "height": 4511, "children": [
+    {"width": 1440, "id": "desktop-30-7087", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 83, "href": "/store", "style": "layout5", "height": 72, "children": [
+                {"width": 83, "style": "type12", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 89, "href": "/api", "style": "layout10", "height": 72, "children": [
+                {"width": 89, "style": "type11", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout284", "height": 4353, "fill": true, "children": [
+      {"width": 235, "style": "layout119", "height": 1046, "children": [
+        {"width": 235, "href": "/api", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "code-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 88, "style": "type217", "text": "API reference", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-webhook-topics", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "link-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 105, "style": "type217", "text": "Webhook topics", "compact": true}
+        ]},
+        {"width": 235, "style": "layout287", "height": 39, "fill": true, "children": [
+          {"width": 61, "style": "type83", "text": "Store API", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-catalog-content", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 116, "style": "type288", "text": "Catalog & content", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-carts-checkout", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 111, "style": "type288", "text": "Carts & checkout", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-customer-accounts", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 126, "style": "type288", "text": "Customer accounts", "compact": true}
+        ]},
+        {"width": 235, "style": "layout287", "height": 39, "fill": true, "children": [
+          {"width": 170, "style": "type83", "text": "Authentication & payment", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-authentication", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 94, "style": "type288", "text": "Authentication", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-hosted-qr-payment", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 130, "style": "type288", "text": "Hosted QR payment", "compact": true}
+        ]},
+        {"width": 235, "style": "layout287", "height": 39, "fill": true, "children": [
+          {"width": 68, "style": "type83", "text": "Admin API", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-products-variants", "style": "layout286", "height": 35, "fill": true, "children": [
+          {"width": 124, "style": "type316", "text": "Products & variants", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-catalog-structure", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 112, "style": "type288", "text": "Catalog structure", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-pricing-promotions", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 133, "style": "type288", "text": "Pricing & promotions", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-inventory-channels", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 134, "style": "type288", "text": "Inventory & channels", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-customers-email", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 120, "style": "type288", "text": "Customers & email", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-orders-delivery", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 111, "style": "type288", "text": "Orders & delivery", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-drafts-order-edits", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 125, "style": "type288", "text": "Drafts & order edits", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-payments-retail-pos", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 143, "style": "type288", "text": "Payments & retail POS", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-returns", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 50, "style": "type288", "text": "Returns", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-claims", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 44, "style": "type288", "text": "Claims", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-exchanges", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 70, "style": "type288", "text": "Exchanges", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-shipping-fulfilment", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 132, "style": "type288", "text": "Shipping & fulfilment", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-regions-taxes", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 102, "style": "type288", "text": "Regions & taxes", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-storefront-media", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 121, "style": "type288", "text": "Storefront & media", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-access-audit", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 95, "style": "type288", "text": "Access & audit", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-connectors-webhooks", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 157, "style": "type288", "text": "Connectors & webhooks", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-admin-workspace", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 115, "style": "type288", "text": "Admin workspace", "compact": true}
+        ]},
+        {"width": 235, "href": "/api-search-workflows", "style": "layout285", "height": 35, "fill": true, "children": [
+          {"width": 127, "style": "type288", "text": "Search & workflows", "compact": true}
+        ]}
+      ]},
+      {"width": 779, "style": "layout89", "height": 4245, "children": [
+        {"width": 779, "style": "layout67", "height": 246, "fill": true, "children": [
+          {"width": 779, "style": "layout51", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type257", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 88, "href": "/api", "style": "type289", "text": "API reference", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 68, "style": "type257", "text": "Admin API", "compact": true}
+          ]},
+          {"width": 779, "style": "type258", "text": "Products & variants", "tag": "h1", "fill": true},
+          {"width": 779, "style": "type290", "text": "Manage product records, link variants to inventory items and work with imports and exports. Use the returned IDs for related resources.", "fill": true},
+          {"width": 779, "style": "layout291", "height": 74, "fill": true, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "information-circle-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]},
+            {"width": 719, "style": "type292", "text": "26 operations. Replace values in braces with real IDs or names. An asterisk marks a required field. Input hints and success codes are shown where documented."}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-33-11669", "style": "layout19", "height": 806, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Products", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "5", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 762, "fill": true, "children": [
+            {"width": 779, "style": "layout317", "height": 156, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "List Products", "fill": true},
+              {"width": 741, "style": "layout324", "height": 62, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 60, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields, offset, limit, order, price_list_id, q, status, sales_channel_id, title, handle, id, is_giftcard, type_id, category_id, created_at, updated_at, deleted_at, $and, $or, collection_id, variants, with_deleted, external_id, tag_id, option_id, option_value_id"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 199, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Create Product", "fill": true},
+              {"width": 741, "style": "layout324", "height": 105, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]},
+                {"width": 741, "style": "layout325", "height": 80, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "title*, subtitle, description, is_giftcard, discountable, images, thumbnail, handle, status, type_id, collection_id, categories, tags, options, variants, sales_channels, weight, length, height, width, hs_code, mid_code, origin_country, material, metadata, external_id, shipping_profile_id, additional_data"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 88, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout334", "height": 24, "children": [
+                  {"width": 44, "style": "type335", "text": "DELETE", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Delete a Product", "fill": true}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Get a Product", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 199, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Update a Product", "fill": true},
+              {"width": 741, "style": "layout324", "height": 105, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]},
+                {"width": 741, "style": "layout325", "height": 80, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "title, subtitle, description, is_giftcard, discountable, images, thumbnail, handle, status, type_id, collection_id, categories, tags, options, variants, sales_channels, weight, length, height, width, hs_code, mid_code, origin_country, material, metadata, external_id, additional_data"}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-33-11736", "style": "layout19", "height": 394, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Images & options", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "3", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 350, "fill": true, "children": [
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/images/{image_id}/variants/batch"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Manage Variants of Product Image", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "add, remove"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/options"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "List a Product's Options", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields, offset, limit, order, q, id, title, $and, $or, with_deleted, is_exclusive"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/options/batch"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Add Options to Product", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "add, remove, update"}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-33-11777", "style": "layout19", "height": 1028, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Variants", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "7", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 984, "fill": true, "children": [
+            {"width": 779, "style": "layout317", "height": 136, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/product-variants"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "List Product Variants", "fill": true},
+              {"width": 741, "style": "layout324", "height": 42, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 40, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields, offset, limit, order, q, id, manage_inventory, allow_backorder, created_at, updated_at, deleted_at, $and, $or, with_deleted, ean, upc, barcode, sku"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 136, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "List Variants of a Product", "fill": true},
+              {"width": 741, "style": "layout324", "height": 42, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 40, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields, offset, limit, order, q, id, manage_inventory, allow_backorder, created_at, updated_at, deleted_at, $and, $or, with_deleted, ean, upc, barcode, sku"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 179, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Create a Product Variant", "fill": true},
+              {"width": 741, "style": "layout324", "height": 85, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]},
+                {"width": 741, "style": "layout325", "height": 60, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "title*, sku, ean, upc, barcode, hs_code, mid_code, allow_backorder, manage_inventory, variant_rank, weight, length, height, width, origin_country, material, metadata, prices*, options, inventory_items, additional_data"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout334", "height": 24, "children": [
+                  {"width": 44, "style": "type335", "text": "DELETE", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants/{variant_id}"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Delete Product Variant", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants/{variant_id}"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Get Variant of a Product", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 179, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants/{variant_id}"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Update a Product Variant", "fill": true},
+              {"width": 741, "style": "layout324", "height": 85, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]},
+                {"width": 741, "style": "layout325", "height": 60, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "title, sku, ean, upc, barcode, hs_code, mid_code, allow_backorder, manage_inventory, variant_rank, weight, length, height, width, origin_country, material, metadata, prices, options, additional_data"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants/{variant_id}/images/batch"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Manage Images of Product Variant", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "add, remove"}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-33-11872", "style": "layout19", "height": 881, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Stock links & batches", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "6", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 837, "fill": true, "children": [
+            {"width": 779, "style": "layout317", "height": 139, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants/{variant_id}/inventory-items"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Associate Variant with Inventory Item", "fill": true},
+              {"width": 741, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]},
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "required_quantity*, inventory_item_id*"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 138, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 46, "fill": true, "children": [
+                {"width": 58, "style": "layout334", "height": 24, "children": [
+                  {"width": 44, "style": "type335", "text": "DELETE", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants/{variant_id}/inventory-items/{inventory_item_id}"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Remove Inventory Item Association with Product Variant", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 161, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 46, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants/{variant_id}/inventory-items/{inventory_item_id}"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Update Product Variant's Inventory Details", "fill": true},
+              {"width": 741, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]},
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "required_quantity*"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 139, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants/batch"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Manage Variants in a Product", "fill": true},
+              {"width": 741, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]},
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "create, update, delete"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/{id}/variants/inventory-items/batch"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Manage Variants Inventory in a Product", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "create, update, delete"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 139, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/batch"},
+                {"width": 44, "style": "type322", "text": "200", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Manage Products", "fill": true},
+              {"width": 741, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields"}
+                ]},
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "create, update, delete"}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "id": "desktop-33-11961", "style": "layout19", "height": 632, "fill": true, "children": [
+          {"width": 779, "style": "layout31", "height": 32, "fill": true, "children": [
+            {"width": 735, "style": "type293", "text": "Import & export", "tag": "h2"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "5", "compact": true}
+            ]}
+          ]},
+          {"width": 779, "style": "layout138", "height": 588, "fill": true, "children": [
+            {"width": 779, "style": "layout317", "height": 176, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/export"},
+                {"width": 44, "style": "type322", "text": "202", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Export Products", "fill": true},
+              {"width": 741, "style": "layout324", "height": 82, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 80, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 677, "style": "type327", "text": "fields, tags, variants, title, status, id, sales_channel_id, created_at, updated_at, handle, is_giftcard, collection_id, type_id, deleted_at, order, q, category_id, limit, offset, with_deleted, $and, $or, price_list_id, external_id, tag_id, option_id, option_value_id"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/import"},
+                {"width": 44, "style": "type322", "text": "202", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Create Product Import", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "file*"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 88, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/import/{transaction_id}/confirm"},
+                {"width": 44, "style": "type322", "text": "202", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Confirm Product Import", "fill": true}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 116, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/imports"},
+                {"width": 44, "style": "type322", "text": "202", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Create Product Import", "fill": true},
+              {"width": 741, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 741, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 677, "style": "type327", "text": "file_key*, originalname*, extension*, size*, mime_type*"}
+                ]}
+              ]}
+            ]},
+            {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 779, "style": "layout317", "height": 88, "fill": true, "children": [
+              {"width": 741, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 619, "style": "type321", "text": "/admin/products/imports/{transaction_id}/confirm"},
+                {"width": 44, "style": "type322", "text": "202", "align": "right"}
+              ]},
+              {"width": 741, "style": "type323", "text": "Confirm Product Import", "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 779, "style": "layout298", "height": 66, "fill": true, "children": [
+          {"width": 779, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 779, "style": "layout31", "height": 41, "fill": true, "children": [
+            {"width": 384, "href": "/api-hosted-qr-payment", "style": "layout33", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 361, "style": "layout119", "height": 41, "children": [
+                {"width": 361, "style": "type299", "text": "Previous", "fill": true},
+                {"width": 361, "style": "type300", "text": "Hosted QR payment", "fill": true}
+              ]}
+            ]},
+            {"width": 384, "href": "/api-catalog-structure", "style": "layout301", "height": 41, "children": [
+              {"width": 361, "style": "layout119", "height": 41, "children": [
+                {"width": 361, "style": "type299", "text": "Next", "align": "right", "fill": true},
+                {"width": 361, "style": "type300", "text": "Catalog structure", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 210, "style": "layout302", "height": 212, "children": [
+        {"width": 210, "style": "layout303", "height": 29, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-40404a.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type140", "text": "On this page", "compact": true}
+        ]},
+        {"width": 210, "href": "#desktop-33-11669", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "01"},
+          {"width": 182, "style": "type306", "text": "Products"}
+        ]},
+        {"width": 210, "href": "#desktop-33-11736", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "02"},
+          {"width": 182, "style": "type306", "text": "Images & options"}
+        ]},
+        {"width": 210, "href": "#desktop-33-11777", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "03"},
+          {"width": 182, "style": "type306", "text": "Variants"}
+        ]},
+        {"width": 210, "href": "#desktop-33-11872", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "04"},
+          {"width": 182, "style": "type306", "text": "Stock links & batches"}
+        ]},
+        {"width": 210, "href": "#desktop-33-11961", "style": "layout304", "height": 34, "fill": true, "children": [
+          {"width": 18, "style": "type305", "text": "05"},
+          {"width": 182, "style": "type306", "text": "Import & export"}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout5", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-30-7087", "style": "layout31", "height": 84, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "style": "layout0", "height": 6092, "children": [
+    {"width": 390, "id": "mobile-30-7123", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout128", "height": 5952, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 5882, "fill": true, "children": [
+        {"width": 350, "style": "layout19", "height": 309, "fill": true, "children": [
+          {"width": 350, "style": "layout51", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type257", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 88, "href": "/api", "style": "type289", "text": "API reference", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 68, "style": "type257", "text": "Admin API", "compact": true}
+          ]},
+          {"width": 350, "style": "type275", "text": "Products & variants", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type307", "text": "Manage product records, link variants to inventory items and work with imports and exports. Use the returned IDs for related resources.", "fill": true},
+          {"width": 350, "style": "layout308", "height": 110, "fill": true, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "information-circle-18-18-2555cd.svg", "height": 18, "fill": true}
+            ]},
+            {"width": 296, "style": "type292", "text": "26 operations. Replace values in braces with real IDs or names. An asterisk marks a required field. Input hints and success codes are shown where documented."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout309", "height": 231, "fill": true, "children": [
+          {"width": 330, "style": "layout310", "height": 26, "fill": true, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "list-bullet-16-16-40404a.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 83, "style": "type140", "text": "On this page", "compact": true}
+          ]},
+          {"width": 330, "href": "#mobile-33-12101", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "01"},
+            {"width": 287, "style": "type306", "text": "Products"}
+          ]},
+          {"width": 330, "href": "#mobile-33-12179", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "02"},
+            {"width": 287, "style": "type306", "text": "Images & options"}
+          ]},
+          {"width": 330, "href": "#mobile-33-12226", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "03"},
+            {"width": 287, "style": "type306", "text": "Variants"}
+          ]},
+          {"width": 330, "href": "#mobile-33-12335", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "04"},
+            {"width": 287, "style": "type306", "text": "Stock links & batches"}
+          ]},
+          {"width": 330, "href": "#mobile-33-12436", "style": "layout311", "height": 36, "fill": true, "children": [
+            {"width": 18, "style": "type305", "text": "05"},
+            {"width": 287, "style": "type306", "text": "Import & export"}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-33-12101", "style": "layout19", "height": 1181, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Products"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "5", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 1142, "fill": true, "children": [
+            {"width": 350, "style": "layout330", "height": 271, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products"}
+              ]},
+              {"width": 322, "style": "type332", "text": "List Products", "fill": true},
+              {"width": 322, "style": "layout324", "height": 185, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 160, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields, offset, limit, order, price_list_id, q, status, sales_channel_id, title, handle, id, is_giftcard, type_id, category_id, created_at, updated_at, deleted_at, $and, $or, collection_id, variants, with_deleted, external_id, tag_id, option_id, option_value_id"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 314, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Create Product", "fill": true},
+              {"width": 322, "style": "layout324", "height": 228, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 180, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "title*, subtitle, description, is_giftcard, discountable, images, thumbnail, handle, status, type_id, collection_id, categories, tags, options, variants, sales_channels, weight, length, height, width, hs_code, mid_code, origin_country, material, metadata, external_id, shipping_profile_id, additional_data"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 108, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout334", "height": 24, "children": [
+                  {"width": 44, "style": "type335", "text": "DELETE", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Delete a Product", "fill": true},
+              {"width": 322, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 131, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Get a Product", "fill": true},
+              {"width": 322, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 314, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Update a Product", "fill": true},
+              {"width": 322, "style": "layout324", "height": 228, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 180, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "title, subtitle, description, is_giftcard, discountable, images, thumbnail, handle, status, type_id, collection_id, categories, tags, options, variants, sales_channels, weight, length, height, width, hs_code, mid_code, origin_country, material, metadata, external_id, additional_data"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-33-12179", "style": "layout19", "height": 510, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Images & options"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "3", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 471, "fill": true, "children": [
+            {"width": 350, "style": "layout330", "height": 149, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/images/{image_id}/variants/batch"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Manage Variants of Product Image", "fill": true},
+              {"width": 322, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "add, remove"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 171, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/options"}
+              ]},
+              {"width": 322, "style": "type332", "text": "List a Product's Options", "fill": true},
+              {"width": 322, "style": "layout324", "height": 85, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 60, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields, offset, limit, order, q, id, title, $and, $or, with_deleted, is_exclusive"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 149, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/options/batch"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Add Options to Product", "fill": true},
+              {"width": 322, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "add, remove, update"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-33-12226", "style": "layout19", "height": 1460, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Variants"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "7", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 1421, "fill": true, "children": [
+            {"width": 350, "style": "layout330", "height": 211, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/product-variants"}
+              ]},
+              {"width": 322, "style": "type332", "text": "List Product Variants", "fill": true},
+              {"width": 322, "style": "layout324", "height": 125, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 100, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields, offset, limit, order, q, id, manage_inventory, allow_backorder, created_at, updated_at, deleted_at, $and, $or, with_deleted, ean, upc, barcode, sku"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 211, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants"}
+              ]},
+              {"width": 322, "style": "type332", "text": "List Variants of a Product", "fill": true},
+              {"width": 322, "style": "layout324", "height": 125, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 100, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields, offset, limit, order, q, id, manage_inventory, allow_backorder, created_at, updated_at, deleted_at, $and, $or, with_deleted, ean, upc, barcode, sku"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 274, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Create a Product Variant", "fill": true},
+              {"width": 322, "style": "layout324", "height": 188, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 140, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "title*, sku, ean, upc, barcode, hs_code, mid_code, allow_backorder, manage_inventory, variant_rank, weight, length, height, width, origin_country, material, metadata, prices*, options, inventory_items, additional_data"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 149, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout334", "height": 24, "children": [
+                  {"width": 44, "style": "type335", "text": "DELETE", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants/{variant_id}"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Delete Product Variant", "fill": true},
+              {"width": 322, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 149, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout319", "height": 24, "children": [
+                  {"width": 22, "style": "type320", "text": "GET", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants/{variant_id}"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Get Variant of a Product", "fill": true},
+              {"width": 322, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 272, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants/{variant_id}"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Update a Product Variant", "fill": true},
+              {"width": 322, "style": "layout324", "height": 168, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 120, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "title, sku, ean, upc, barcode, hs_code, mid_code, allow_backorder, manage_inventory, variant_rank, weight, length, height, width, origin_country, material, metadata, prices, options, additional_data"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 149, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants/{variant_id}/images/batch"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Manage Images of Product Variant", "fill": true},
+              {"width": 322, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "add, remove"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-33-12335", "style": "layout19", "height": 1095, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Stock links & batches"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "6", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 1056, "fill": true, "children": [
+            {"width": 350, "style": "layout330", "height": 192, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants/{variant_id}/inventory-items"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Associate Variant with Inventory Item", "fill": true},
+              {"width": 322, "style": "layout324", "height": 88, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 40, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "required_quantity*, inventory_item_id*"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 191, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 63, "fill": true, "children": [
+                {"width": 58, "style": "layout334", "height": 24, "children": [
+                  {"width": 44, "style": "type335", "text": "DELETE", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants/{variant_id}/inventory-items/{inventory_item_id}"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Remove Inventory Item Association with Product Variant", "fill": true},
+              {"width": 322, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 193, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 63, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants/{variant_id}/inventory-items/{inventory_item_id}"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Update Product Variant's Inventory Details", "fill": true},
+              {"width": 322, "style": "layout324", "height": 68, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "required_quantity*"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 172, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants/batch"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Manage Variants in a Product", "fill": true},
+              {"width": 322, "style": "layout324", "height": 68, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "create, update, delete"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 149, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/{id}/variants/inventory-items/batch"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Manage Variants Inventory in a Product", "fill": true},
+              {"width": 322, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "create, update, delete"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 154, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/batch"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Manage Products", "fill": true},
+              {"width": 322, "style": "layout324", "height": 68, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "create, update, delete"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "200"}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "id": "mobile-33-12436", "style": "layout19", "height": 848, "fill": true, "children": [
+          {"width": 350, "style": "layout31", "height": 27, "fill": true, "children": [
+            {"width": 306, "style": "type312", "text": "Import & export"},
+            {"width": 34, "style": "layout294", "height": 24, "children": [
+              {"width": 8, "style": "type295", "text": "5", "compact": true}
+            ]}
+          ]},
+          {"width": 350, "style": "layout138", "height": 809, "fill": true, "children": [
+            {"width": 350, "style": "layout330", "height": 271, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/export"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Export Products", "fill": true},
+              {"width": 322, "style": "layout324", "height": 185, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 160, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Query"},
+                  {"width": 258, "style": "type333", "text": "fields, tags, variants, title, status, id, sales_channel_id, created_at, updated_at, handle, is_giftcard, collection_id, type_id, deleted_at, order, q, category_id, limit, offset, with_deleted, $and, $or, price_list_id, external_id, tag_id, option_id, option_value_id"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "202"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 131, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/import"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Create Product Import", "fill": true},
+              {"width": 322, "style": "layout324", "height": 45, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "file*"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "202"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 126, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/import/{transaction_id}/confirm"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Confirm Product Import", "fill": true},
+              {"width": 322, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "202"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 151, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 24, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/imports"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Create Product Import", "fill": true},
+              {"width": 322, "style": "layout324", "height": 65, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 40, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Body"},
+                  {"width": 258, "style": "type333", "text": "file_key*, originalname*, extension*, size*, mime_type*"}
+                ]},
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "202"}
+                ]}
+              ]}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout330", "height": 126, "fill": true, "children": [
+              {"width": 322, "style": "layout318", "height": 42, "fill": true, "children": [
+                {"width": 58, "style": "layout328", "height": 24, "children": [
+                  {"width": 29, "style": "type329", "text": "POST", "compact": true}
+                ]},
+                {"width": 254, "style": "type331", "text": "/admin/products/imports/{transaction_id}/confirm"}
+              ]},
+              {"width": 322, "style": "type332", "text": "Confirm Product Import", "fill": true},
+              {"width": 322, "style": "layout324", "height": 22, "fill": true, "children": [
+                {"width": 322, "style": "layout325", "height": 20, "fill": true, "children": [
+                  {"width": 56, "style": "type326", "text": "Success"},
+                  {"width": 258, "style": "type333", "text": "202"}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout298", "height": 66, "fill": true, "children": [
+          {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 350, "style": "layout31", "height": 41, "fill": true, "children": [
+            {"width": 169, "href": "/api-hosted-qr-payment", "style": "layout33", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 146, "style": "layout119", "height": 41, "children": [
+                {"width": 146, "style": "type299", "text": "Previous", "fill": true},
+                {"width": 146, "style": "type315", "text": "Hosted QR payment", "fill": true}
+              ]}
+            ]},
+            {"width": 169, "href": "/api-catalog-structure", "style": "layout301", "height": 41, "children": [
+              {"width": 146, "style": "layout119", "height": 41, "children": [
+                {"width": 146, "style": "type299", "text": "Next", "align": "right", "fill": true},
+                {"width": 146, "style": "type315", "text": "Catalog structure", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout5", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-30-7123", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

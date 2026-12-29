@@ -1,0 +1,423 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-15-537", "style": "layout0", "height": 1336, "children": [
+    {"width": 1440, "id": "desktop-15-538", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout79", "height": 1178, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 601, "children": [
+        {"width": 248, "style": "layout80", "height": 601, "children": [
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "building-storefront-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 100, "style": "type83", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/create-a-business", "style": "layout85", "height": 36, "children": [
+                {"width": 116, "style": "type86", "text": "Create a business", "compact": true}
+              ]},
+              {"width": 242, "href": "/join-a-business", "style": "layout85", "height": 36, "children": [
+                {"width": 100, "style": "type86", "text": "Join a business", "compact": true}
+              ]},
+              {"width": 242, "href": "/add-your-store-logo", "style": "layout85", "height": 36, "children": [
+                {"width": 128, "style": "type86", "text": "Add your store logo", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "archive-box-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 136, "style": "type83", "text": "Products & inventory", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "href": "/add-a-product", "style": "layout85", "height": 36, "children": [
+                {"width": 93, "style": "type86", "text": "Add a product", "compact": true}
+              ]},
+              {"width": 242, "href": "/update-stock-levels", "style": "layout85", "height": 36, "children": [
+                {"width": 128, "style": "type86", "text": "Update stock levels", "compact": true}
+              ]},
+              {"width": 242, "href": "/set-member-prices", "style": "layout85", "height": 36, "children": [
+                {"width": 123, "style": "type86", "text": "Set member prices", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 140, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "shopping-bag-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 125, "style": "type83", "text": "Orders & payments", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 110, "fill": true, "children": [
+              {"width": 242, "style": "layout87", "height": 36, "children": [
+                {"width": 134, "style": "type88", "text": "Verify a QR payment", "compact": true}
+              ]},
+              {"width": 242, "href": "/download-an-invoice", "style": "layout85", "height": 36, "children": [
+                {"width": 134, "style": "type86", "text": "Download an invoice", "compact": true}
+              ]},
+              {"width": 242, "href": "/ship-an-order", "style": "layout85", "height": 36, "children": [
+                {"width": 87, "style": "type86", "text": "Ship an order", "compact": true}
+              ]}
+            ]}
+          ]},
+          {"width": 248, "style": "layout81", "height": 103, "fill": true, "children": [
+            {"width": 248, "style": "layout82", "height": 24, "fill": true, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "code-16-16-616572.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 102, "style": "type83", "text": "Developer tools", "compact": true}
+            ]},
+            {"width": 248, "style": "layout84", "height": 73, "fill": true, "children": [
+              {"width": 242, "href": "/api", "style": "layout85", "height": 36, "children": [
+                {"width": 88, "style": "type86", "text": "API reference", "compact": true}
+              ]},
+              {"width": 242, "href": "/mcp", "style": "layout85", "height": 36, "children": [
+                {"width": 80, "style": "type86", "text": "Bazaar MCP", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 684, "style": "layout89", "height": 1070, "children": [
+        {"width": 684, "style": "layout90", "height": 162, "fill": true, "children": [
+          {"width": 684, "style": "layout91", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-717580.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 126, "style": "type93", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 684, "style": "layout19", "height": 118, "fill": true, "children": [
+            {"width": 684, "style": "type94", "text": "Verify a DuitNow QR payment", "tag": "h1", "fill": true},
+            {"width": 684, "style": "type95", "text": "Check the customer’s receipt against the payment in your merchant account before you mark the order as paid.", "fill": true}
+          ]}
+        ]},
+        {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 684, "id": "desktop-15-647", "style": "layout19", "height": 323, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 647, "style": "type99", "text": "Open the order", "tag": "h2"}
+          ]},
+          {"width": 684, "style": "type100", "text": "Open the order. Under DuitNow QR payment, look for Awaiting verification. Open the private receipt preview at full size or choose Download receipt.", "fill": true},
+          {"width": 684, "style": "layout101", "height": 214, "fill": true, "children": [
+            {"width": 628, "style": "layout102", "height": 164, "fill": true, "children": [
+              {"width": 588, "style": "layout103", "height": 24, "fill": true, "children": [
+                {"width": 159, "style": "type104", "text": "DuitNow QR payment", "compact": true},
+                {"width": 147, "style": "layout105", "height": 24, "children": [
+                  {"width": 6, "image": "awaiting-review-6-6-default.svg", "height": 6},
+                  {"width": 117, "style": "type106", "text": "Awaiting verification", "compact": true}
+                ]}
+              ]},
+              {"width": 588, "style": "type107", "text": "Match the receipt amount and transaction reference to the incoming payment in your merchant account. Contact the customer if you need more information.", "fill": true},
+              {"width": 588, "style": "layout91", "height": 32, "fill": true, "children": [
+                {"width": 150, "style": "layout108", "height": 32, "children": [
+                  {"width": 14, "style": "layout5", "height": 14, "children": [
+                    {"width": 14, "image": "arrow-down-tray-14-14-40404a.svg", "height": 14, "fill": true}
+                  ]},
+                  {"width": 106, "style": "type109", "text": "Download receipt", "compact": true}
+                ]},
+                {"width": 146, "style": "layout110", "height": 32, "children": [
+                  {"width": 124, "style": "type111", "text": "Verify and mark paid", "compact": true, "fill": true}
+                ]},
+                {"width": 106, "style": "layout112", "height": 32, "children": [
+                  {"width": 84, "style": "type111", "text": "Reject receipt", "compact": true, "fill": true}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 684, "id": "desktop-15-671", "style": "layout19", "height": 124, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 647, "style": "type99", "text": "Match the payment", "tag": "h2"}
+          ]},
+          {"width": 684, "style": "type100", "text": "Match the amount and reference to the incoming transfer. For cropped proof, choose Request clearer receipt and explain what to resend. Keep the order open and ask for the full receipt, without a second payment.", "fill": true}
+        ]},
+        {"width": 684, "id": "desktop-15-677", "style": "layout19", "height": 97, "fill": true, "children": [
+          {"width": 684, "style": "layout96", "height": 31, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 647, "style": "type99", "text": "Confirm the payment", "tag": "h2"}
+          ]},
+          {"width": 684, "style": "type100", "text": "Choose Verify and mark paid. Confirm the payment in the dialog, then check that the status changes to Payment verified. You can now fulfil the order.", "runs": [{"style": "type100", "text": "Choose "}, {"style": "type113", "text": "Verify and mark paid"}, {"style": "type100", "text": ". Confirm the payment in the dialog, then check that the status changes to "}, {"style": "type113", "text": "Payment verified"}, {"style": "type100", "text": ". You can now fulfil the order."}], "fill": true}
+        ]},
+        {"width": 684, "style": "layout114", "height": 109, "fill": true, "children": [
+          {"width": 20, "style": "layout5", "height": 22, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 616, "style": "layout115", "height": 71, "children": [
+            {"width": 616, "style": "type116", "text": "Rejecting a receipt cancels the order", "fill": true},
+            {"width": 616, "style": "type117", "text": "Use Reject receipt only to cancel the order. Enter a buyer-facing reason of 1–500 characters. Check the released stock and reconcile any funds already received.", "fill": true}
+          ]}
+        ]},
+        {"width": 684, "style": "layout90", "height": 62, "fill": true, "children": [
+          {"width": 684, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 684, "style": "layout118", "height": 41, "fill": true, "children": [
+            {"width": 294, "href": "/set-member-prices", "style": "layout91", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 270, "style": "layout119", "height": 41, "children": [
+                {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+                {"width": 270, "style": "type121", "text": "Set member prices", "fill": true}
+              ]}
+            ]},
+            {"width": 294, "href": "/download-an-invoice", "style": "layout91", "height": 41, "children": [
+              {"width": 270, "style": "layout122", "height": 41, "children": [
+                {"width": 27, "style": "type120", "text": "Next", "compact": true},
+                {"width": 270, "style": "type121", "text": "Download an invoice", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 151, "children": [
+        {"width": 236, "style": "layout91", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 84, "style": "type124", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 111, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-15-647", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type126", "text": "Open the order"}
+          ]},
+          {"width": 236, "href": "#desktop-15-671", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type127", "text": "Match the payment"}
+          ]},
+          {"width": 236, "href": "#desktop-15-677", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 214, "style": "type127", "text": "Confirm the payment"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-15-538", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-15-742", "style": "layout0", "height": 1608, "children": [
+    {"width": 390, "id": "mobile-15-743", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout128", "height": 1468, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 1398, "fill": true, "children": [
+        {"width": 350, "style": "layout123", "height": 208, "fill": true, "children": [
+          {"width": 350, "style": "layout91", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "chevron-right-mini-14-14-717580.svg", "height": 14, "fill": true}
+            ]},
+            {"width": 126, "style": "type93", "text": "Orders & payments", "compact": true}
+          ]},
+          {"width": 350, "style": "layout19", "height": 168, "fill": true, "children": [
+            {"width": 350, "style": "type129", "text": "Verify a DuitNow QR payment", "tag": "h1", "fill": true},
+            {"width": 350, "style": "type130", "text": "Check the customer’s receipt against the payment in your merchant account before you mark the order as paid.", "fill": true}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout19", "height": 504, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 7, "style": "type98", "text": "1", "compact": true}
+            ]},
+            {"width": 313, "style": "type131", "text": "Open the order"}
+          ]},
+          {"width": 350, "style": "type132", "text": "Open the order. Under DuitNow QR payment, look for Awaiting verification. Open the private receipt preview at full size or choose Download receipt.", "fill": true},
+          {"width": 350, "style": "layout133", "height": 348, "fill": true, "children": [
+            {"width": 326, "style": "layout134", "height": 316, "fill": true, "children": [
+              {"width": 296, "style": "layout135", "height": 54, "fill": true, "children": [
+                {"width": 159, "style": "type104", "text": "DuitNow QR payment", "compact": true},
+                {"width": 147, "style": "layout105", "height": 24, "children": [
+                  {"width": 6, "image": "awaiting-review-6-6-default.svg", "height": 6},
+                  {"width": 117, "style": "type106", "text": "Awaiting verification", "compact": true}
+                ]}
+              ]},
+              {"width": 296, "style": "type107", "text": "Match the receipt amount and transaction reference to the incoming payment in your merchant account. Contact the customer if you need more information.", "fill": true},
+              {"width": 296, "style": "layout135", "height": 124, "fill": true, "children": [
+                {"width": 296, "style": "layout108", "height": 36, "fill": true, "children": [
+                  {"width": 14, "style": "layout5", "height": 14, "children": [
+                    {"width": 14, "image": "arrow-down-tray-14-14-40404a.svg", "height": 14, "fill": true}
+                  ]},
+                  {"width": 106, "style": "type109", "text": "Download receipt", "compact": true}
+                ]},
+                {"width": 296, "style": "layout110", "height": 36, "fill": true, "children": [
+                  {"width": 124, "style": "type111", "text": "Verify and mark paid", "compact": true}
+                ]},
+                {"width": 296, "style": "layout112", "height": 36, "fill": true, "children": [
+                  {"width": 84, "style": "type111", "text": "Reject receipt", "compact": true}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout19", "height": 170, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 9, "style": "type98", "text": "2", "compact": true}
+            ]},
+            {"width": 313, "style": "type131", "text": "Match the payment"}
+          ]},
+          {"width": 350, "style": "type132", "text": "Match the amount and reference to the incoming transfer. For cropped proof, choose Request clearer receipt and explain what to resend. Keep the order open and ask for the full receipt, without a second payment.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout19", "height": 144, "fill": true, "children": [
+          {"width": 350, "style": "layout96", "height": 28, "fill": true, "children": [
+            {"width": 27, "style": "layout97", "height": 27, "children": [
+              {"width": 10, "style": "type98", "text": "3", "compact": true}
+            ]},
+            {"width": 313, "style": "type131", "text": "Confirm the payment"}
+          ]},
+          {"width": 350, "style": "type132", "text": "Choose Verify and mark paid. Confirm the payment in the dialog, then check that the status changes to Payment verified. You can now fulfil the order.", "runs": [{"style": "type132", "text": "Choose "}, {"style": "type136", "text": "Verify and mark paid"}, {"style": "type132", "text": ". Confirm the payment in the dialog, then check that the status changes to "}, {"style": "type136", "text": "Payment verified"}, {"style": "type132", "text": ". You can now fulfil the order."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout114", "height": 153, "fill": true, "children": [
+          {"width": 20, "style": "layout5", "height": 22, "children": [
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 282, "style": "layout115", "height": 115, "children": [
+            {"width": 282, "style": "type116", "text": "Rejecting a receipt cancels the order", "fill": true},
+            {"width": 282, "style": "type117", "text": "Use Reject receipt only to cancel the order. Enter a buyer-facing reason of 1–500 characters. Check the released stock and reconcile any funds already received.", "fill": true}
+          ]}
+        ]},
+        {"width": 350, "style": "layout90", "height": 62, "fill": true, "children": [
+          {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+          {"width": 350, "style": "layout118", "height": 41, "fill": true, "children": [
+            {"width": 161, "href": "/set-member-prices", "style": "layout91", "height": 41, "children": [
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]},
+              {"width": 137, "style": "layout119", "height": 41, "children": [
+                {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+                {"width": 137, "style": "type137", "text": "Set member prices", "fill": true}
+              ]}
+            ]},
+            {"width": 161, "href": "/download-an-invoice", "style": "layout91", "height": 41, "children": [
+              {"width": 137, "style": "layout122", "height": 41, "children": [
+                {"width": 27, "style": "type120", "text": "Next", "compact": true},
+                {"width": 137, "style": "type137", "text": "Download an invoice", "align": "right", "fill": true}
+              ]},
+              {"width": 16, "style": "layout5", "height": 16, "children": [
+                {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-15-743", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

@@ -1,0 +1,453 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-22-6648", "style": "layout0", "height": 2126, "children": [
+    {"width": 1440, "id": "desktop-22-6649", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout210", "height": 1968, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 1074, "children": [
+        {"width": 245, "style": "layout211", "height": 1074, "children": [
+          {"width": 224, "href": "/all-guides", "style": "layout4", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 73, "style": "type212", "text": "All guides", "compact": true}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 101, "style": "type124", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 224, "href": "/what-bazaar-does", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 67, "style": "type86", "text": "Use cases", "compact": true}
+            ]},
+            {"width": 224, "href": "/accounts-and-team-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Accounts & roles", "compact": true}
+            ]},
+            {"width": 224, "href": "/launch-a-store", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Launch checklist", "compact": true}
+            ]},
+            {"width": 224, "href": "/storefront-and-content", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 132, "style": "type86", "text": "Storefront & content", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Selling products", "compact": true}
+            ]},
+            {"width": 224, "href": "/products-and-variants", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 51, "style": "type86", "text": "Catalog", "compact": true}
+            ]},
+            {"width": 224, "href": "/inventory-and-malaysian-shipping", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Stock & shipping", "compact": true}
+            ]},
+            {"width": 224, "href": "/customers-and-member-pricing", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 102, "style": "type86", "text": "Member pricing", "compact": true}
+            ]},
+            {"width": 224, "href": "/promotions-and-checkout", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 117, "style": "type86", "text": "Offers & checkout", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Daily operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/duitnow-qr-payments", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 79, "style": "type86", "text": "DuitNow QR", "compact": true}
+            ]},
+            {"width": 224, "href": "/orders-delivery-and-returns", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 110, "style": "type86", "text": "Order operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/sales-and-profitability", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 96, "style": "type86", "text": "Sales analytics", "compact": true}
+            ]},
+            {"width": 224, "href": "/email-and-customer-messages", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 121, "style": "type86", "text": "Email & campaigns", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 80, "style": "type124", "text": "Integrations", "compact": true}
+            ]},
+            {"width": 224, "href": "/connected-services-and-media", "style": "layout214", "height": 36, "fill": true, "children": [
+              {"width": 131, "style": "type88", "text": "Connected services", "compact": true}
+            ]},
+            {"width": 224, "href": "/channels-keys-and-api-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 106, "style": "type86", "text": "Keys & channels", "compact": true}
+            ]},
+            {"width": 224, "href": "/build-a-custom-storefront", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 61, "style": "type86", "text": "Store API", "compact": true}
+            ]},
+            {"width": 224, "href": "/retail-pos-integration", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 68, "style": "type86", "text": "Retail POS", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 145, "style": "type124", "text": "Automation & support", "compact": true}
+            ]},
+            {"width": 224, "href": "/send-and-receive-webhooks", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 69, "style": "type86", "text": "Webhooks", "compact": true}
+            ]},
+            {"width": 224, "href": "/connect-an-ai-assistant", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 113, "style": "type86", "text": "MCP & assistants", "compact": true}
+            ]},
+            {"width": 224, "href": "/operating-a-bazaar-deployment", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 78, "style": "type86", "text": "Deployment", "compact": true}
+            ]},
+            {"width": 224, "href": "/troubleshooting-by-symptom", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 105, "style": "type86", "text": "Troubleshooting", "compact": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 692, "style": "layout89", "height": 1868, "children": [
+        {"width": 692, "style": "layout216", "height": 160, "fill": true, "children": [
+          {"width": 692, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 78, "style": "type217", "text": "Integrations", "compact": true}
+          ]},
+          {"width": 692, "style": "type218", "text": "Connected services and media", "tag": "h1", "fill": true},
+          {"width": 692, "style": "type219", "text": "Identify who configures each integration, what it does and what to check when it stops working.", "fill": true}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "id": "desktop-22-6763", "style": "layout67", "height": 492, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Who manages what", "tag": "h2", "fill": true},
+          {"width": 692, "style": "layout138", "height": 351, "fill": true, "children": [
+            {"width": 692, "style": "layout223", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type224", "text": "Integration"},
+              {"width": 416, "style": "type225", "text": "Responsibility"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "DuitNow QR"},
+              {"width": 416, "style": "type228", "text": "Store owner sets the QR. Staff verify receipts"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Resend"},
+              {"width": 416, "style": "type228", "text": "Operator configures sender. Store manages messages"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Google Maps"},
+              {"width": 416, "style": "type228", "text": "Operator supplies address autocomplete"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Cloudflare R2"},
+              {"width": 416, "style": "type228", "text": "Operator provides storage. Store manages files"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Cloudflare Images"},
+              {"width": 416, "style": "type228", "text": "Optional account connection check"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Guildhall"},
+              {"width": 416, "style": "type228", "text": "Optional announcements for a business"}
+            ]}
+          ]},
+          {"width": 692, "style": "type221", "text": "The Payment Method screen contains the DuitNow settings. A deployment can expose other connector APIs without showing setup fields in that menu. Confirm enabled services with the operator.", "runs": [{"style": "type221", "text": "The "}, {"style": "type222", "text": "Payment Method"}, {"style": "type221", "text": " screen contains the DuitNow settings. A deployment can expose other connector APIs without showing setup fields in that menu. Confirm enabled services with the operator."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-6794", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Publish a media file", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Go to Content → Media. Upload into a folder. New files start private. Use Publish to storefront for a public link or Choose from library in an editor. Publish and use makes an asset public. Test the link while signed out. Keep customer files private.", "fill": true},
+          {"width": 692, "style": "type221", "text": "In File details, check Used in before replacing or revoking media. Ask an owner to check references outside your access. Revoke storefront access blocks new public downloads. Temporary URLs can remain valid until expiry. Empty a folder before removing it.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-6798", "style": "layout67", "height": 249, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Separate storage from image services", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Uploads use a private R2 bucket. The Cloudflare Images connection check is separate. For eligible /bazaar-media/ photos, request WebP and add ?width=480. Supported widths are 240, 480, 768, 1080, 1440 and 1920. Bazaar preserves proportions and can return the original.", "fill": true},
+          {"width": 692, "style": "type221", "text": "If an upload fails, check file permissions and the R2 account, bucket and business namespace. Legacy local files, business logos, QR images and receipts follow different storage paths.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-6802", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Check addresses and email", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Google Maps can suggest stock location and business addresses. If unavailable, enter the full address manually. Check the state and postcode before using it for delivery. Address suggestions do not define a shipping zone.", "fill": true},
+          {"width": 692, "style": "type221", "text": "For Resend, confirm the configured sender, simulation setting and public origin. Check Email → History. Staff invitations can have a separate delivery mode. A working invitation alone does not demonstrate campaign delivery.", "runs": [{"style": "type221", "text": "For Resend, confirm the configured sender, simulation setting and public origin. Check "}, {"style": "type222", "text": "Email → History"}, {"style": "type221", "text": ". Staff invitations can have a separate delivery mode. A working invitation alone does not demonstrate campaign delivery."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-6806", "style": "layout67", "height": 223, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Read platform announcements", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "A configured Guildhall connection supplies the Admin inbox with store-specific notices. GET /admin/bazaar/announcements requires store read access. An unconfigured store returns an empty list. An upstream failure can return 503.", "fill": true},
+          {"width": 692, "style": "layout229", "height": 82, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 628, "style": "type230", "text": "Test integrations separately. A published file, delivered message, working address suggestion and valid checkout exercise different services."}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 294, "href": "/email-and-customer-messages", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 270, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 270, "style": "type232", "text": "Email & campaigns", "fill": true}
+            ]}
+          ]},
+          {"width": 294, "href": "/channels-keys-and-api-access", "style": "layout91", "height": 42, "children": [
+            {"width": 270, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 270, "style": "type232", "text": "Keys & channels", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 246, "children": [
+        {"width": 236, "style": "layout4", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type234", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 206, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-22-6763", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type235", "text": "Who manages what"}
+          ]},
+          {"width": 236, "href": "#desktop-22-6794", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Publish a media file"}
+          ]},
+          {"width": 236, "href": "#desktop-22-6798", "style": "layout125", "height": 58, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Separate storage from image services"}
+          ]},
+          {"width": 236, "href": "#desktop-22-6802", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Check addresses and email"}
+          ]},
+          {"width": 236, "href": "#desktop-22-6806", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Read platform announcements"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-22-6649", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-22-6864", "style": "layout0", "height": 2739, "children": [
+    {"width": 390, "id": "mobile-22-6865", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout237", "height": 2599, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 2535, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 208, "fill": true, "children": [
+          {"width": 350, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 78, "style": "type217", "text": "Integrations", "compact": true}
+          ]},
+          {"width": 350, "style": "type238", "text": "Connected services and media", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type239", "text": "Identify who configures each integration, what it does and what to check when it stops working.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout67", "height": 613, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Who manages what", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout138", "height": 422, "fill": true, "children": [
+            {"width": 350, "style": "layout241", "height": 42, "fill": true, "children": [
+              {"width": 112, "style": "type242", "text": "Integration"},
+              {"width": 202, "style": "type243", "text": "Responsibility"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "DuitNow QR"},
+              {"width": 202, "style": "type246", "text": "Store owner sets the QR. Staff verify receipts"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Resend"},
+              {"width": 202, "style": "type246", "text": "Operator configures sender. Store manages messages"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Google Maps"},
+              {"width": 202, "style": "type246", "text": "Operator supplies address autocomplete"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Cloudflare R2"},
+              {"width": 202, "style": "type246", "text": "Operator provides storage. Store manages files"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Cloudflare Images"},
+              {"width": 202, "style": "type246", "text": "Optional account connection check"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Guildhall"},
+              {"width": 202, "style": "type246", "text": "Optional announcements for a business"}
+            ]}
+          ]},
+          {"width": 350, "style": "type221", "text": "The Payment Method screen contains the DuitNow settings. A deployment can expose other connector APIs without showing setup fields in that menu. Confirm enabled services with the operator.", "runs": [{"style": "type221", "text": "The "}, {"style": "type222", "text": "Payment Method"}, {"style": "type221", "text": " screen contains the DuitNow settings. A deployment can expose other connector APIs without showing setup fields in that menu. Confirm enabled services with the operator."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 380, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Publish a media file", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Go to Content → Media. Upload into a folder. New files start private. Use Publish to storefront for a public link or Choose from library in an editor. Publish and use makes an asset public. Test the link while signed out. Keep customer files private.", "fill": true},
+          {"width": 350, "style": "type221", "text": "In File details, check Used in before replacing or revoking media. Ask an owner to check references outside your access. Revoke storefront access blocks new public downloads. Temporary URLs can remain valid until expiry. Empty a folder before removing it.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 408, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Separate storage from image services", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Uploads use a private R2 bucket. The Cloudflare Images connection check is separate. For eligible /bazaar-media/ photos, request WebP and add ?width=480. Supported widths are 240, 480, 768, 1080, 1440 and 1920. Bazaar preserves proportions and can return the original.", "fill": true},
+          {"width": 350, "style": "type221", "text": "If an upload fails, check file permissions and the R2 account, bucket and business namespace. Legacy local files, business logos, QR images and receipts follow different storage paths.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 353, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Check addresses and email", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Google Maps can suggest stock location and business addresses. If unavailable, enter the full address manually. Check the state and postcode before using it for delivery. Address suggestions do not define a shipping zone.", "fill": true},
+          {"width": 350, "style": "type221", "text": "For Resend, confirm the configured sender, simulation setting and public origin. Check Email → History. Staff invitations can have a separate delivery mode. A working invitation alone does not demonstrate campaign delivery.", "runs": [{"style": "type221", "text": "For Resend, confirm the configured sender, simulation setting and public origin. Check "}, {"style": "type222", "text": "Email → History"}, {"style": "type221", "text": ". Staff invitations can have a separate delivery mode. A working invitation alone does not demonstrate campaign delivery."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 321, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Read platform announcements", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "A configured Guildhall connection supplies the Admin inbox with store-specific notices. GET /admin/bazaar/announcements requires store read access. An unconfigured store returns an empty list. An upstream failure can return 503.", "fill": true},
+          {"width": 350, "style": "layout229", "height": 130, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 286, "style": "type230", "text": "Test integrations separately. A published file, delivered message, working address suggestion and valid checkout exercise different services."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 161, "href": "/email-and-customer-messages", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 137, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 137, "style": "type247", "text": "Email & campaigns", "fill": true}
+            ]}
+          ]},
+          {"width": 161, "href": "/channels-keys-and-api-access", "style": "layout91", "height": 42, "children": [
+            {"width": 137, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 137, "style": "type247", "text": "Keys & channels", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-22-6865", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

@@ -1,0 +1,421 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-22-4700", "style": "layout0", "height": 1904, "children": [
+    {"width": 1440, "id": "desktop-22-4701", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout210", "height": 1746, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 1074, "children": [
+        {"width": 245, "style": "layout211", "height": 1074, "children": [
+          {"width": 224, "href": "/all-guides", "style": "layout4", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 73, "style": "type212", "text": "All guides", "compact": true}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 101, "style": "type124", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 224, "href": "/what-bazaar-does", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 67, "style": "type86", "text": "Use cases", "compact": true}
+            ]},
+            {"width": 224, "href": "/accounts-and-team-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Accounts & roles", "compact": true}
+            ]},
+            {"width": 224, "href": "/launch-a-store", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Launch checklist", "compact": true}
+            ]},
+            {"width": 224, "href": "/storefront-and-content", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 132, "style": "type86", "text": "Storefront & content", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Selling products", "compact": true}
+            ]},
+            {"width": 224, "href": "/products-and-variants", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 51, "style": "type86", "text": "Catalog", "compact": true}
+            ]},
+            {"width": 224, "href": "/inventory-and-malaysian-shipping", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Stock & shipping", "compact": true}
+            ]},
+            {"width": 224, "href": "/customers-and-member-pricing", "style": "layout214", "height": 36, "fill": true, "children": [
+              {"width": 103, "style": "type88", "text": "Member pricing", "compact": true}
+            ]},
+            {"width": 224, "href": "/promotions-and-checkout", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 117, "style": "type86", "text": "Offers & checkout", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Daily operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/duitnow-qr-payments", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 79, "style": "type86", "text": "DuitNow QR", "compact": true}
+            ]},
+            {"width": 224, "href": "/orders-delivery-and-returns", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 110, "style": "type86", "text": "Order operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/sales-and-profitability", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 96, "style": "type86", "text": "Sales analytics", "compact": true}
+            ]},
+            {"width": 224, "href": "/email-and-customer-messages", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 121, "style": "type86", "text": "Email & campaigns", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 80, "style": "type124", "text": "Integrations", "compact": true}
+            ]},
+            {"width": 224, "href": "/connected-services-and-media", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 130, "style": "type86", "text": "Connected services", "compact": true}
+            ]},
+            {"width": 224, "href": "/channels-keys-and-api-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 106, "style": "type86", "text": "Keys & channels", "compact": true}
+            ]},
+            {"width": 224, "href": "/build-a-custom-storefront", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 61, "style": "type86", "text": "Store API", "compact": true}
+            ]},
+            {"width": 224, "href": "/retail-pos-integration", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 68, "style": "type86", "text": "Retail POS", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 145, "style": "type124", "text": "Automation & support", "compact": true}
+            ]},
+            {"width": 224, "href": "/send-and-receive-webhooks", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 69, "style": "type86", "text": "Webhooks", "compact": true}
+            ]},
+            {"width": 224, "href": "/connect-an-ai-assistant", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 113, "style": "type86", "text": "MCP & assistants", "compact": true}
+            ]},
+            {"width": 224, "href": "/operating-a-bazaar-deployment", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 78, "style": "type86", "text": "Deployment", "compact": true}
+            ]},
+            {"width": 224, "href": "/troubleshooting-by-symptom", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 105, "style": "type86", "text": "Troubleshooting", "compact": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 692, "style": "layout89", "height": 1646, "children": [
+        {"width": 692, "style": "layout216", "height": 160, "fill": true, "children": [
+          {"width": 692, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 105, "style": "type217", "text": "Selling products", "compact": true}
+          ]},
+          {"width": 692, "style": "type218", "text": "Customers and member pricing", "tag": "h1", "fill": true},
+          {"width": 692, "style": "type219", "text": "Keep one catalog while offering approved customers their own prices. Separate customer identity, distributor approval and email consent.", "fill": true}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "id": "desktop-22-4815", "style": "layout67", "height": 127, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Prepare the customer record", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Find the customer by checkout email and check Guest or Registered. A guest purchase alone cannot unlock member pricing. On a store with email codes enabled, check the verified address still matches the customer. Review distributor eligibility separately.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-4818", "style": "layout67", "height": 127, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Set a retail price", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Open a product’s price controls. Use Edit retail prices and set the amount for each variant and currency. Check the correct region and any quantity range. A retail price is the baseline for shoppers without an applicable override.", "runs": [{"style": "type221", "text": "Open a product’s price controls. Use "}, {"style": "type222", "text": "Edit retail prices"}, {"style": "type221", "text": " and set the amount for each variant and currency. Check the correct region and any quantity range. A retail price is the baseline for shoppers without an applicable override."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-4821", "style": "layout67", "height": 487, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Give approved members a price", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Create a group such as Distributors in Customers → Customer Groups. Add the registered customer after your own eligibility check. Under Price Lists, choose Override, target that group, add the variants and prices and make the list active. Use Sale for a temporary price change.", "runs": [{"style": "type221", "text": "Create a group such as "}, {"style": "type222", "text": "Distributors"}, {"style": "type221", "text": " in "}, {"style": "type222", "text": "Customers → Customer Groups"}, {"style": "type221", "text": ". Add the registered customer after your own eligibility check. Under "}, {"style": "type222", "text": "Price Lists"}, {"style": "type221", "text": ", choose "}, {"style": "type222", "text": "Override"}, {"style": "type221", "text": ", target that group, add the variants and prices and make the list active. Use "}, {"style": "type222", "text": "Sale"}, {"style": "type221", "text": " for a temporary price change."}], "fill": true},
+          {"width": 692, "style": "type221", "text": "Check the list’s dates, status, currency and quantity bounds. Test the same SKU and quantity in the same region with a guest and an approved account. A cart can still change after promotions and delivery.", "fill": true},
+          {"width": 692, "style": "layout138", "height": 224, "fill": true, "children": [
+            {"width": 692, "style": "layout223", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type224", "text": "Illustrative test"},
+              {"width": 416, "style": "type225", "text": "Expected unit price"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 72, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Guest, including a matching email"},
+              {"width": 416, "style": "type228", "text": "RM 129"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Signed in, outside the group"},
+              {"width": 416, "style": "type228", "text": "RM 129"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Signed in, eligible distributor"},
+              {"width": 416, "style": "type228", "text": "RM 109"}
+            ]}
+          ]}
+        ]},
+        {"width": 692, "id": "desktop-22-4841", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Collect a DXN ID separately", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "In Settings → Storefront → Checkout, the optional Collect DXN member ID setting describes an eight-digit field. Integrating storefronts send the value as a string in cart metadata under dxn_member_id. Preserve leading zeroes.", "runs": [{"style": "type221", "text": "In "}, {"style": "type222", "text": "Settings → Storefront → Checkout"}, {"style": "type221", "text": ", the optional "}, {"style": "type222", "text": "Collect DXN member ID"}, {"style": "type221", "text": " setting describes an eight-digit field. Integrating storefronts send the value as a string in cart metadata under dxn_member_id. Preserve leading zeroes."}], "fill": true},
+          {"width": 692, "style": "type221", "text": "The Admin setting and API validation exist. The bundled storefront checkout reviewed here does not submit this field. Test the actual storefront before promising collection. An entered ID does not approve group membership, validate distributor status or award points.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-4845", "style": "layout67", "height": 223, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Remove access and retest", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Remove a customer from the eligible group when their status changes. Refresh cart prices before payment. If the price changes, show the updated total and ask the buyer to confirm. Check both an existing cart and a new session.", "fill": true},
+          {"width": 692, "style": "layout229", "height": 82, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 628, "style": "type230", "text": "Campaign subscriptions are separate. Adding someone to a pricing group does not record marketing consent."}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 294, "href": "/inventory-and-malaysian-shipping", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 270, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 270, "style": "type232", "text": "Stock & shipping", "fill": true}
+            ]}
+          ]},
+          {"width": 294, "href": "/promotions-and-checkout", "style": "layout91", "height": 42, "children": [
+            {"width": 270, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 270, "style": "type232", "text": "Offers & checkout", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 225, "children": [
+        {"width": 236, "style": "layout4", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type234", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 185, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-22-4815", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type235", "text": "Prepare the customer record"}
+          ]},
+          {"width": 236, "href": "#desktop-22-4818", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Set a retail price"}
+          ]},
+          {"width": 236, "href": "#desktop-22-4821", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Give approved members a price"}
+          ]},
+          {"width": 236, "href": "#desktop-22-4841", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Collect a DXN ID separately"}
+          ]},
+          {"width": 236, "href": "#desktop-22-4845", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Remove access and retest"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-22-4701", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-22-4903", "style": "layout0", "height": 2402, "children": [
+    {"width": 390, "id": "mobile-22-4904", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout237", "height": 2262, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 2198, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 234, "fill": true, "children": [
+          {"width": 350, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 105, "style": "type217", "text": "Selling products", "compact": true}
+          ]},
+          {"width": 350, "style": "type238", "text": "Customers and member pricing", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type239", "text": "Keep one catalog while offering approved customers their own prices. Separate customer identity, distributor approval and email consent.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout67", "height": 204, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Prepare the customer record", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Find the customer by checkout email and check Guest or Registered. A guest purchase alone cannot unlock member pricing. On a store with email codes enabled, check the verified address still matches the customer. Review distributor eligibility separately.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 177, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Set a retail price", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Open a product’s price controls. Use Edit retail prices and set the amount for each variant and currency. Check the correct region and any quantity range. A retail price is the baseline for shoppers without an applicable override.", "runs": [{"style": "type221", "text": "Open a product’s price controls. Use "}, {"style": "type222", "text": "Edit retail prices"}, {"style": "type221", "text": " and set the amount for each variant and currency. Check the correct region and any quantity range. A retail price is the baseline for shoppers without an applicable override."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 627, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Give approved members a price", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Create a group such as Distributors in Customers → Customer Groups. Add the registered customer after your own eligibility check. Under Price Lists, choose Override, target that group, add the variants and prices and make the list active. Use Sale for a temporary price change.", "runs": [{"style": "type221", "text": "Create a group such as "}, {"style": "type222", "text": "Distributors"}, {"style": "type221", "text": " in "}, {"style": "type222", "text": "Customers → Customer Groups"}, {"style": "type221", "text": ". Add the registered customer after your own eligibility check. Under "}, {"style": "type222", "text": "Price Lists"}, {"style": "type221", "text": ", choose "}, {"style": "type222", "text": "Override"}, {"style": "type221", "text": ", target that group, add the variants and prices and make the list active. Use "}, {"style": "type222", "text": "Sale"}, {"style": "type221", "text": " for a temporary price change."}], "fill": true},
+          {"width": 350, "style": "type221", "text": "Check the list’s dates, status, currency and quantity bounds. Test the same SKU and quantity in the same region with a guest and an approved account. A cart can still change after promotions and delivery.", "fill": true},
+          {"width": 350, "style": "layout138", "height": 233, "fill": true, "children": [
+            {"width": 350, "style": "layout241", "height": 42, "fill": true, "children": [
+              {"width": 112, "style": "type242", "text": "Illustrative test"},
+              {"width": 202, "style": "type243", "text": "Expected unit price"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Guest, including a matching email"},
+              {"width": 202, "style": "type246", "text": "RM 129"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Signed in, outside the group"},
+              {"width": 202, "style": "type246", "text": "RM 129"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Signed in, eligible distributor"},
+              {"width": 202, "style": "type246", "text": "RM 109"}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout67", "height": 407, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Collect a DXN ID separately", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "In Settings → Storefront → Checkout, the optional Collect DXN member ID setting describes an eight-digit field. Integrating storefronts send the value as a string in cart metadata under dxn_member_id. Preserve leading zeroes.", "runs": [{"style": "type221", "text": "In "}, {"style": "type222", "text": "Settings → Storefront → Checkout"}, {"style": "type221", "text": ", the optional "}, {"style": "type222", "text": "Collect DXN member ID"}, {"style": "type221", "text": " setting describes an eight-digit field. Integrating storefronts send the value as a string in cart metadata under dxn_member_id. Preserve leading zeroes."}], "fill": true},
+          {"width": 350, "style": "type221", "text": "The Admin setting and API validation exist. The bundled storefront checkout reviewed here does not submit this field. Test the actual storefront before promising collection. An entered ID does not approve group membership, validate distributor status or award points.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 297, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Remove access and retest", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Remove a customer from the eligible group when their status changes. Refresh cart prices before payment. If the price changes, show the updated total and ask the buyer to confirm. Check both an existing cart and a new session.", "fill": true},
+          {"width": 350, "style": "layout229", "height": 106, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "light-bulb-18-18-2555cd.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 286, "style": "type230", "text": "Campaign subscriptions are separate. Adding someone to a pricing group does not record marketing consent."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 161, "href": "/inventory-and-malaysian-shipping", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 137, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 137, "style": "type247", "text": "Stock & shipping", "fill": true}
+            ]}
+          ]},
+          {"width": 161, "href": "/promotions-and-checkout", "style": "layout91", "height": 42, "children": [
+            {"width": 137, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 137, "style": "type247", "text": "Offers & checkout", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-22-4904", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

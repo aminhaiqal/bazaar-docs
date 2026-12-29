@@ -1,0 +1,731 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-91-30552", "style": "layout0", "height": 1940, "children": [
+    {"width": 1440, "id": "desktop-91-30553", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout486", "height": 342, "fill": true, "children": [
+      {"width": 600, "style": "layout487", "height": 246, "children": [
+        {"width": 600, "style": "layout51", "height": 20, "fill": true, "children": [
+          {"width": 34, "href": "/", "style": "type426", "text": "Docs", "compact": true},
+          {"width": 13, "style": "layout5", "height": 13, "children": [
+            {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+          ]},
+          {"width": 85, "href": "/store", "style": "type192", "text": "Store guides", "compact": true}
+        ]},
+        {"width": 600, "style": "type488", "text": "Bazaar Assistant", "tag": "h1", "fill": true},
+        {"width": 600, "style": "type489", "text": "Ask about sales, find orders that need attention and review changes before they reach your store. Start in the Admin sidebar with your existing account.", "fill": true},
+        {"width": 600, "style": "layout490", "height": 32, "fill": true, "children": [
+          {"width": 205, "href": "/assistant-meet-bazaar-assistant", "style": "layout429", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 179, "style": "type430", "text": "Ask your first question"}
+          ]},
+          {"width": 203, "href": "/assistant-review-a-proposed-change", "style": "layout429", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "check-circle-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 177, "style": "type430", "text": "Review a change"}
+          ]}
+        ]}
+      ]},
+      {"width": 500, "style": "layout491", "height": 173, "children": [
+        {"width": 460, "style": "layout91", "height": 21, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "sparkles-17-17-2555cd.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 435, "style": "type492", "text": "Example stock check"}
+        ]},
+        {"width": 460, "style": "type493", "text": "“How many Iris totes can I sell today?”", "fill": true},
+        {"width": 460, "style": "layout28", "children": [], "height": 1, "fill": true},
+        {"width": 460, "style": "type230", "text": "Kedai Pagi has 8 totes on hand in Klang. Two are reserved, leaving 6 available to sell.", "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout28", "children": [], "height": 1, "fill": true},
+    {"width": 1440, "style": "layout494", "height": 1439, "fill": true, "children": [
+      {"width": 1160, "style": "layout35", "height": 34, "fill": true, "children": [
+        {"width": 212, "href": "#desktop-93-31470", "style": "layout431", "height": 34, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-down-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 149, "style": "type432", "text": "Ask about your store", "compact": true}
+        ]},
+        {"width": 201, "href": "#desktop-93-31540", "style": "layout431", "height": 34, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-down-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 104, "style": "type432", "text": "Make changes", "compact": true}
+        ]},
+        {"width": 300, "href": "#desktop-93-31647", "style": "layout431", "height": 34, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-down-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 210, "style": "type432", "text": "Personalize and troubleshoot", "compact": true}
+        ]}
+      ]},
+      {"width": 1160, "id": "desktop-93-31470", "style": "layout67", "height": 292, "fill": true, "children": [
+        {"width": 1160, "style": "layout495", "height": 40, "fill": true, "children": [
+          {"width": 17, "style": "type441", "text": "01", "compact": true},
+          {"width": 1128, "style": "type496", "text": "Ask about your store", "tag": "h2"}
+        ]},
+        {"width": 1160, "style": "layout443", "height": 112, "fill": true, "children": [
+          {"width": 571, "href": "/assistant-meet-bazaar-assistant", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "sparkles-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Meet Bazaar Assistant", "fill": true},
+              {"width": 445, "style": "type499", "text": "Open the workspace or ask about the record you’re viewing.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 571, "href": "/assistant-compare-sales-across-stores", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "layers-3-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Compare sales across stores", "fill": true},
+              {"width": 445, "style": "type499", "text": "Read your briefing by business, date and currency.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout443", "height": 112, "fill": true, "children": [
+          {"width": 571, "href": "/assistant-find-what-needs-attention", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "list-bullet-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Find what needs attention", "fill": true},
+              {"width": 445, "style": "type499", "text": "Follow up on receipts, shipping and stock alerts.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 571, "href": "/assistant-check-stock-and-plan-a-reorder", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "archive-box-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Check stock and plan a reorder", "fill": true},
+              {"width": 445, "style": "type499", "text": "Compare available units with recent SKU sales.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 1160, "id": "desktop-93-31540", "style": "layout67", "height": 418, "fill": true, "children": [
+        {"width": 1160, "style": "layout495", "height": 40, "fill": true, "children": [
+          {"width": 19, "style": "type441", "text": "02", "compact": true},
+          {"width": 1128, "style": "type496", "text": "Make changes", "tag": "h2"}
+        ]},
+        {"width": 1160, "style": "layout443", "height": 112, "fill": true, "children": [
+          {"width": 571, "href": "/assistant-review-a-proposed-change", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "check-circle-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Review a proposed change", "fill": true},
+              {"width": 445, "style": "type499", "text": "Check access, inspect a proposal and verify the result.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 571, "href": "/assistant-change-a-product-or-price", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "tag-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Change a product or price", "fill": true},
+              {"width": 445, "style": "type499", "text": "Update a single variant or the whole product.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout443", "height": 112, "fill": true, "children": [
+          {"width": 571, "href": "/assistant-correct-a-stock-count", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "building-storefront-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Correct a stock count", "fill": true},
+              {"width": 445, "style": "type499", "text": "Set the on-hand quantity at one location.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 571, "href": "/assistant-update-a-customer-or-delivery", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "user-group-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Update a customer or delivery", "fill": true},
+              {"width": 445, "style": "type499", "text": "Choose between a profile edit and a shipping correction.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout443", "height": 112, "fill": true, "children": [
+          {"width": 571, "href": "/assistant-handle-cancellations-and-payments", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "credit-card-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Handle cancellations and payments", "fill": true},
+              {"width": 445, "style": "type499", "text": "Review a cancellation, refund or payment capture.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 571, "href": "/assistant-prepare-a-campaign-or-promotion", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "receipt-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Prepare a campaign or promotion", "fill": true},
+              {"width": 445, "style": "type499", "text": "Draft an email, verify the audience and review a send.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 1160, "id": "desktop-93-31647", "style": "layout67", "height": 292, "fill": true, "children": [
+        {"width": 1160, "style": "layout495", "height": 40, "fill": true, "children": [
+          {"width": 19, "style": "type441", "text": "03", "compact": true},
+          {"width": 1128, "style": "type496", "text": "Personalize and troubleshoot", "tag": "h2"}
+        ]},
+        {"width": 1160, "style": "layout443", "height": 112, "fill": true, "children": [
+          {"width": 571, "href": "/assistant-ask-about-photos-videos-and-pdfs", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "photo-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Ask about photos, videos and PDFs", "fill": true},
+              {"width": 445, "style": "type499", "text": "Compare product media with a specification.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 571, "href": "/assistant-set-preferences-and-memories", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "book-open-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Set preferences and memories", "fill": true},
+              {"width": 445, "style": "type499", "text": "Choose a reply style and decide what Bazaar remembers.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout443", "height": 112, "fill": true, "children": [
+          {"width": 571, "href": "/assistant-schedule-a-private-reminder", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "clock-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Schedule a private reminder", "fill": true},
+              {"width": 445, "style": "type499", "text": "Add a daily or weekly report in Malaysia time.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]},
+          {"width": 571, "href": "/assistant-troubleshoot-bazaar-assistant", "style": "layout497", "height": 112, "children": [
+            {"width": 38, "style": "layout200", "height": 38, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "information-circle-21-21-2555cd.svg", "height": 21, "fill": true}
+              ]}
+            ]},
+            {"width": 445, "style": "layout42", "height": 50, "children": [
+              {"width": 445, "style": "type498", "text": "Troubleshoot Bazaar Assistant", "fill": true},
+              {"width": 445, "style": "type499", "text": "Check availability, data sharing and incomplete results.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 1160, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1160, "style": "layout500", "height": 104, "fill": true, "children": [
+        {"width": 1160, "style": "type501", "text": "Using an external assistant?", "tag": "h2", "fill": true},
+        {"width": 1160, "style": "type502", "text": "The built-in Assistant uses your Admin access. To connect ChatGPT or another compatible client, use Bazaar MCP.", "fill": true},
+        {"width": 1160, "href": "/mcp", "style": "layout429", "height": 32, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "link-17-17-2555cd.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 1134, "style": "type430", "text": "Open Bazaar MCP"}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout5", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-91-30553", "style": "layout31", "height": 84, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "style": "layout0", "height": 2852, "children": [
+    {"width": 390, "id": "mobile-91-30589", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout503", "height": 529, "fill": true, "children": [
+      {"width": 350, "style": "layout487", "height": 283, "fill": true, "children": [
+        {"width": 350, "style": "layout51", "height": 20, "fill": true, "children": [
+          {"width": 34, "href": "/", "style": "type426", "text": "Docs", "compact": true},
+          {"width": 13, "style": "layout5", "height": 13, "children": [
+            {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+          ]},
+          {"width": 85, "href": "/store", "style": "type192", "text": "Store guides", "compact": true}
+        ]},
+        {"width": 350, "style": "type504", "text": "Bazaar Assistant", "tag": "h1", "fill": true},
+        {"width": 350, "style": "type505", "text": "Ask about sales, find orders that need attention and review changes before they reach your store. Start in the Admin sidebar with your existing account.", "fill": true},
+        {"width": 350, "style": "layout171", "height": 67, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-meet-bazaar-assistant", "style": "layout429", "height": 32, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "arrow-right-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 324, "style": "type430", "text": "Ask your first question"}
+          ]},
+          {"width": 350, "href": "/assistant-review-a-proposed-change", "style": "layout429", "height": 32, "fill": true, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "check-circle-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 324, "style": "type430", "text": "Review a change"}
+          ]}
+        ]}
+      ]},
+      {"width": 350, "style": "layout506", "height": 163, "fill": true, "children": [
+        {"width": 318, "style": "layout91", "height": 21, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "sparkles-17-17-2555cd.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 293, "style": "type492", "text": "Example stock check"}
+        ]},
+        {"width": 318, "style": "type507", "text": "“How many Iris totes can I sell today?”", "fill": true},
+        {"width": 318, "style": "layout28", "children": [], "height": 1, "fill": true},
+        {"width": 318, "style": "type230", "text": "Kedai Pagi has 8 totes on hand in Klang. Two are reserved, leaving 6 available to sell.", "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout28", "children": [], "height": 1, "fill": true},
+    {"width": 390, "style": "layout508", "height": 2182, "fill": true, "children": [
+      {"width": 350, "style": "layout1", "height": 102, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-93-31795", "style": "layout431", "height": 34, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-down-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 149, "style": "type432", "text": "Ask about your store", "compact": true}
+        ]},
+        {"width": 350, "href": "#mobile-93-31867", "style": "layout431", "height": 34, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-down-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 104, "style": "type432", "text": "Make changes", "compact": true}
+        ]},
+        {"width": 350, "href": "#mobile-93-31977", "style": "layout431", "height": 34, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-down-mini-16-16-2555cd.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 210, "style": "type432", "text": "Personalize and troubleshoot", "compact": true}
+        ]}
+      ]},
+      {"width": 350, "id": "mobile-93-31795", "style": "layout509", "height": 483, "fill": true, "children": [
+        {"width": 350, "style": "layout495", "height": 35, "fill": true, "children": [
+          {"width": 17, "style": "type441", "text": "01", "compact": true},
+          {"width": 318, "style": "type510", "text": "Ask about your store", "tag": "h2"}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-meet-bazaar-assistant", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "sparkles-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Meet Bazaar Assistant", "fill": true},
+              {"width": 248, "style": "type499", "text": "Open the workspace or ask about the record you’re viewing.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-compare-sales-across-stores", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "layers-3-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Compare sales across stores", "fill": true},
+              {"width": 248, "style": "type499", "text": "Read your briefing by business, date and currency.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-find-what-needs-attention", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "list-bullet-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Find what needs attention", "fill": true},
+              {"width": 248, "style": "type499", "text": "Follow up on receipts, shipping and stock alerts.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-check-stock-and-plan-a-reorder", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "archive-box-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Check stock and plan a reorder", "fill": true},
+              {"width": 248, "style": "type499", "text": "Compare available units with recent SKU sales.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 350, "id": "mobile-93-31867", "style": "layout509", "height": 730, "fill": true, "children": [
+        {"width": 350, "style": "layout495", "height": 35, "fill": true, "children": [
+          {"width": 19, "style": "type441", "text": "02", "compact": true},
+          {"width": 318, "style": "type510", "text": "Make changes", "tag": "h2"}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-review-a-proposed-change", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "check-circle-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Review a proposed change", "fill": true},
+              {"width": 248, "style": "type499", "text": "Check access, inspect a proposal and verify the result.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-change-a-product-or-price", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "tag-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Change a product or price", "fill": true},
+              {"width": 248, "style": "type499", "text": "Update a single variant or the whole product.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-correct-a-stock-count", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "building-storefront-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Correct a stock count", "fill": true},
+              {"width": 248, "style": "type499", "text": "Set the on-hand quantity at one location.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-update-a-customer-or-delivery", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "user-group-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Update a customer or delivery", "fill": true},
+              {"width": 248, "style": "type499", "text": "Choose between a profile edit and a shipping correction.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 124, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-handle-cancellations-and-payments", "style": "layout511", "height": 124, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "credit-card-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 92, "children": [
+              {"width": 248, "style": "type512", "text": "Handle cancellations and payments", "fill": true},
+              {"width": 248, "style": "type499", "text": "Review a cancellation, refund or payment capture.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-prepare-a-campaign-or-promotion", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "receipt-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Prepare a campaign or promotion", "fill": true},
+              {"width": 248, "style": "type499", "text": "Draft an email, verify the audience and review a send.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 350, "id": "mobile-93-31977", "style": "layout509", "height": 506, "fill": true, "children": [
+        {"width": 350, "style": "layout495", "height": 35, "fill": true, "children": [
+          {"width": 19, "style": "type441", "text": "03", "compact": true},
+          {"width": 318, "style": "type510", "text": "Personalize and troubleshoot", "tag": "h2"}
+        ]},
+        {"width": 350, "style": "layout443", "height": 124, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-ask-about-photos-videos-and-pdfs", "style": "layout511", "height": 124, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "photo-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 92, "children": [
+              {"width": 248, "style": "type512", "text": "Ask about photos, videos and PDFs", "fill": true},
+              {"width": 248, "style": "type499", "text": "Compare product media with a specification.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-set-preferences-and-memories", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "book-open-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Set preferences and memories", "fill": true},
+              {"width": 248, "style": "type499", "text": "Choose a reply style and decide what Bazaar remembers.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-schedule-a-private-reminder", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "clock-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Schedule a private reminder", "fill": true},
+              {"width": 248, "style": "type499", "text": "Add a daily or weekly report in Malaysia time.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 350, "style": "layout443", "height": 101, "fill": true, "children": [
+          {"width": 350, "href": "/assistant-troubleshoot-bazaar-assistant", "style": "layout511", "height": 101, "fill": true, "children": [
+            {"width": 34, "style": "layout200", "height": 34, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "information-circle-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 248, "style": "layout42", "height": 69, "children": [
+              {"width": 248, "style": "type512", "text": "Troubleshoot Bazaar Assistant", "fill": true},
+              {"width": 248, "style": "type499", "text": "Check availability, data sharing and incomplete results.", "fill": true}
+            ]},
+            {"width": 18, "style": "layout5", "height": 18, "children": [
+              {"width": 18, "image": "chevron-right-mini-18-18-40404a.svg", "height": 18, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 350, "style": "layout500", "height": 149, "fill": true, "children": [
+        {"width": 350, "style": "type399", "text": "Using an external assistant?", "tag": "h2", "fill": true},
+        {"width": 350, "style": "type502", "text": "The built-in Assistant uses your Admin access. To connect ChatGPT or another compatible client, use Bazaar MCP.", "fill": true},
+        {"width": 350, "href": "/mcp", "style": "layout429", "height": 32, "fill": true, "children": [
+          {"width": 17, "style": "layout5", "height": 17, "children": [
+            {"width": 17, "image": "link-17-17-2555cd.svg", "height": 17, "fill": true}
+          ]},
+          {"width": 324, "style": "type430", "text": "Open Bazaar MCP"}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout5", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-91-30589", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

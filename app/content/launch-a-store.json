@@ -1,0 +1,423 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-22-3394", "style": "layout0", "height": 1893, "children": [
+    {"width": 1440, "id": "desktop-22-3395", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 84, "href": "/store", "style": "layout10", "height": 72, "children": [
+                {"width": 84, "style": "type11", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 88, "href": "/api", "style": "layout5", "height": 72, "children": [
+                {"width": 88, "style": "type12", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout210", "height": 1735, "fill": true, "children": [
+      {"width": 264, "style": "layout1", "height": 1074, "children": [
+        {"width": 245, "style": "layout211", "height": 1074, "children": [
+          {"width": 224, "href": "/all-guides", "style": "layout4", "height": 32, "children": [
+            {"width": 17, "style": "layout5", "height": 17, "children": [
+              {"width": 17, "image": "book-open-17-17-2555cd.svg", "height": 17, "fill": true}
+            ]},
+            {"width": 73, "style": "type212", "text": "All guides", "compact": true}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 101, "style": "type124", "text": "Getting started", "compact": true}
+            ]},
+            {"width": 224, "href": "/what-bazaar-does", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 67, "style": "type86", "text": "Use cases", "compact": true}
+            ]},
+            {"width": 224, "href": "/accounts-and-team-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Accounts & roles", "compact": true}
+            ]},
+            {"width": 224, "href": "/launch-a-store", "style": "layout214", "height": 36, "fill": true, "children": [
+              {"width": 111, "style": "type88", "text": "Launch checklist", "compact": true}
+            ]},
+            {"width": 224, "href": "/storefront-and-content", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 132, "style": "type86", "text": "Storefront & content", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Selling products", "compact": true}
+            ]},
+            {"width": 224, "href": "/products-and-variants", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 51, "style": "type86", "text": "Catalog", "compact": true}
+            ]},
+            {"width": 224, "href": "/inventory-and-malaysian-shipping", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 109, "style": "type86", "text": "Stock & shipping", "compact": true}
+            ]},
+            {"width": 224, "href": "/customers-and-member-pricing", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 102, "style": "type86", "text": "Member pricing", "compact": true}
+            ]},
+            {"width": 224, "href": "/promotions-and-checkout", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 117, "style": "type86", "text": "Offers & checkout", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 107, "style": "type124", "text": "Daily operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/duitnow-qr-payments", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 79, "style": "type86", "text": "DuitNow QR", "compact": true}
+            ]},
+            {"width": 224, "href": "/orders-delivery-and-returns", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 110, "style": "type86", "text": "Order operations", "compact": true}
+            ]},
+            {"width": 224, "href": "/sales-and-profitability", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 96, "style": "type86", "text": "Sales analytics", "compact": true}
+            ]},
+            {"width": 224, "href": "/email-and-customer-messages", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 121, "style": "type86", "text": "Email & campaigns", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 80, "style": "type124", "text": "Integrations", "compact": true}
+            ]},
+            {"width": 224, "href": "/connected-services-and-media", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 130, "style": "type86", "text": "Connected services", "compact": true}
+            ]},
+            {"width": 224, "href": "/channels-keys-and-api-access", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 106, "style": "type86", "text": "Keys & channels", "compact": true}
+            ]},
+            {"width": 224, "href": "/build-a-custom-storefront", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 61, "style": "type86", "text": "Store API", "compact": true}
+            ]},
+            {"width": 224, "href": "/retail-pos-integration", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 68, "style": "type86", "text": "Retail POS", "compact": true}
+            ]}
+          ]},
+          {"width": 224, "style": "layout171", "height": 180, "children": [
+            {"width": 224, "style": "layout213", "height": 24, "fill": true, "children": [
+              {"width": 145, "style": "type124", "text": "Automation & support", "compact": true}
+            ]},
+            {"width": 224, "href": "/send-and-receive-webhooks", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 69, "style": "type86", "text": "Webhooks", "compact": true}
+            ]},
+            {"width": 224, "href": "/connect-an-ai-assistant", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 113, "style": "type86", "text": "MCP & assistants", "compact": true}
+            ]},
+            {"width": 224, "href": "/operating-a-bazaar-deployment", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 78, "style": "type86", "text": "Deployment", "compact": true}
+            ]},
+            {"width": 224, "href": "/troubleshooting-by-symptom", "style": "layout215", "height": 36, "fill": true, "children": [
+              {"width": 105, "style": "type86", "text": "Troubleshooting", "compact": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 692, "style": "layout89", "height": 1635, "children": [
+        {"width": 692, "style": "layout216", "height": 131, "fill": true, "children": [
+          {"width": 692, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 99, "style": "type217", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 692, "style": "type218", "text": "Launch a store", "tag": "h1", "fill": true},
+          {"width": 692, "style": "type219", "text": "Take a private self-serve storefront from first sign-in to a tested, public checkout.", "fill": true}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "id": "desktop-22-3509", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Prepare the business", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Open Store setup → Business identity. Confirm the name, nature of business, address, website and social links. Use manual entry if Google Maps is unavailable. Save the details and check the logo separately if its upload failed.", "runs": [{"style": "type221", "text": "Open "}, {"style": "type222", "text": "Store setup → Business identity"}, {"style": "type221", "text": ". Confirm the name, nature of business, address, website and social links. Use manual entry if Google Maps is unavailable. Save the details and check the logo separately if its upload failed."}], "fill": true},
+          {"width": 692, "style": "type221", "text": "New self-serve provisioning prepares MYR and a Malaysia region with the System payment provider. Existing and operator-managed stores can differ. The identity form saves separately from the three launch checks.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-3513", "style": "layout67", "height": 342, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Complete the launch checks", "tag": "h2", "fill": true},
+          {"width": 692, "style": "layout138", "height": 201, "fill": true, "children": [
+            {"width": 692, "style": "layout223", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type224", "text": "Checklist item"},
+              {"width": 416, "style": "type225", "text": "What the server checks"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Products"},
+              {"width": 416, "style": "type228", "text": "At least one published product"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Shipping"},
+              {"width": 416, "style": "type228", "text": "At least one shipping option"}
+            ]},
+            {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 692, "style": "layout226", "height": 49, "fill": true, "children": [
+              {"width": 218, "style": "type227", "text": "Payment"},
+              {"width": 416, "style": "type228", "text": "A merchant QR image is configured"}
+            ]}
+          ]},
+          {"width": 692, "style": "type221", "text": "Start with Products. Add a priced variant with an image, stock and the correct sales channel. In Settings → Locations & Shipping, configure a location, delivery coverage and rate. In Settings → Payment Method, save the correct merchant DuitNow QR.", "runs": [{"style": "type221", "text": "Start with "}, {"style": "type222", "text": "Products"}, {"style": "type221", "text": ". Add a priced variant with an image, stock and the correct sales channel. In "}, {"style": "type222", "text": "Settings → Locations & Shipping"}, {"style": "type221", "text": ", configure a location, delivery coverage and rate. In "}, {"style": "type222", "text": "Settings → Payment Method"}, {"style": "type221", "text": ", save the correct merchant DuitNow QR."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-3532", "style": "layout67", "height": 222, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Test what the checks cannot see", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "The checklist checks existence. A published product might be unavailable in the customer’s channel and a shipping option might cover only one state. Use the private preview to choose a variant, change its quantity and confirm the price.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Enter a representative address for each zone. Confirm the delivery option and total. Check the merchant shown by the QR against your business. Use a controlled test order for a complete payment and fulfilment rehearsal.", "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-3536", "style": "layout67", "height": 195, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "Publish and check the public view", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Once all three checks pass and the storefront address is configured, choose Go live and look for Live. Test the public shop signed out. Owners using a custom hostname should also confirm its primary address and HTTPS status in Settings → Domains.", "fill": true},
+          {"width": 692, "style": "type221", "text": "Before launch the managed storefront shows Coming soon outside the preview session. The preview link grants temporary access. Share the normal public link with customers.", "runs": [{"style": "type221", "text": "Before launch the managed storefront shows "}, {"style": "type222", "text": "Coming soon"}, {"style": "type221", "text": " outside the preview session. The preview link grants temporary access. Share the normal public link with customers."}], "fill": true}
+        ]},
+        {"width": 692, "id": "desktop-22-3540", "style": "layout67", "height": 223, "fill": true, "children": [
+          {"width": 692, "style": "type220", "text": "If you cannot go live", "tag": "h2", "fill": true},
+          {"width": 692, "style": "type221", "text": "Reopen the outstanding check or verify the storefront URL. If provisioning paused before Admin opened, retry from Your businesses. Operator-managed stores may use a separate launch process.", "fill": true},
+          {"width": 692, "style": "layout248", "height": 82, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 628, "style": "type230", "text": "Publishing exposes the shop to visitors. Arrange the test order, support inbox and staff handoff before opening it."}
+          ]}
+        ]},
+        {"width": 692, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 692, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 294, "href": "/accounts-and-team-access", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 270, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 270, "style": "type232", "text": "Accounts & roles", "fill": true}
+            ]}
+          ]},
+          {"width": 294, "href": "/storefront-and-content", "style": "layout91", "height": 42, "children": [
+            {"width": 270, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 270, "style": "type232", "text": "Storefront & content", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 236, "style": "layout123", "height": 246, "children": [
+        {"width": 236, "style": "layout4", "height": 24, "fill": true, "children": [
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "list-bullet-16-16-616572.svg", "height": 16, "fill": true}
+          ]},
+          {"width": 83, "style": "type234", "text": "On this page", "compact": true}
+        ]},
+        {"width": 236, "style": "layout1", "height": 206, "fill": true, "children": [
+          {"width": 236, "href": "#desktop-22-3509", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type235", "text": "Prepare the business"}
+          ]},
+          {"width": 236, "href": "#desktop-22-3513", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Complete the launch checks"}
+          ]},
+          {"width": 236, "href": "#desktop-22-3532", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Test what the checks cannot see"}
+          ]},
+          {"width": 236, "href": "#desktop-22-3536", "style": "layout125", "height": 58, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "Publish and check the public view"}
+          ]},
+          {"width": 236, "href": "#desktop-22-3540", "style": "layout125", "height": 37, "fill": true, "children": [
+            {"width": 216, "style": "type236", "text": "If you cannot go live"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout49", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-22-3395", "style": "layout31", "height": 84, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "id": "mobile-22-3603", "style": "layout0", "height": 2340, "children": [
+    {"width": 390, "id": "mobile-22-3604", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout237", "height": 2200, "fill": true, "children": [
+      {"width": 350, "style": "layout80", "height": 2136, "fill": true, "children": [
+        {"width": 350, "style": "layout216", "height": 144, "fill": true, "children": [
+          {"width": 350, "style": "layout191", "height": 24, "fill": true, "children": [
+            {"width": 34, "href": "/", "style": "type92", "text": "Docs", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 66, "href": "/all-guides", "style": "type92", "text": "All guides", "compact": true},
+            {"width": 13, "style": "layout5", "height": 13, "children": [
+              {"width": 13, "image": "chevron-right-mini-13-13-616572.svg", "height": 13, "fill": true}
+            ]},
+            {"width": 99, "style": "type217", "text": "Getting started", "compact": true}
+          ]},
+          {"width": 350, "style": "type238", "text": "Launch a store", "tag": "h1", "fill": true},
+          {"width": 350, "style": "type239", "text": "Take a private self-serve storefront from first sign-in to a tested, public checkout.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout67", "height": 353, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Prepare the business", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Open Store setup → Business identity. Confirm the name, nature of business, address, website and social links. Use manual entry if Google Maps is unavailable. Save the details and check the logo separately if its upload failed.", "runs": [{"style": "type221", "text": "Open "}, {"style": "type222", "text": "Store setup → Business identity"}, {"style": "type221", "text": ". Confirm the name, nature of business, address, website and social links. Use manual entry if Google Maps is unavailable. Save the details and check the logo separately if its upload failed."}], "fill": true},
+          {"width": 350, "style": "type221", "text": "New self-serve provisioning prepares MYR and a Malaysia region with the System payment provider. Existing and operator-managed stores can differ. The identity form saves separately from the three launch checks.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 411, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Complete the launch checks", "tag": "h2", "fill": true},
+          {"width": 350, "style": "layout138", "height": 193, "fill": true, "children": [
+            {"width": 350, "style": "layout241", "height": 42, "fill": true, "children": [
+              {"width": 112, "style": "type242", "text": "Checklist item"},
+              {"width": 202, "style": "type243", "text": "What the server checks"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 42, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Products"},
+              {"width": 202, "style": "type246", "text": "At least one published product"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 42, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Shipping"},
+              {"width": 202, "style": "type246", "text": "At least one shipping option"}
+            ]},
+            {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+            {"width": 350, "style": "layout244", "height": 62, "fill": true, "children": [
+              {"width": 112, "style": "type245", "text": "Payment"},
+              {"width": 202, "style": "type246", "text": "A merchant QR image is configured"}
+            ]}
+          ]},
+          {"width": 350, "style": "type221", "text": "Start with Products. Add a priced variant with an image, stock and the correct sales channel. In Settings → Locations & Shipping, configure a location, delivery coverage and rate. In Settings → Payment Method, save the correct merchant DuitNow QR.", "runs": [{"style": "type221", "text": "Start with "}, {"style": "type222", "text": "Products"}, {"style": "type221", "text": ". Add a priced variant with an image, stock and the correct sales channel. In "}, {"style": "type222", "text": "Settings → Locations & Shipping"}, {"style": "type221", "text": ", configure a location, delivery coverage and rate. In "}, {"style": "type222", "text": "Settings → Payment Method"}, {"style": "type221", "text": ", save the correct merchant DuitNow QR."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 353, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Test what the checks cannot see", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "The checklist checks existence. A published product might be unavailable in the customer’s channel and a shipping option might cover only one state. Use the private preview to choose a variant, change its quantity and confirm the price.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Enter a representative address for each zone. Confirm the delivery option and total. Check the merchant shown by the QR against your business. Use a controlled test order for a complete payment and fulfilment rehearsal.", "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 326, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "Publish and check the public view", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Once all three checks pass and the storefront address is configured, choose Go live and look for Live. Test the public shop signed out. Owners using a custom hostname should also confirm its primary address and HTTPS status in Settings → Domains.", "fill": true},
+          {"width": 350, "style": "type221", "text": "Before launch the managed storefront shows Coming soon outside the preview session. The preview link grants temporary access. Share the normal public link with customers.", "runs": [{"style": "type221", "text": "Before launch the managed storefront shows "}, {"style": "type222", "text": "Coming soon"}, {"style": "type221", "text": " outside the preview session. The preview link grants temporary access. Share the normal public link with customers."}], "fill": true}
+        ]},
+        {"width": 350, "style": "layout67", "height": 297, "fill": true, "children": [
+          {"width": 350, "style": "type240", "text": "If you cannot go live", "tag": "h2", "fill": true},
+          {"width": 350, "style": "type221", "text": "Reopen the outstanding check or verify the storefront URL. If provisioning paused before Admin opened, retry from Your businesses. Operator-managed stores may use a separate launch process.", "fill": true},
+          {"width": 350, "style": "layout248", "height": 106, "fill": true, "children": [
+            {"width": 20, "style": "layout5", "height": 24, "children": [
+              {"width": 18, "style": "layout5", "height": 18, "children": [
+                {"width": 18, "image": "exclamation-circle-18-18-995019.svg", "height": 18, "fill": true}
+              ]}
+            ]},
+            {"width": 286, "style": "type230", "text": "Publishing exposes the shop to visitors. Arrange the test order, support inbox and staff handoff before opening it."}
+          ]}
+        ]},
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout231", "height": 42, "fill": true, "children": [
+          {"width": 161, "href": "/accounts-and-team-access", "style": "layout91", "height": 42, "children": [
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-left-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]},
+            {"width": 137, "style": "layout171", "height": 42, "children": [
+              {"width": 50, "style": "type120", "text": "Previous", "compact": true},
+              {"width": 137, "style": "type247", "text": "Accounts & roles", "fill": true}
+            ]}
+          ]},
+          {"width": 161, "href": "/storefront-and-content", "style": "layout91", "height": 42, "children": [
+            {"width": 137, "style": "layout233", "height": 42, "children": [
+              {"width": 27, "style": "type120", "text": "Next", "compact": true},
+              {"width": 137, "style": "type247", "text": "Storefront & content", "align": "right", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "arrow-right-16-16-2555cd.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout73", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-22-3604", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}

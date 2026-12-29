@@ -1,0 +1,917 @@
+{
+  "desktop": {"width": 1440, "id": "desktop-30-6645", "style": "layout0", "height": 1743, "children": [
+    {"width": 1440, "id": "desktop-30-6646", "style": "layout0", "height": 73, "fill": true, "children": [
+      {"width": 1440, "style": "layout1", "height": 73, "fill": true, "children": [
+        {"width": 1440, "style": "layout74", "height": 72, "fill": true, "children": [
+          {"width": 589, "style": "layout3", "height": 72, "children": [
+            {"width": 175, "href": "/", "style": "layout4", "height": 36, "children": [
+              {"width": 32, "style": "layout5", "height": 32, "children": [
+                {"width": 32, "image": "branding-axelyn-32-32-f5f5f5.svg", "height": 32, "fill": true}
+              ]},
+              {"width": 66, "style": "type6", "text": "Bazaar", "compact": true},
+              {"width": 8, "style": "type7", "text": "/", "compact": true},
+              {"width": 42, "style": "type8", "text": "Docs", "compact": true}
+            ]},
+            {"width": 362, "style": "layout9", "height": 72, "children": [
+              {"width": 62, "href": "/", "style": "layout5", "height": 72, "children": [
+                {"width": 62, "style": "type12", "text": "Overview", "compact": true, "fill": true}
+              ]},
+              {"width": 83, "href": "/store", "style": "layout5", "height": 72, "children": [
+                {"width": 83, "style": "type12", "text": "Store guides", "compact": true, "fill": true}
+              ]},
+              {"width": 89, "href": "/api", "style": "layout10", "height": 72, "children": [
+                {"width": 89, "style": "type11", "text": "API reference", "compact": true, "fill": true}
+              ]},
+              {"width": 32, "href": "/mcp", "style": "layout5", "height": 72, "children": [
+                {"width": 32, "style": "type12", "text": "MCP", "compact": true, "fill": true}
+              ]}
+            ]}
+          ]},
+          {"width": 250, "style": "layout13", "height": 37, "children": [
+            {"width": 250, "href": "/search-suggestions", "style": "layout75", "height": 37, "fill": true, "children": [
+              {"width": 99, "style": "layout4", "height": 22, "children": [
+                {"width": 15, "style": "layout5", "height": 15, "children": [
+                  {"width": 15, "image": "magnifying-glass-15-15-616572.svg", "height": 15, "fill": true}
+                ]},
+                {"width": 75, "style": "type76", "text": "Search docs", "compact": true}
+              ]},
+              {"width": 36, "style": "layout77", "height": 22, "children": [
+                {"width": 22, "style": "type78", "text": "⌘ K", "compact": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout256", "height": 359, "fill": true, "children": [
+      {"width": 1160, "style": "layout51", "height": 24, "fill": true, "children": [
+        {"width": 34, "href": "/", "style": "type257", "text": "Docs", "compact": true},
+        {"width": 14, "style": "layout5", "height": 14, "children": [
+          {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+        ]},
+        {"width": 91, "style": "type192", "text": "API reference", "compact": true}
+      ]},
+      {"width": 1160, "style": "type258", "text": "API reference", "tag": "h1", "fill": true},
+      {"width": 775, "style": "type259", "text": "Browse 545 API operations and 87 webhook topics. Find request fields, success codes and examples for your integration."},
+      {"width": 1160, "style": "layout260", "height": 96, "fill": true, "children": [
+        {"width": 572, "href": "/api-webhook-topics", "style": "layout261", "height": 88, "children": [
+          {"width": 40, "style": "layout37", "height": 40, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "link-22-22-2555cd.svg", "height": 22, "fill": true}
+            ]}
+          ]},
+          {"width": 444, "style": "layout119", "height": 48, "children": [
+            {"width": 444, "style": "type262", "text": "Webhook topics", "fill": true},
+            {"width": 444, "style": "type263", "text": "87 events grouped by resource", "fill": true}
+          ]},
+          {"width": 18, "style": "layout5", "height": 18, "children": [
+            {"width": 18, "image": "arrow-right-18-18-2555cd.svg", "height": 18, "fill": true}
+          ]}
+        ]},
+        {"width": 572, "href": "/list-products", "style": "layout261", "height": 88, "children": [
+          {"width": 40, "style": "layout37", "height": 40, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "command-line-22-22-2555cd.svg", "height": 22, "fill": true}
+            ]}
+          ]},
+          {"width": 444, "style": "layout119", "height": 48, "children": [
+            {"width": 444, "style": "type262", "text": "List products example", "fill": true},
+            {"width": 444, "style": "type263", "text": "cURL request and JSON response", "fill": true}
+          ]},
+          {"width": 18, "style": "layout5", "height": 18, "children": [
+            {"width": 18, "image": "arrow-right-18-18-2555cd.svg", "height": 18, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout28", "children": [], "height": 1, "fill": true},
+    {"width": 1440, "style": "layout264", "height": 1225, "fill": true, "children": [
+      {"width": 1160, "style": "layout67", "height": 132, "fill": true, "children": [
+        {"width": 1160, "style": "layout265", "height": 38, "fill": true, "children": [
+          {"width": 106, "style": "type266", "text": "Store API", "tag": "h2", "compact": true},
+          {"width": 91, "style": "type267", "text": "62 operations", "compact": true}
+        ]},
+        {"width": 1160, "style": "layout268", "height": 80, "fill": true, "children": [
+          {"width": 377, "href": "/api-catalog-content", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "tag-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Catalog & content", "fill": true},
+              {"width": 261, "style": "type176", "text": "25 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-carts-checkout", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "shopping-bag-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Carts & checkout", "fill": true},
+              {"width": 261, "style": "type176", "text": "19 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-customer-accounts", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "user-group-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Customer accounts", "fill": true},
+              {"width": 261, "style": "type176", "text": "18 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 1160, "style": "layout67", "height": 132, "fill": true, "children": [
+        {"width": 1160, "style": "layout265", "height": 38, "fill": true, "children": [
+          {"width": 222, "style": "type266", "text": "Auth & QR payment", "tag": "h2", "compact": true},
+          {"width": 91, "style": "type267", "text": "24 operations", "compact": true}
+        ]},
+        {"width": 1160, "style": "layout268", "height": 80, "fill": true, "children": [
+          {"width": 573, "href": "/api-authentication", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "key-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 457, "style": "layout119", "height": 44, "children": [
+              {"width": 457, "style": "type270", "text": "Authentication", "fill": true},
+              {"width": 457, "style": "type176", "text": "21 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 573, "href": "/api-hosted-qr-payment", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "credit-card-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 457, "style": "layout119", "height": 44, "children": [
+              {"width": 457, "style": "type270", "text": "Hosted QR payment", "fill": true},
+              {"width": 457, "style": "type176", "text": "3 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 1160, "style": "layout67", "height": 602, "fill": true, "children": [
+        {"width": 1160, "style": "layout265", "height": 38, "fill": true, "children": [
+          {"width": 119, "style": "type266", "text": "Admin API", "tag": "h2", "compact": true},
+          {"width": 100, "style": "type267", "text": "459 operations", "compact": true}
+        ]},
+        {"width": 1160, "style": "layout268", "height": 80, "fill": true, "children": [
+          {"width": 377, "href": "/api-products-variants", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "tag-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Products & variants", "fill": true},
+              {"width": 261, "style": "type176", "text": "26 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-catalog-structure", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "layers-3-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Catalog structure", "fill": true},
+              {"width": 261, "style": "type176", "text": "37 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-pricing-promotions", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "tag-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Pricing & promotions", "fill": true},
+              {"width": 261, "style": "type176", "text": "32 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout268", "height": 80, "fill": true, "children": [
+          {"width": 377, "href": "/api-inventory-channels", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "archive-box-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Inventory & channels", "fill": true},
+              {"width": 261, "style": "type176", "text": "31 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-customers-email", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "user-group-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Customers & email", "fill": true},
+              {"width": 261, "style": "type176", "text": "33 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-orders-delivery", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "receipt-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Orders & delivery", "fill": true},
+              {"width": 261, "style": "type176", "text": "27 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout268", "height": 80, "fill": true, "children": [
+          {"width": 377, "href": "/api-drafts-order-edits", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "document-text-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Drafts & order edits", "fill": true},
+              {"width": 261, "style": "type176", "text": "33 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-payments-retail-pos", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "credit-card-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Payments & retail POS", "fill": true},
+              {"width": 261, "style": "type176", "text": "21 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-returns", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "arrow-turn-up-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Returns", "fill": true},
+              {"width": 261, "style": "type176", "text": "27 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout268", "height": 80, "fill": true, "children": [
+          {"width": 377, "href": "/api-claims", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "information-circle-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Claims", "fill": true},
+              {"width": 261, "style": "type176", "text": "21 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-exchanges", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "layers-3-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Exchanges", "fill": true},
+              {"width": 261, "style": "type176", "text": "18 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-shipping-fulfilment", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "truck-fast-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Shipping & fulfilment", "fill": true},
+              {"width": 261, "style": "type176", "text": "26 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout268", "height": 80, "fill": true, "children": [
+          {"width": 377, "href": "/api-regions-taxes", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "building-storefront-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Regions & taxes", "fill": true},
+              {"width": 261, "style": "type176", "text": "31 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-storefront-media", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "photo-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Storefront & media", "fill": true},
+              {"width": 261, "style": "type176", "text": "23 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-access-audit", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "key-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Access & audit", "fill": true},
+              {"width": 261, "style": "type176", "text": "29 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]},
+        {"width": 1160, "style": "layout268", "height": 80, "fill": true, "children": [
+          {"width": 377, "href": "/api-connectors-webhooks", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "link-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Connectors & webhooks", "fill": true},
+              {"width": 261, "style": "type176", "text": "14 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-admin-workspace", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "layers-3-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Admin workspace", "fill": true},
+              {"width": 261, "style": "type176", "text": "16 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]},
+          {"width": 377, "href": "/api-search-workflows", "style": "layout269", "height": 80, "children": [
+            {"width": 36, "style": "layout200", "height": 36, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "command-line-19-19-2555cd.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 261, "style": "layout119", "height": 44, "children": [
+              {"width": 261, "style": "type270", "text": "Search & workflows", "fill": true},
+              {"width": 261, "style": "type176", "text": "14 operations", "fill": true}
+            ]},
+            {"width": 16, "style": "layout5", "height": 16, "children": [
+              {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]},
+      {"width": 1160, "style": "layout19", "height": 133, "fill": true, "children": [
+        {"width": 1160, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 1160, "style": "layout271", "height": 120, "fill": true, "children": [
+          {"width": 139, "style": "type272", "text": "Before you start", "compact": true},
+          {"width": 820, "style": "type273", "text": "Reviewed on 29 December 2026. The total covers Store, Auth, hosted QR and Admin routes. Authentication also documents two private email code routes separately. Check access for the selected business."},
+          {"width": 237, "href": "/channels-keys-and-api-access", "style": "type187", "text": "Channels, keys and API access  →", "compact": true}
+        ]}
+      ]}
+    ]},
+    {"width": 1440, "style": "layout1", "height": 85, "fill": true, "children": [
+      {"width": 1440, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 1440, "style": "layout5", "height": 84, "fill": true, "children": [
+        {"width": 1160, "href": "#desktop-30-6646", "style": "layout31", "height": 84, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "mobile": {"width": 390, "style": "layout0", "height": 2896, "children": [
+    {"width": 390, "id": "mobile-30-6682", "style": "layout0", "height": 65, "fill": true, "children": [
+      {"width": 390, "style": "layout1", "height": 65, "fill": true, "children": [
+        {"width": 390, "style": "layout53", "height": 64, "fill": true, "children": [
+          {"width": 154, "style": "layout3", "height": 32, "children": [
+            {"width": 154, "href": "/", "style": "layout54", "height": 32, "fill": true, "children": [
+              {"width": 28, "style": "layout5", "height": 28, "children": [
+                {"width": 28, "image": "branding-axelyn-28-28-f5f5f5.svg", "height": 28, "fill": true}
+              ]},
+              {"width": 58, "style": "type55", "text": "Bazaar", "compact": true},
+              {"width": 7, "style": "type56", "text": "/", "compact": true},
+              {"width": 37, "style": "type57", "text": "Docs", "compact": true}
+            ]}
+          ]},
+          {"width": 84, "style": "layout58", "height": 42, "children": [
+            {"width": 40, "href": "/search-suggestions", "style": "layout5", "height": 42, "children": [
+              {"width": 19, "style": "layout5", "height": 19, "children": [
+                {"width": 19, "image": "magnifying-glass-19-19-18181b.svg", "height": 19, "fill": true}
+              ]}
+            ]},
+            {"width": 40, "href": "/menu", "style": "layout5", "height": 42, "children": [
+              {"width": 21, "style": "layout5", "height": 21, "children": [
+                {"width": 21, "image": "bars-three-21-21-18181b.svg", "height": 21, "fill": true}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true}
+      ]}
+    ]},
+    {"width": 390, "style": "layout274", "height": 399, "fill": true, "children": [
+      {"width": 350, "style": "layout51", "height": 24, "fill": true, "children": [
+        {"width": 34, "href": "/", "style": "type257", "text": "Docs", "compact": true},
+        {"width": 14, "style": "layout5", "height": 14, "children": [
+          {"width": 14, "image": "chevron-right-mini-14-14-616572.svg", "height": 14, "fill": true}
+        ]},
+        {"width": 91, "style": "type192", "text": "API reference", "compact": true}
+      ]},
+      {"width": 350, "style": "type275", "text": "API reference", "tag": "h1", "fill": true},
+      {"width": 350, "style": "type276", "text": "Browse 545 API operations and 87 webhook topics. Find request fields, success codes and examples for your integration.", "fill": true},
+      {"width": 350, "style": "layout277", "height": 168, "fill": true, "children": [
+        {"width": 350, "href": "/api-webhook-topics", "style": "layout278", "height": 75, "fill": true, "children": [
+          {"width": 40, "style": "layout37", "height": 40, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "link-22-22-2555cd.svg", "height": 22, "fill": true}
+            ]}
+          ]},
+          {"width": 240, "style": "layout119", "height": 45, "children": [
+            {"width": 240, "style": "type279", "text": "Webhook topics", "fill": true},
+            {"width": 240, "style": "type107", "text": "87 events grouped by resource", "fill": true}
+          ]},
+          {"width": 18, "style": "layout5", "height": 18, "children": [
+            {"width": 18, "image": "arrow-right-18-18-2555cd.svg", "height": 18, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/list-products", "style": "layout278", "height": 75, "fill": true, "children": [
+          {"width": 40, "style": "layout37", "height": 40, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "command-line-22-22-2555cd.svg", "height": 22, "fill": true}
+            ]}
+          ]},
+          {"width": 240, "style": "layout119", "height": 45, "children": [
+            {"width": 240, "style": "type279", "text": "List products example", "fill": true},
+            {"width": 240, "style": "type107", "text": "cURL request and JSON response", "fill": true}
+          ]},
+          {"width": 18, "style": "layout5", "height": 18, "children": [
+            {"width": 18, "image": "arrow-right-18-18-2555cd.svg", "height": 18, "fill": true}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout28", "children": [], "height": 1, "fill": true},
+    {"width": 390, "style": "layout280", "height": 2356, "fill": true, "children": [
+      {"width": 350, "style": "layout60", "height": 280, "fill": true, "children": [
+        {"width": 350, "style": "layout265", "height": 34, "fill": true, "children": [
+          {"width": 88, "style": "type281", "text": "Store API", "tag": "h2", "compact": true},
+          {"width": 85, "style": "type282", "text": "62 operations", "compact": true}
+        ]},
+        {"width": 350, "href": "/api-catalog-content", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "tag-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Catalog & content", "fill": true},
+            {"width": 246, "style": "type176", "text": "25 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-carts-checkout", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "shopping-bag-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Carts & checkout", "fill": true},
+            {"width": 246, "style": "type176", "text": "19 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-customer-accounts", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "user-group-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Customer accounts", "fill": true},
+            {"width": 246, "style": "type176", "text": "18 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]},
+      {"width": 350, "style": "layout60", "height": 198, "fill": true, "children": [
+        {"width": 350, "style": "layout265", "height": 34, "fill": true, "children": [
+          {"width": 184, "style": "type281", "text": "Auth & QR payment", "tag": "h2", "compact": true},
+          {"width": 85, "style": "type282", "text": "24 operations", "compact": true}
+        ]},
+        {"width": 350, "href": "/api-authentication", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "key-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Authentication", "fill": true},
+            {"width": 246, "style": "type176", "text": "21 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-hosted-qr-payment", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "credit-card-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Hosted QR payment", "fill": true},
+            {"width": 246, "style": "type176", "text": "3 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]},
+      {"width": 350, "style": "layout60", "height": 1510, "fill": true, "children": [
+        {"width": 350, "style": "layout265", "height": 34, "fill": true, "children": [
+          {"width": 99, "style": "type281", "text": "Admin API", "tag": "h2", "compact": true},
+          {"width": 93, "style": "type282", "text": "459 operations", "compact": true}
+        ]},
+        {"width": 350, "href": "/api-products-variants", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "tag-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Products & variants", "fill": true},
+            {"width": 246, "style": "type176", "text": "26 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-catalog-structure", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "layers-3-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Catalog structure", "fill": true},
+            {"width": 246, "style": "type176", "text": "37 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-pricing-promotions", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "tag-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Pricing & promotions", "fill": true},
+            {"width": 246, "style": "type176", "text": "32 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-inventory-channels", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "archive-box-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Inventory & channels", "fill": true},
+            {"width": 246, "style": "type176", "text": "31 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-customers-email", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "user-group-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Customers & email", "fill": true},
+            {"width": 246, "style": "type176", "text": "33 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-orders-delivery", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "receipt-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Orders & delivery", "fill": true},
+            {"width": 246, "style": "type176", "text": "27 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-drafts-order-edits", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "document-text-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Drafts & order edits", "fill": true},
+            {"width": 246, "style": "type176", "text": "33 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-payments-retail-pos", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "credit-card-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Payments & retail POS", "fill": true},
+            {"width": 246, "style": "type176", "text": "21 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-returns", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "arrow-turn-up-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Returns", "fill": true},
+            {"width": 246, "style": "type176", "text": "27 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-claims", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "information-circle-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Claims", "fill": true},
+            {"width": 246, "style": "type176", "text": "21 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-exchanges", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "layers-3-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Exchanges", "fill": true},
+            {"width": 246, "style": "type176", "text": "18 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-shipping-fulfilment", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "truck-fast-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Shipping & fulfilment", "fill": true},
+            {"width": 246, "style": "type176", "text": "26 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-regions-taxes", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "building-storefront-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Regions & taxes", "fill": true},
+            {"width": 246, "style": "type176", "text": "31 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-storefront-media", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "photo-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Storefront & media", "fill": true},
+            {"width": 246, "style": "type176", "text": "23 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-access-audit", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "key-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Access & audit", "fill": true},
+            {"width": 246, "style": "type176", "text": "29 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-connectors-webhooks", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "link-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Connectors & webhooks", "fill": true},
+            {"width": 246, "style": "type176", "text": "14 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-admin-workspace", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "layers-3-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Admin workspace", "fill": true},
+            {"width": 246, "style": "type176", "text": "16 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]},
+        {"width": 350, "href": "/api-search-workflows", "style": "layout283", "height": 72, "fill": true, "children": [
+          {"width": 36, "style": "layout200", "height": 36, "children": [
+            {"width": 19, "style": "layout5", "height": 19, "children": [
+              {"width": 19, "image": "command-line-19-19-2555cd.svg", "height": 19, "fill": true}
+            ]}
+          ]},
+          {"width": 246, "style": "layout119", "height": 44, "children": [
+            {"width": 246, "style": "type270", "text": "Search & workflows", "fill": true},
+            {"width": 246, "style": "type176", "text": "14 operations", "fill": true}
+          ]},
+          {"width": 16, "style": "layout5", "height": 16, "children": [
+            {"width": 16, "image": "chevron-right-mini-16-16-616572.svg", "height": 16, "fill": true}
+          ]}
+        ]}
+      ]},
+      {"width": 350, "style": "layout19", "height": 202, "fill": true, "children": [
+        {"width": 350, "style": "layout16", "children": [], "height": 1, "fill": true},
+        {"width": 350, "style": "layout271", "height": 189, "fill": true, "children": [
+          {"width": 139, "style": "type272", "text": "Before you start", "compact": true},
+          {"width": 350, "style": "type273", "text": "Reviewed on 29 December 2026. The total covers Store, Auth, hosted QR and Admin routes. Authentication also documents two private email code routes separately. Check access for the selected business.", "fill": true},
+          {"width": 237, "href": "/channels-keys-and-api-access", "style": "type187", "text": "Channels, keys and API access  →", "compact": true}
+        ]}
+      ]}
+    ]},
+    {"width": 390, "style": "layout1", "height": 75, "fill": true, "children": [
+      {"width": 390, "style": "layout16", "children": [], "height": 1, "fill": true},
+      {"width": 390, "style": "layout5", "height": 74, "fill": true, "children": [
+        {"width": 350, "href": "#mobile-30-6682", "style": "layout31", "height": 74, "fill": true, "children": [
+          {"width": 142, "style": "layout4", "height": 36, "children": [
+            {"width": 22, "style": "layout5", "height": 22, "children": [
+              {"width": 22, "image": "branding-axelyn-22-22-f5f5f5.svg", "height": 22, "fill": true}
+            ]},
+            {"width": 111, "style": "type50", "text": "Bazaar by Axelyn", "compact": true}
+          ]},
+          {"width": 95, "style": "layout51", "height": 36, "children": [
+            {"width": 75, "style": "type52", "text": "Back to top", "compact": true},
+            {"width": 14, "style": "layout5", "height": 14, "children": [
+              {"width": 14, "image": "arrow-turn-up-14-14-616572.svg", "height": 14, "fill": true}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}
+}
